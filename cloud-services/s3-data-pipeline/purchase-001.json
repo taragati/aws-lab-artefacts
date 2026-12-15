@@ -1,0 +1,8 @@
+{
+  "customer_id": "C101",
+  "order_id": "ord001",
+  "customer_name": "John",
+  "city": "Hyderabad",
+  "purchase_amount": 2500,
+  "order_status": "COMPLETED"
+}
