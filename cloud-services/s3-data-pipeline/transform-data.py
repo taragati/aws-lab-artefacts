@@ -1,4 +1,3 @@
-
 import json
 import boto3
 import urllib.parse
@@ -48,13 +47,12 @@ def insert_records(records):
                     "purchase_amount": record["purchase_amount"],
                     "order_status": record["order_status"]
                 },
-                ConditionExpression="attribute_not_exists(order_id)"
+                # ConditionExpression="attribute_not_exists(order_id)"
             )
             print(f"Inserted order: {record['order_id']}")
 
         except ClientError as error:
-            if error.response["Error"]["Code"] == \
-                    "ConditionalCheckFailedException"
+            if error.response["Error"]["Code"] == "ConditionalCheckFailedException":
                 print(f"Duplicate skipped: {record['order_id']}")
             else:
                 raise
