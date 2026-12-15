@@ -37,23 +37,27 @@ def read_s3_file(bucket, key):
 
 def insert_records(records):
 
-    with orders_table.batch_writer() as batch:
-
-        for record in records:
-
-            batch.put_item(
+    for record in records:
+        try:
+            orders_table.put_item(
                 Item={
                     "order_id": record["order_id"],
                     "customer_id": record["customer_id"],
                     "customer_name": record["customer_name"],
                     "city": record["city"],
                     "purchase_amount": record["purchase_amount"],
-                    "order_status": record["order_status"],
-                    "processed_at": datetime.now(
-                        timezone.utc
-                    ).isoformat()
-                }
+                    "order_status": record["order_status"]
+                },
+                ConditionExpression="attribute_not_exists(order_id)"
             )
+            print(f"Inserted order: {record['order_id']}")
+
+        except ClientError as error:
+            if error.response["Error"]["Code"] == \
+                    "ConditionalCheckFailedException"
+                print(f"Duplicate skipped: {record['order_id']}")
+            else:
+                raise
 
 
 # --------------------------------------------------
