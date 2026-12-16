@@ -1,23 +1,36 @@
-import json
 import boto3
 import uuid
 
 dynamodb = boto3.client('dynamodb')
-table_name = 'MYAPIS_TABLE'
+table_name = 'FRAUD_CHEQUES_TABLE'
 
 def lambda_handler(event, context):
 
+    print(event)
+
     found = 'false'
-    for record in event[0]:
-        if record["fraud"] == "Y":
-            if record["chequenumber"] in [tran["chequenumber"] for tran in event[1]]:
+
+    transactions = event[0]
+    fraud_records = event[1]
+
+    transaction_cheques = {
+        txn["chequenumber"]
+        for txn in transactions
+        if txn["chequenumber"]
+    }
+
+    for record in fraud_records:
+
+        if record.get("fraud") == "Y":
+
+            if record.get("chequenumber") in transaction_cheques:
+
                 found = 'true'
-                object_key = str(uuid.uuid4())
-                # Example: Insert an item into the table
+
                 dynamodb.put_item(
                     TableName=table_name,
                     Item={
-                        'id': {'S': object_key},
+                        'id': {'S': str(uuid.uuid4())},
                         'role': {'S': 'FRAUD'},
                         'chequenumber': {'S': record['chequenumber']},
                         'issuername': {'S': record['issuername']},
@@ -26,5 +39,5 @@ def lambda_handler(event, context):
                 )
 
     return {
-        'fraud': found
+        "fraud": found
     }
