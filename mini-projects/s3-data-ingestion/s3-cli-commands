@@ -1,4 +1,6 @@
-curl -v \
+// Make sure dont use One drive source folder, use C Drive in office laptops
+
+curl -k -v \
   --upload-file employee-raw-data.csv \
   -H "Content-Type: text/csv" \
   "PASTE_NEW_PRESIGNED_URL_HERE"
