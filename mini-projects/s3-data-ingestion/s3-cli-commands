@@ -1,3 +1,4 @@
-curl -X PUT \
-     --upload-file employee-raw-data.csv \
-     ""
+curl -v \
+  --upload-file employee-raw-data.csv \
+  -H "Content-Type: text/csv" \
+  "PASTE_NEW_PRESIGNED_URL_HERE"
