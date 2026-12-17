@@ -47,3 +47,13 @@ CREATE TABLE ecommerce.order_invoice (
   payment_status VARCHAR(20),
   payment_method VARCHAR(30)
 );
+
+
+ALTER TABLE ecommerce.customer_orders
+DROP CONSTRAINT IF EXISTS customer_orders_customer_id_fkey;
+
+ALTER TABLE ecommerce.customer_orders
+DROP CONSTRAINT IF EXISTS customer_orders_product_id_fkey;
+
+ALTER TABLE ecommerce.order_invoice
+DROP CONSTRAINT IF EXISTS order_invoice_order_id_fkey;

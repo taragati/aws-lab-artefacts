@@ -1,0 +1,73 @@
+{
+  "TableCount": "4",
+  "Tables": [
+    {
+      "TableName": "customers",
+      "TablePath": "ecommerce/customers/",
+      "TableOwner": "ecommerce",
+      "TableColumns": [
+        {"ColumnName": "customer_id", "ColumnType": "INT8", "ColumnNullable": "false", "ColumnIsPk": "true"},
+        {"ColumnName": "email", "ColumnType": "STRING", "ColumnLength": "255"},
+        {"ColumnName": "first_name", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "last_name", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "phone", "ColumnType": "STRING", "ColumnLength": "20"},
+        {"ColumnName": "address_line", "ColumnType": "STRING", "ColumnLength": "255"},
+        {"ColumnName": "city", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "state", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "country", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "created_at", "ColumnType": "DATETIME"},
+        {"ColumnName": "status", "ColumnType": "STRING", "ColumnLength": "20"}
+      ],
+      "TableColumnsTotal": "11"
+    },
+    {
+      "TableName": "products",
+      "TablePath": "ecommerce/products/",
+      "TableOwner": "ecommerce",
+      "TableColumns": [
+        {"ColumnName": "product_id", "ColumnType": "INT8", "ColumnNullable": "false", "ColumnIsPk": "true"},
+        {"ColumnName": "product_name", "ColumnType": "STRING", "ColumnLength": "255"},
+        {"ColumnName": "category", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "brand", "ColumnType": "STRING", "ColumnLength": "100"},
+        {"ColumnName": "sku", "ColumnType": "STRING", "ColumnLength": "30"},
+        {"ColumnName": "unit_price", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "stock_quantity", "ColumnType": "INT4"},
+        {"ColumnName": "status", "ColumnType": "STRING", "ColumnLength": "20"}
+      ],
+      "TableColumnsTotal": "8"
+    },
+    {
+      "TableName": "customer_orders",
+      "TablePath": "ecommerce/customer_orders/",
+      "TableOwner": "ecommerce",
+      "TableColumns": [
+        {"ColumnName": "order_id", "ColumnType": "INT8", "ColumnNullable": "false", "ColumnIsPk": "true"},
+        {"ColumnName": "customer_id", "ColumnType": "INT8"},
+        {"ColumnName": "product_id", "ColumnType": "INT8"},
+        {"ColumnName": "order_date", "ColumnType": "DATETIME"},
+        {"ColumnName": "quantity", "ColumnType": "INT4"},
+        {"ColumnName": "unit_price", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "discount_amount", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "tax_amount", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "order_total", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "order_status", "ColumnType": "STRING", "ColumnLength": "20"}
+      ],
+      "TableColumnsTotal": "10"
+    },
+    {
+      "TableName": "order_invoice",
+      "TablePath": "ecommerce/order_invoice/",
+      "TableOwner": "ecommerce",
+      "TableColumns": [
+        {"ColumnName": "invoice_id", "ColumnType": "INT8", "ColumnNullable": "false", "ColumnIsPk": "true"},
+        {"ColumnName": "order_id", "ColumnType": "INT8"},
+        {"ColumnName": "invoice_number", "ColumnType": "STRING", "ColumnLength": "30"},
+        {"ColumnName": "invoice_date", "ColumnType": "DATETIME"},
+        {"ColumnName": "invoice_amount", "ColumnType": "NUMERIC", "ColumnPrecision": "12", "ColumnScale": "2"},
+        {"ColumnName": "payment_status", "ColumnType": "STRING", "ColumnLength": "20"},
+        {"ColumnName": "payment_method", "ColumnType": "STRING", "ColumnLength": "30"}
+      ],
+      "TableColumnsTotal": "7"
+    }
+  ]
+}

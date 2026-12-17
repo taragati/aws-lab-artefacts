@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "include_customers",
+      "object-locator": {
+        "schema-name": "ecommerce",
+        "table-name": "customers"
+      },
+      "rule-action": "include"
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "2",
+      "rule-name": "include_products",
+      "object-locator": {
+        "schema-name": "ecommerce",
+        "table-name": "products"
+      },
+      "rule-action": "include"
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "3",
+      "rule-name": "include_customer_orders",
+      "object-locator": {
+        "schema-name": "ecommerce",
+        "table-name": "customer_orders"
+      },
+      "rule-action": "include"
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "4",
+      "rule-name": "include_order_invoice",
+      "object-locator": {
+        "schema-name": "ecommerce",
+        "table-name": "order_invoice"
+      },
+      "rule-action": "include"
+    }
+  ]
+}
