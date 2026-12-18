@@ -1,0 +1,1001 @@
+claim_id,patient_id,age,gender,city,hospital_name,admission_date,discharge_date,diagnosis_code,diagnosis,treatment_type,insurance_provider,claim_amount_inr,approved_amount_inr,claim_status,length_of_stay_days
+CLM000001,PAT000224,82,Female,Mumbai,Kokilaben Hospital Mumbai,2025-05-06,2025-05-08,I10,Essential hypertension,Emergency Care,PrimeCover,30364.30,20053.47,Approved,2
+CLM000002,PAT000164,30,Male,Chennai,Apollo Hospitals Chennai,2025-10-15,2025-10-17,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,101744.58,97090.29,Approved,2
+CLM000003,PAT000271,90,Female,Mumbai,Kokilaben Hospital Mumbai,2025-03-21,2025-03-23,K35.80,Acute appendicitis,Medication,HealthSure,86593.40,66710.21,Approved,2
+CLM000004,PAT000371,6,Male,Pune,Ruby Hall Clinic Pune,2025-03-05,2025-03-26,M17.9,Osteoarthritis of knee,Medication,PrimeCover,68770.88,66013.73,Approved,21
+CLM000005,PAT000374,74,Female,Bengaluru,Fortis Bengaluru,2025-01-24,2025-01-29,N18.9,Chronic kidney disease,Medication,NationalCare,227771.48,184197.34,Approved,5
+CLM000006,PAT000277,21,Female,Delhi,Max Healthcare Delhi,2025-12-10,2025-12-12,I10,Essential hypertension,Physiotherapy,NationalCare,121685.70,98783.37,Approved,2
+CLM000007,PAT000581,82,Male,Delhi,Max Healthcare Delhi,2025-12-17,2025-12-20,E11.9,Type 2 diabetes,Surgery,HealthSure,202303.01,136183.51,Approved,3
+CLM000008,PAT000552,92,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-22,2025-08-01,J45.909,Asthma,Surgery,WellLife,39724.21,0.00,Rejected,10
+CLM000009,PAT000113,34,Male,Bengaluru,Narayana Health Bengaluru,2025-10-26,2025-10-29,I25.10,Coronary artery disease,Surgery,PrimeCover,111938.99,0.00,Rejected,3
+CLM000010,PAT000012,20,Male,Bengaluru,Narayana Health Bengaluru,2025-11-02,2025-11-03,M17.9,Osteoarthritis of knee,Physiotherapy,SecureHealth,120457.52,0.00,Pending,1
+CLM000011,PAT000270,88,Male,Pune,Ruby Hall Clinic Pune,2025-05-17,2025-05-24,K35.80,Acute appendicitis,Medication,WellLife,98510.55,96918.18,Approved,7
+CLM000012,PAT000553,65,Male,Pune,Ruby Hall Clinic Pune,2025-02-24,2025-03-06,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,140824.77,129119.24,Approved,10
+CLM000013,PAT000081,68,Male,Gurugram,Medanta Gurugram,2025-06-15,2025-06-19,I10,Essential hypertension,ICU Care,WellLife,58278.41,49453.60,Approved,4
+CLM000014,PAT000622,11,Male,Bengaluru,Fortis Bengaluru,2025-09-30,2025-10-07,J18.9,Pneumonia,Emergency Care,SecureHealth,272880.83,227769.76,Approved,7
+CLM000015,PAT000231,55,Male,Pune,Ruby Hall Clinic Pune,2025-12-20,2025-12-22,N18.9,Chronic kidney disease,Diagnostic Procedure,WellLife,99253.53,68718.33,Approved,2
+CLM000016,PAT000033,9,Female,Gurugram,Medanta Gurugram,2025-10-11,2025-10-13,I25.10,Coronary artery disease,Medication,HealthSure,169193.09,113966.79,Approved,2
+CLM000017,PAT000591,43,Female,Delhi,Max Healthcare Delhi,2025-05-23,2025-05-28,I25.10,Coronary artery disease,Physiotherapy,NationalCare,174058.35,0.00,Pending,5
+CLM000018,PAT000056,61,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-28,2025-07-30,I10,Essential hypertension,Emergency Care,SecureHealth,81204.77,77334.78,Approved,2
+CLM000019,PAT000188,87,Male,Bengaluru,Fortis Bengaluru,2025-02-01,2025-02-04,K35.80,Acute appendicitis,Medication,NationalCare,49239.25,34421.38,Approved,3
+CLM000020,PAT000096,36,Female,Bengaluru,Fortis Bengaluru,2025-08-15,2025-08-22,C50.919,Breast cancer,Medication,HealthSure,152710.25,100050.45,Approved,7
+CLM000021,PAT000272,31,Female,Hyderabad,Care Hospitals Hyderabad,2025-09-04,2025-09-06,M17.9,Osteoarthritis of knee,Medication,NationalCare,86390.81,0.00,Pending,2
+CLM000022,PAT000063,59,Female,Pune,Ruby Hall Clinic Pune,2025-12-05,2025-12-10,J18.9,Pneumonia,Surgery,WellLife,54136.25,49129.08,Approved,5
+CLM000023,PAT000610,41,Female,Gurugram,Medanta Gurugram,2025-09-02,2025-09-06,C50.919,Breast cancer,Surgery,HealthSure,283753.15,202894.49,Approved,4
+CLM000024,PAT000598,9,Male,Delhi,Max Healthcare Delhi,2025-07-26,2025-07-27,S82.90XA,Lower leg fracture,Surgery,PrimeCover,136994.65,109147.57,Approved,1
+CLM000025,PAT000324,73,Male,Mumbai,Kokilaben Hospital Mumbai,2025-04-15,2025-04-20,K35.80,Acute appendicitis,Surgery,WellLife,89983.57,67937.50,Approved,5
+CLM000026,PAT000071,10,Female,Gurugram,Medanta Gurugram,2025-10-16,2025-11-06,I10,Essential hypertension,Physiotherapy,NationalCare,114863.80,88692.44,Approved,21
+CLM000027,PAT000307,32,Female,Pune,Manipal Hospital Pune,2025-08-13,2025-08-23,N18.9,Chronic kidney disease,Physiotherapy,PrimeCover,10826.01,0.00,Rejected,10
+CLM000028,PAT000352,85,Female,Pune,Manipal Hospital Pune,2025-05-16,2025-05-17,I10,Essential hypertension,Emergency Care,PrimeCover,42589.60,30822.96,Approved,1
+CLM000029,PAT000134,27,Male,Mumbai,Kokilaben Hospital Mumbai,2025-09-16,2025-09-20,E11.9,Type 2 diabetes,Medication,SecureHealth,211815.00,162408.05,Approved,4
+CLM000030,PAT000153,82,Male,Pune,Manipal Hospital Pune,2025-08-15,2025-08-19,M17.9,Osteoarthritis of knee,Physiotherapy,HealthSure,34759.03,0.00,Pending,4
+CLM000031,PAT000041,70,Female,Kochi,Aster Medcity Kochi,2025-10-26,2025-10-30,M17.9,Osteoarthritis of knee,Surgery,HealthSure,71787.07,0.00,Pending,4
+CLM000032,PAT000243,46,Female,Delhi,Max Healthcare Delhi,2025-12-08,2025-12-09,C50.919,Breast cancer,Diagnostic Procedure,PrimeCover,182571.80,0.00,Pending,1
+CLM000033,PAT000111,21,Male,Pune,Manipal Hospital Pune,2025-07-31,2025-08-01,K35.80,Acute appendicitis,Diagnostic Procedure,NationalCare,63572.39,0.00,Rejected,1
+CLM000034,PAT000229,49,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-24,2025-04-26,J45.909,Asthma,ICU Care,WellLife,208292.27,0.00,Pending,2
+CLM000035,PAT000550,4,Male,Bengaluru,Narayana Health Bengaluru,2025-06-18,2025-06-21,I10,Essential hypertension,ICU Care,WellLife,149709.21,148721.49,Approved,3
+CLM000036,PAT000447,43,Male,Bengaluru,Fortis Bengaluru,2025-05-14,2025-05-16,N18.9,Chronic kidney disease,Medication,HealthSure,137534.33,127253.62,Approved,2
+CLM000037,PAT000552,78,Other,Bengaluru,Fortis Bengaluru,2025-07-17,2025-07-27,I25.10,Coronary artery disease,ICU Care,HealthSure,169485.54,165070.66,Approved,10
+CLM000038,PAT000520,88,Male,Delhi,Max Healthcare Delhi,2025-07-06,2025-07-09,K35.80,Acute appendicitis,Physiotherapy,WellLife,155924.61,150469.80,Approved,3
+CLM000039,PAT000179,40,Male,Kochi,Aster Medcity Kochi,2025-07-26,2025-07-31,C50.919,Breast cancer,Surgery,NationalCare,95345.02,0.00,Pending,5
+CLM000040,PAT000477,79,Male,Bengaluru,Narayana Health Bengaluru,2025-10-08,2025-10-18,N18.9,Chronic kidney disease,ICU Care,NationalCare,97427.90,85653.44,Approved,10
+CLM000041,PAT000096,57,Female,Delhi,Max Healthcare Delhi,2025-09-19,2025-09-23,J18.9,Pneumonia,Emergency Care,HealthSure,66908.64,57992.48,Approved,4
+CLM000042,PAT000467,31,Male,Delhi,Max Healthcare Delhi,2025-04-12,2025-04-14,E11.9,Type 2 diabetes,Surgery,SecureHealth,141441.86,0.00,Rejected,2
+CLM000043,PAT000110,54,Male,Gurugram,Medanta Gurugram,2025-04-10,2025-04-15,M17.9,Osteoarthritis of knee,Diagnostic Procedure,SecureHealth,59148.90,38561.57,Approved,5
+CLM000044,PAT000573,55,Female,Pune,Ruby Hall Clinic Pune,2025-08-26,2025-08-27,I25.10,Coronary artery disease,Medication,SecureHealth,38591.87,32258.80,Approved,1
+CLM000045,PAT000461,77,Female,Hyderabad,Care Hospitals Hyderabad,2025-11-10,2025-11-17,C50.919,Breast cancer,Diagnostic Procedure,PrimeCover,101003.02,96106.72,Approved,7
+CLM000046,PAT000328,34,Male,Mumbai,Kokilaben Hospital Mumbai,2025-09-24,2025-09-28,I25.10,Coronary artery disease,ICU Care,SecureHealth,28713.52,21394.45,Approved,4
+CLM000047,PAT000426,70,Female,Pune,Manipal Hospital Pune,2025-04-29,2025-05-02,J18.9,Pneumonia,Emergency Care,NationalCare,26356.82,22137.46,Approved,3
+CLM000048,PAT000390,8,Female,Bengaluru,Narayana Health Bengaluru,2025-07-19,2025-08-02,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,223386.54,0.00,Rejected,14
+CLM000049,PAT000500,62,Female,Kochi,Aster Medcity Kochi,2025-06-02,2025-06-09,M17.9,Osteoarthritis of knee,Physiotherapy,PrimeCover,200354.58,0.00,Pending,7
+CLM000050,PAT000638,29,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-15,2025-01-18,M17.9,Osteoarthritis of knee,Emergency Care,NationalCare,216408.76,0.00,Pending,3
+CLM000051,PAT000389,69,Female,Bengaluru,Narayana Health Bengaluru,2025-10-31,2025-11-04,E11.9,Type 2 diabetes,Medication,SecureHealth,39016.23,26047.22,Approved,4
+CLM000052,PAT000553,42,Female,Kochi,Aster Medcity Kochi,2025-06-22,2025-06-29,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,60747.38,39897.92,Approved,7
+CLM000053,PAT000130,7,Other,Kochi,Aster Medcity Kochi,2025-04-25,2025-04-30,E11.9,Type 2 diabetes,Medication,NationalCare,50688.23,35650.75,Approved,5
+CLM000054,PAT000118,61,Male,Gurugram,Medanta Gurugram,2025-04-22,2025-04-26,N18.9,Chronic kidney disease,ICU Care,NationalCare,140003.24,0.00,Pending,4
+CLM000055,PAT000078,21,Male,Bengaluru,Fortis Bengaluru,2025-10-24,2025-10-25,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,90170.53,0.00,Rejected,1
+CLM000056,PAT000580,76,Male,Delhi,Max Healthcare Delhi,2025-02-22,2025-02-27,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,202485.77,0.00,Rejected,5
+CLM000057,PAT000444,6,Female,Bengaluru,Narayana Health Bengaluru,2025-12-05,2025-12-08,C50.919,Breast cancer,Emergency Care,WellLife,13088.38,10753.03,Approved,3
+CLM000058,PAT000552,47,Male,Hyderabad,Care Hospitals Hyderabad,2025-12-29,2025-12-31,J18.9,Pneumonia,Emergency Care,PrimeCover,287844.41,268521.34,Approved,2
+CLM000059,PAT000625,62,Female,Gurugram,Medanta Gurugram,2025-05-18,2025-05-21,I25.10,Coronary artery disease,Medication,WellLife,234913.60,190902.06,Approved,3
+CLM000060,PAT000611,86,Female,Chennai,Apollo Hospitals Chennai,2025-09-11,2025-09-21,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,81314.57,60813.58,Approved,10
+CLM000061,PAT000488,90,Male,Pune,Ruby Hall Clinic Pune,2025-01-06,2025-01-10,I25.10,Coronary artery disease,Medication,NationalCare,173019.08,158374.33,Approved,4
+CLM000062,PAT000544,83,Male,Hyderabad,Care Hospitals Hyderabad,2025-01-09,2025-01-10,I25.10,Coronary artery disease,Diagnostic Procedure,NationalCare,71374.67,58216.12,Approved,1
+CLM000063,PAT000123,45,Female,Pune,Ruby Hall Clinic Pune,2025-06-19,2025-06-22,J45.909,Asthma,ICU Care,WellLife,60579.57,43460.06,Approved,3
+CLM000064,PAT000103,69,Male,Pune,Manipal Hospital Pune,2025-04-09,2025-04-11,J45.909,Asthma,ICU Care,PrimeCover,298837.93,223844.42,Approved,2
+CLM000065,PAT000130,25,Female,Kochi,Aster Medcity Kochi,2025-04-02,2025-04-05,C50.919,Breast cancer,Surgery,WellLife,22582.98,16988.00,Approved,3
+CLM000066,PAT000259,82,Male,Hyderabad,Care Hospitals Hyderabad,2025-02-22,2025-03-04,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,108485.46,107175.41,Approved,10
+CLM000067,PAT000312,62,Female,Bengaluru,Fortis Bengaluru,2025-07-25,2025-07-29,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,41913.15,0.00,Rejected,4
+CLM000068,PAT000454,11,Other,Bengaluru,Fortis Bengaluru,2025-10-13,2025-10-20,S82.90XA,Lower leg fracture,Physiotherapy,PrimeCover,55650.31,44947.65,Approved,7
+CLM000069,PAT000084,39,Male,Bengaluru,Narayana Health Bengaluru,2025-06-06,2025-06-10,E11.9,Type 2 diabetes,Physiotherapy,HealthSure,273420.67,197917.96,Approved,4
+CLM000070,PAT000290,21,Female,Pune,Ruby Hall Clinic Pune,2025-02-08,2025-02-10,M17.9,Osteoarthritis of knee,Diagnostic Procedure,PrimeCover,106455.05,79930.36,Approved,2
+CLM000071,PAT000436,90,Male,Bengaluru,Fortis Bengaluru,2025-12-18,2025-12-20,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,155290.16,0.00,Pending,2
+CLM000072,PAT000296,15,Male,Pune,Manipal Hospital Pune,2025-05-17,2025-05-27,I10,Essential hypertension,Medication,NationalCare,197671.98,185512.01,Approved,10
+CLM000073,PAT000443,57,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-25,2025-12-28,N18.9,Chronic kidney disease,Physiotherapy,PrimeCover,112004.66,74365.64,Approved,3
+CLM000074,PAT000042,95,Female,Mumbai,Kokilaben Hospital Mumbai,2025-01-14,2025-01-15,S82.90XA,Lower leg fracture,Physiotherapy,HealthSure,343083.03,255366.60,Approved,1
+CLM000075,PAT000329,23,Female,Hyderabad,Care Hospitals Hyderabad,2025-05-23,2025-05-25,S82.90XA,Lower leg fracture,Diagnostic Procedure,SecureHealth,291156.44,230864.30,Approved,2
+CLM000076,PAT000323,86,Female,Pune,Manipal Hospital Pune,2025-06-18,2025-06-21,J45.909,Asthma,ICU Care,SecureHealth,205566.53,166342.19,Approved,3
+CLM000077,PAT000638,33,Female,Bengaluru,Narayana Health Bengaluru,2025-09-21,2025-10-01,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,104638.72,87002.26,Approved,10
+CLM000078,PAT000646,64,Male,Chennai,Apollo Hospitals Chennai,2025-04-15,2025-04-17,J18.9,Pneumonia,ICU Care,SecureHealth,234532.83,154816.13,Approved,2
+CLM000079,PAT000117,78,Male,Pune,Manipal Hospital Pune,2025-06-09,2025-06-13,C50.919,Breast cancer,Diagnostic Procedure,HealthSure,55462.87,0.00,Rejected,4
+CLM000080,PAT000468,60,Male,Pune,Manipal Hospital Pune,2025-09-13,2025-09-27,N18.9,Chronic kidney disease,Physiotherapy,WellLife,94258.51,76846.79,Approved,14
+CLM000081,PAT000349,71,Female,Delhi,Max Healthcare Delhi,2025-11-03,2025-11-07,J18.9,Pneumonia,Medication,WellLife,190511.71,0.00,Pending,4
+CLM000082,PAT000341,65,Female,Chennai,Apollo Hospitals Chennai,2025-05-25,2025-06-01,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,227212.93,186205.42,Approved,7
+CLM000083,PAT000045,71,Male,Bengaluru,Narayana Health Bengaluru,2025-08-22,2025-09-05,I25.10,Coronary artery disease,Emergency Care,NationalCare,131108.01,120808.24,Approved,14
+CLM000084,PAT000340,41,Male,Bengaluru,Narayana Health Bengaluru,2025-07-17,2025-08-07,J18.9,Pneumonia,Diagnostic Procedure,HealthSure,37320.17,0.00,Pending,21
+CLM000085,PAT000481,13,Male,Hyderabad,Care Hospitals Hyderabad,2025-02-21,2025-02-25,J45.909,Asthma,Medication,NationalCare,93055.57,65513.58,Approved,4
+CLM000086,PAT000500,34,Female,Bengaluru,Narayana Health Bengaluru,2025-11-29,2025-11-30,K35.80,Acute appendicitis,Emergency Care,PrimeCover,86610.84,78084.10,Approved,1
+CLM000087,PAT000103,70,Female,Bengaluru,Fortis Bengaluru,2025-05-01,2025-05-06,N18.9,Chronic kidney disease,Surgery,HealthSure,98334.03,85728.76,Approved,5
+CLM000088,PAT000580,57,Female,Mumbai,Kokilaben Hospital Mumbai,2025-01-15,2025-01-16,E11.9,Type 2 diabetes,ICU Care,WellLife,85515.30,71482.94,Approved,1
+CLM000089,PAT000261,88,Male,Pune,Manipal Hospital Pune,2025-03-31,2025-04-01,M17.9,Osteoarthritis of knee,Physiotherapy,NationalCare,112916.63,82572.09,Approved,1
+CLM000090,PAT000435,59,Female,Chennai,Apollo Hospitals Chennai,2025-08-27,2025-09-10,C50.919,Breast cancer,Surgery,HealthSure,100064.72,85620.39,Approved,14
+CLM000091,PAT000303,89,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-12,2025-05-03,J45.909,Asthma,Medication,NationalCare,86898.80,65483.05,Approved,21
+CLM000092,PAT000236,3,Male,Bengaluru,Narayana Health Bengaluru,2025-05-21,2025-05-22,E11.9,Type 2 diabetes,Physiotherapy,SecureHealth,213235.64,0.00,Pending,1
+CLM000093,PAT000041,78,Male,Delhi,Max Healthcare Delhi,2025-11-22,2025-11-24,N18.9,Chronic kidney disease,Emergency Care,NationalCare,146046.14,0.00,Pending,2
+CLM000094,PAT000553,40,Male,Chennai,Apollo Hospitals Chennai,2025-10-24,2025-10-27,J18.9,Pneumonia,Medication,WellLife,75524.57,54398.70,Approved,3
+CLM000095,PAT000232,47,Male,Mumbai,Kokilaben Hospital Mumbai,2025-03-26,2025-03-28,J45.909,Asthma,ICU Care,WellLife,201995.27,136620.47,Approved,2
+CLM000096,PAT000269,87,Male,Bengaluru,Narayana Health Bengaluru,2025-10-13,2025-10-16,M17.9,Osteoarthritis of knee,Medication,WellLife,122282.54,108279.96,Approved,3
+CLM000097,PAT000227,75,Female,Kochi,Aster Medcity Kochi,2025-02-25,2025-03-02,J45.909,Asthma,Medication,PrimeCover,236186.37,229180.98,Approved,5
+CLM000098,PAT000119,83,Female,Hyderabad,Care Hospitals Hyderabad,2025-12-25,2025-12-28,M17.9,Osteoarthritis of knee,Medication,NationalCare,22545.68,22513.54,Approved,3
+CLM000099,PAT000159,13,Female,Pune,Ruby Hall Clinic Pune,2025-03-11,2025-03-14,K35.80,Acute appendicitis,Emergency Care,PrimeCover,95055.28,0.00,Rejected,3
+CLM000100,PAT000372,54,Male,Hyderabad,Care Hospitals Hyderabad,2025-11-12,2025-11-15,N18.9,Chronic kidney disease,Medication,WellLife,54054.72,39602.62,Approved,3
+CLM000101,PAT000466,13,Other,Kochi,Aster Medcity Kochi,2025-10-06,2025-10-20,K35.80,Acute appendicitis,Medication,SecureHealth,65350.66,0.00,Pending,14
+CLM000102,PAT000568,12,Male,Gurugram,Medanta Gurugram,2025-01-11,2025-01-12,K35.80,Acute appendicitis,Surgery,NationalCare,195610.60,183959.30,Approved,1
+CLM000103,PAT000257,27,Male,Delhi,Max Healthcare Delhi,2025-06-18,2025-06-25,S82.90XA,Lower leg fracture,Medication,WellLife,224128.45,155880.72,Approved,7
+CLM000104,PAT000432,23,Female,Chennai,Apollo Hospitals Chennai,2025-03-09,2025-03-10,I25.10,Coronary artery disease,Physiotherapy,WellLife,14325.40,9947.06,Approved,1
+CLM000105,PAT000045,68,Female,Bengaluru,Fortis Bengaluru,2025-09-01,2025-09-04,K35.80,Acute appendicitis,Physiotherapy,PrimeCover,34258.96,33604.46,Approved,3
+CLM000106,PAT000455,94,Male,Pune,Ruby Hall Clinic Pune,2025-06-04,2025-06-08,E11.9,Type 2 diabetes,Medication,SecureHealth,219284.55,150820.98,Approved,4
+CLM000107,PAT000612,10,Male,Kochi,Aster Medcity Kochi,2025-11-08,2025-11-10,J18.9,Pneumonia,ICU Care,PrimeCover,147375.03,112567.24,Approved,2
+CLM000108,PAT000234,68,Female,Pune,Ruby Hall Clinic Pune,2025-11-06,2025-11-09,I10,Essential hypertension,Emergency Care,PrimeCover,173261.16,140002.68,Approved,3
+CLM000109,PAT000486,53,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-24,2025-07-27,I10,Essential hypertension,ICU Care,SecureHealth,72646.12,71466.16,Approved,3
+CLM000110,PAT000576,9,Female,Bengaluru,Fortis Bengaluru,2025-02-17,2025-02-20,K35.80,Acute appendicitis,Surgery,PrimeCover,25554.42,0.00,Pending,3
+CLM000111,PAT000592,43,Male,Bengaluru,Narayana Health Bengaluru,2025-07-01,2025-07-11,M17.9,Osteoarthritis of knee,Emergency Care,HealthSure,290535.42,224606.01,Approved,10
+CLM000112,PAT000440,65,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-25,2025-05-05,K35.80,Acute appendicitis,Physiotherapy,WellLife,35293.93,25734.77,Approved,10
+CLM000113,PAT000274,72,Male,Gurugram,Medanta Gurugram,2025-11-11,2025-11-16,C50.919,Breast cancer,Medication,PrimeCover,260920.75,0.00,Rejected,5
+CLM000114,PAT000032,4,Female,Mumbai,Kokilaben Hospital Mumbai,2025-06-23,2025-06-26,J18.9,Pneumonia,Surgery,PrimeCover,154190.34,140211.32,Approved,3
+CLM000115,PAT000611,12,Male,Delhi,Max Healthcare Delhi,2025-07-12,2025-07-15,K35.80,Acute appendicitis,Surgery,WellLife,72467.41,70981.29,Approved,3
+CLM000116,PAT000453,11,Male,Pune,Manipal Hospital Pune,2025-03-22,2025-03-29,E11.9,Type 2 diabetes,Emergency Care,HealthSure,64608.95,52978.15,Approved,7
+CLM000117,PAT000405,54,Female,Pune,Ruby Hall Clinic Pune,2025-02-28,2025-03-03,I10,Essential hypertension,ICU Care,PrimeCover,110326.83,73466.20,Approved,3
+CLM000118,PAT000180,77,Female,Delhi,Max Healthcare Delhi,2025-06-04,2025-06-18,J18.9,Pneumonia,ICU Care,WellLife,75810.74,69098.07,Approved,14
+CLM000119,PAT000080,17,Female,Delhi,Max Healthcare Delhi,2025-09-14,2025-09-18,K35.80,Acute appendicitis,Medication,SecureHealth,225630.08,148139.58,Approved,4
+CLM000120,PAT000176,41,Male,Gurugram,Medanta Gurugram,2025-07-27,2025-08-01,M17.9,Osteoarthritis of knee,ICU Care,HealthSure,91980.80,0.00,Pending,5
+CLM000121,PAT000318,80,Female,Kochi,Aster Medcity Kochi,2025-02-15,2025-02-18,I10,Essential hypertension,Surgery,SecureHealth,135516.32,106857.10,Approved,3
+CLM000122,PAT000360,44,Female,Pune,Manipal Hospital Pune,2025-02-09,2025-02-13,I10,Essential hypertension,Physiotherapy,PrimeCover,49669.94,0.00,Rejected,4
+CLM000123,PAT000078,94,Male,Pune,Manipal Hospital Pune,2025-05-01,2025-05-02,N18.9,Chronic kidney disease,Surgery,NationalCare,139074.50,0.00,Rejected,1
+CLM000124,PAT000331,23,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-26,2025-09-02,S82.90XA,Lower leg fracture,Diagnostic Procedure,PrimeCover,150131.47,0.00,Pending,7
+CLM000125,PAT000463,81,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-04,2025-02-08,N18.9,Chronic kidney disease,ICU Care,PrimeCover,24810.43,18822.25,Approved,4
+CLM000126,PAT000043,5,Female,Mumbai,Kokilaben Hospital Mumbai,2025-02-09,2025-02-14,I10,Essential hypertension,Physiotherapy,PrimeCover,115145.48,97184.02,Approved,5
+CLM000127,PAT000352,58,Male,Gurugram,Medanta Gurugram,2025-11-30,2025-12-02,S82.90XA,Lower leg fracture,Diagnostic Procedure,PrimeCover,41755.94,28654.00,Approved,2
+CLM000128,PAT000290,92,Female,Pune,Manipal Hospital Pune,2025-01-21,2025-01-23,J45.909,Asthma,Diagnostic Procedure,PrimeCover,118911.04,92809.85,Approved,2
+CLM000129,PAT000618,50,Female,Kochi,Aster Medcity Kochi,2025-12-14,2025-12-18,K35.80,Acute appendicitis,Medication,WellLife,31691.57,23751.29,Approved,4
+CLM000130,PAT000087,20,Female,Gurugram,Medanta Gurugram,2025-12-06,2025-12-08,K35.80,Acute appendicitis,ICU Care,SecureHealth,37804.62,0.00,Rejected,2
+CLM000131,PAT000220,40,Male,Kochi,Aster Medcity Kochi,2025-03-07,2025-03-12,C50.919,Breast cancer,Medication,SecureHealth,115484.16,87548.90,Approved,5
+CLM000132,PAT000520,44,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-09,2025-04-11,J18.9,Pneumonia,Surgery,HealthSure,69291.36,0.00,Rejected,2
+CLM000133,PAT000640,70,Male,Pune,Ruby Hall Clinic Pune,2025-01-20,2025-01-25,S82.90XA,Lower leg fracture,Surgery,PrimeCover,85913.03,80841.65,Approved,5
+CLM000134,PAT000460,22,Male,Chennai,Apollo Hospitals Chennai,2025-07-30,2025-08-02,I25.10,Coronary artery disease,Diagnostic Procedure,PrimeCover,67134.33,0.00,Rejected,3
+CLM000135,PAT000392,30,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-29,2025-09-12,I25.10,Coronary artery disease,ICU Care,PrimeCover,308273.40,230779.67,Approved,14
+CLM000136,PAT000568,65,Male,Pune,Manipal Hospital Pune,2025-04-13,2025-04-20,J18.9,Pneumonia,ICU Care,HealthSure,149624.67,0.00,Pending,7
+CLM000137,PAT000228,14,Male,Pune,Ruby Hall Clinic Pune,2025-03-05,2025-03-08,J18.9,Pneumonia,ICU Care,SecureHealth,247064.28,198421.13,Approved,3
+CLM000138,PAT000327,58,Male,Chennai,Apollo Hospitals Chennai,2025-08-01,2025-08-02,C50.919,Breast cancer,ICU Care,NationalCare,87921.88,64058.88,Approved,1
+CLM000139,PAT000082,13,Male,Kochi,Aster Medcity Kochi,2025-03-16,2025-03-18,N18.9,Chronic kidney disease,Diagnostic Procedure,NationalCare,185730.50,160725.95,Approved,2
+CLM000140,PAT000049,3,Female,Pune,Manipal Hospital Pune,2025-10-08,2025-10-22,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,34637.12,26164.98,Approved,14
+CLM000141,PAT000148,31,Female,Gurugram,Medanta Gurugram,2025-08-23,2025-08-24,J45.909,Asthma,Physiotherapy,PrimeCover,14568.05,10702.83,Approved,1
+CLM000142,PAT000558,38,Female,Gurugram,Medanta Gurugram,2025-06-30,2025-07-02,M17.9,Osteoarthritis of knee,Surgery,HealthSure,119089.42,117147.22,Approved,2
+CLM000143,PAT000070,65,Male,Pune,Ruby Hall Clinic Pune,2025-10-11,2025-10-12,J45.909,Asthma,Medication,SecureHealth,303939.24,199288.33,Approved,1
+CLM000144,PAT000476,45,Female,Bengaluru,Fortis Bengaluru,2025-10-25,2025-11-01,K35.80,Acute appendicitis,Surgery,HealthSure,80789.12,70688.74,Approved,7
+CLM000145,PAT000043,90,Female,Pune,Manipal Hospital Pune,2025-03-11,2025-03-12,J45.909,Asthma,Medication,WellLife,51105.41,0.00,Rejected,1
+CLM000146,PAT000049,41,Male,Pune,Ruby Hall Clinic Pune,2025-07-23,2025-08-13,C50.919,Breast cancer,Diagnostic Procedure,WellLife,20514.04,15388.38,Approved,21
+CLM000147,PAT000509,84,Female,Bengaluru,Fortis Bengaluru,2025-07-08,2025-07-11,M17.9,Osteoarthritis of knee,Emergency Care,SecureHealth,241420.36,239200.08,Approved,3
+CLM000148,PAT000559,89,Male,Pune,Ruby Hall Clinic Pune,2025-05-17,2025-05-24,M17.9,Osteoarthritis of knee,Medication,SecureHealth,139088.91,0.00,Rejected,7
+CLM000149,PAT000458,38,Female,Bengaluru,Fortis Bengaluru,2025-06-17,2025-06-22,N18.9,Chronic kidney disease,Diagnostic Procedure,PrimeCover,172258.31,138731.32,Approved,5
+CLM000150,PAT000164,6,Male,Kochi,Aster Medcity Kochi,2025-11-11,2025-12-02,N18.9,Chronic kidney disease,Emergency Care,HealthSure,28288.53,21984.68,Approved,21
+CLM000151,PAT000581,4,Female,Gurugram,Medanta Gurugram,2025-12-14,2025-12-21,E11.9,Type 2 diabetes,Surgery,HealthSure,57616.18,44753.52,Approved,7
+CLM000152,PAT000256,5,Male,Hyderabad,Care Hospitals Hyderabad,2025-07-09,2025-07-12,I10,Essential hypertension,Physiotherapy,NationalCare,120541.75,105756.85,Approved,3
+CLM000153,PAT000220,15,Female,Pune,Manipal Hospital Pune,2025-09-13,2025-09-17,C50.919,Breast cancer,Medication,WellLife,191316.83,0.00,Rejected,4
+CLM000154,PAT000328,79,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-13,2025-04-15,I10,Essential hypertension,Diagnostic Procedure,NationalCare,243523.20,165772.76,Approved,2
+CLM000155,PAT000206,86,Female,Bengaluru,Fortis Bengaluru,2025-10-09,2025-10-13,N18.9,Chronic kidney disease,Surgery,NationalCare,198064.67,137155.20,Approved,4
+CLM000156,PAT000089,18,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-14,2025-01-17,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,201779.65,174374.33,Approved,3
+CLM000157,PAT000478,9,Female,Hyderabad,Care Hospitals Hyderabad,2025-09-27,2025-09-30,M17.9,Osteoarthritis of knee,Physiotherapy,HealthSure,37155.69,25115.68,Approved,3
+CLM000158,PAT000128,88,Male,Pune,Manipal Hospital Pune,2025-10-10,2025-10-15,J18.9,Pneumonia,Surgery,SecureHealth,114146.11,0.00,Pending,5
+CLM000159,PAT000257,67,Female,Pune,Manipal Hospital Pune,2025-03-24,2025-03-27,I25.10,Coronary artery disease,ICU Care,PrimeCover,241569.08,0.00,Rejected,3
+CLM000160,PAT000595,26,Male,Pune,Ruby Hall Clinic Pune,2025-05-21,2025-05-23,N18.9,Chronic kidney disease,Physiotherapy,PrimeCover,31502.23,27001.60,Approved,2
+CLM000161,PAT000591,20,Female,Gurugram,Medanta Gurugram,2025-11-06,2025-11-09,S82.90XA,Lower leg fracture,Medication,HealthSure,29365.37,0.00,Pending,3
+CLM000162,PAT000495,34,Male,Gurugram,Medanta Gurugram,2025-08-02,2025-08-07,E11.9,Type 2 diabetes,Diagnostic Procedure,PrimeCover,68074.14,0.00,Pending,5
+CLM000163,PAT000148,32,Male,Bengaluru,Narayana Health Bengaluru,2025-06-02,2025-06-06,E11.9,Type 2 diabetes,Surgery,SecureHealth,94287.26,72513.26,Approved,4
+CLM000164,PAT000274,41,Male,Kochi,Aster Medcity Kochi,2025-06-26,2025-07-17,J18.9,Pneumonia,ICU Care,PrimeCover,128529.83,104528.86,Approved,21
+CLM000165,PAT000164,58,Female,Bengaluru,Fortis Bengaluru,2025-01-26,2025-01-29,M17.9,Osteoarthritis of knee,Physiotherapy,SecureHealth,59974.49,0.00,Pending,3
+CLM000166,PAT000403,42,Male,Kochi,Aster Medcity Kochi,2025-04-08,2025-04-15,J45.909,Asthma,Physiotherapy,SecureHealth,113174.57,74481.51,Approved,7
+CLM000167,PAT000482,65,Female,Delhi,Max Healthcare Delhi,2025-04-21,2025-04-25,E11.9,Type 2 diabetes,Medication,WellLife,112263.14,0.00,Pending,4
+CLM000168,PAT000584,37,Male,Bengaluru,Fortis Bengaluru,2025-08-09,2025-08-11,N18.9,Chronic kidney disease,Emergency Care,WellLife,187447.71,148121.85,Approved,2
+CLM000169,PAT000626,72,Female,Pune,Ruby Hall Clinic Pune,2025-05-28,2025-05-29,C50.919,Breast cancer,Diagnostic Procedure,PrimeCover,66106.26,0.00,Pending,1
+CLM000170,PAT000513,16,Female,Bengaluru,Fortis Bengaluru,2025-07-21,2025-07-24,K35.80,Acute appendicitis,Physiotherapy,WellLife,184415.66,152731.74,Approved,3
+CLM000171,PAT000628,6,Female,Pune,Manipal Hospital Pune,2025-06-20,2025-06-27,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,140101.27,107147.78,Approved,7
+CLM000172,PAT000018,41,Female,Gurugram,Medanta Gurugram,2025-06-03,2025-06-07,C50.919,Breast cancer,Physiotherapy,PrimeCover,111078.24,90663.44,Approved,4
+CLM000173,PAT000593,48,Female,Bengaluru,Fortis Bengaluru,2025-08-02,2025-08-06,E11.9,Type 2 diabetes,Physiotherapy,SecureHealth,63323.40,62704.09,Approved,4
+CLM000174,PAT000249,74,Female,Chennai,Apollo Hospitals Chennai,2025-10-26,2025-10-30,C50.919,Breast cancer,Emergency Care,PrimeCover,191190.53,179256.69,Approved,4
+CLM000175,PAT000627,5,Male,Bengaluru,Fortis Bengaluru,2025-04-08,2025-04-09,K35.80,Acute appendicitis,Diagnostic Procedure,NationalCare,93705.58,77366.78,Approved,1
+CLM000176,PAT000178,61,Male,Chennai,Apollo Hospitals Chennai,2025-12-28,2025-12-30,I25.10,Coronary artery disease,Physiotherapy,WellLife,335507.19,262329.27,Approved,2
+CLM000177,PAT000231,59,Male,Kochi,Aster Medcity Kochi,2025-10-07,2025-10-10,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,49364.67,41729.45,Approved,3
+CLM000178,PAT000281,39,Male,Delhi,Max Healthcare Delhi,2025-12-20,2025-12-25,K35.80,Acute appendicitis,Diagnostic Procedure,WellLife,128236.07,0.00,Pending,5
+CLM000179,PAT000355,37,Female,Pune,Ruby Hall Clinic Pune,2025-07-14,2025-07-24,M17.9,Osteoarthritis of knee,ICU Care,NationalCare,68229.17,61402.80,Approved,10
+CLM000180,PAT000601,57,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-20,2025-04-22,C50.919,Breast cancer,ICU Care,PrimeCover,165617.48,143339.77,Approved,2
+CLM000181,PAT000141,31,Female,Pune,Ruby Hall Clinic Pune,2025-04-26,2025-05-01,E11.9,Type 2 diabetes,Medication,SecureHealth,76254.14,67745.49,Approved,5
+CLM000182,PAT000061,1,Male,Pune,Manipal Hospital Pune,2025-07-28,2025-08-02,J45.909,Asthma,Diagnostic Procedure,NationalCare,184735.57,138532.35,Approved,5
+CLM000183,PAT000407,12,Male,Delhi,Max Healthcare Delhi,2025-10-01,2025-10-08,E11.9,Type 2 diabetes,Surgery,SecureHealth,235212.38,228596.37,Approved,7
+CLM000184,PAT000557,64,Female,Mumbai,Kokilaben Hospital Mumbai,2025-01-20,2025-01-21,S82.90XA,Lower leg fracture,Physiotherapy,HealthSure,260526.29,210771.55,Approved,1
+CLM000185,PAT000191,68,Male,Pune,Manipal Hospital Pune,2025-09-16,2025-09-20,I25.10,Coronary artery disease,Medication,WellLife,43874.69,32469.14,Approved,4
+CLM000186,PAT000438,2,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-18,2025-10-23,I25.10,Coronary artery disease,Surgery,PrimeCover,223128.07,0.00,Pending,5
+CLM000187,PAT000458,66,Female,Bengaluru,Narayana Health Bengaluru,2025-12-09,2025-12-10,J18.9,Pneumonia,Diagnostic Procedure,WellLife,265260.29,208030.66,Approved,1
+CLM000188,PAT000315,35,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-26,2025-11-02,E11.9,Type 2 diabetes,ICU Care,WellLife,164587.87,113792.55,Approved,7
+CLM000189,PAT000490,21,Female,Pune,Ruby Hall Clinic Pune,2025-12-27,2026-01-03,I10,Essential hypertension,Emergency Care,WellLife,83976.18,82722.94,Approved,7
+CLM000190,PAT000254,20,Female,Gurugram,Medanta Gurugram,2025-07-11,2025-07-14,C50.919,Breast cancer,Diagnostic Procedure,PrimeCover,201151.85,0.00,Rejected,3
+CLM000191,PAT000518,88,Male,Bengaluru,Fortis Bengaluru,2025-09-27,2025-09-30,K35.80,Acute appendicitis,Medication,PrimeCover,34818.47,0.00,Rejected,3
+CLM000192,PAT000501,26,Male,Pune,Manipal Hospital Pune,2025-03-26,2025-03-29,C50.919,Breast cancer,Diagnostic Procedure,HealthSure,160861.52,0.00,Rejected,3
+CLM000193,PAT000316,12,Male,Hyderabad,Care Hospitals Hyderabad,2025-01-29,2025-02-02,C50.919,Breast cancer,Diagnostic Procedure,SecureHealth,129101.48,114315.32,Approved,4
+CLM000194,PAT000555,93,Female,Mumbai,Kokilaben Hospital Mumbai,2025-01-02,2025-01-09,S82.90XA,Lower leg fracture,Medication,HealthSure,96060.28,0.00,Rejected,7
+CLM000195,PAT000431,8,Male,Bengaluru,Fortis Bengaluru,2025-08-30,2025-08-31,M17.9,Osteoarthritis of knee,Surgery,NationalCare,188127.48,0.00,Pending,1
+CLM000196,PAT000357,48,Other,Bengaluru,Narayana Health Bengaluru,2025-08-18,2025-08-28,M17.9,Osteoarthritis of knee,Diagnostic Procedure,HealthSure,161583.21,135528.74,Approved,10
+CLM000197,PAT000435,16,Female,Pune,Ruby Hall Clinic Pune,2025-07-21,2025-07-25,I25.10,Coronary artery disease,Medication,HealthSure,300941.00,271353.35,Approved,4
+CLM000198,PAT000116,69,Female,Delhi,Max Healthcare Delhi,2025-05-07,2025-05-11,J18.9,Pneumonia,ICU Care,NationalCare,266313.28,0.00,Rejected,4
+CLM000199,PAT000050,5,Male,Bengaluru,Narayana Health Bengaluru,2025-11-11,2025-11-18,E11.9,Type 2 diabetes,Surgery,NationalCare,26918.88,21703.46,Approved,7
+CLM000200,PAT000590,32,Male,Bengaluru,Narayana Health Bengaluru,2025-08-13,2025-08-15,I25.10,Coronary artery disease,Medication,NationalCare,114391.06,107015.72,Approved,2
+CLM000201,PAT000606,41,Male,Kochi,Aster Medcity Kochi,2025-05-02,2025-05-05,J18.9,Pneumonia,Emergency Care,PrimeCover,54768.87,36768.27,Approved,3
+CLM000202,PAT000153,95,Male,Bengaluru,Narayana Health Bengaluru,2025-10-12,2025-10-16,K35.80,Acute appendicitis,Emergency Care,SecureHealth,195185.93,155312.10,Approved,4
+CLM000203,PAT000576,39,Female,Pune,Ruby Hall Clinic Pune,2025-08-31,2025-09-02,I25.10,Coronary artery disease,ICU Care,NationalCare,202579.93,0.00,Pending,2
+CLM000204,PAT000380,53,Male,Pune,Ruby Hall Clinic Pune,2025-09-29,2025-10-01,I25.10,Coronary artery disease,ICU Care,NationalCare,76247.88,61564.47,Approved,2
+CLM000205,PAT000573,12,Male,Delhi,Max Healthcare Delhi,2025-01-27,2025-01-29,S82.90XA,Lower leg fracture,Physiotherapy,HealthSure,231083.06,211809.29,Approved,2
+CLM000206,PAT000491,28,Female,Kochi,Aster Medcity Kochi,2025-06-05,2025-06-19,E11.9,Type 2 diabetes,Surgery,NationalCare,284859.14,284816.47,Approved,14
+CLM000207,PAT000268,32,Male,Delhi,Max Healthcare Delhi,2025-07-23,2025-08-06,C50.919,Breast cancer,ICU Care,WellLife,86749.45,67295.09,Approved,14
+CLM000208,PAT000227,47,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-27,2025-08-28,J45.909,Asthma,ICU Care,NationalCare,84641.80,71681.76,Approved,1
+CLM000209,PAT000584,95,Female,Mumbai,Kokilaben Hospital Mumbai,2025-10-11,2025-10-25,S82.90XA,Lower leg fracture,Emergency Care,SecureHealth,69171.83,50530.47,Approved,14
+CLM000210,PAT000361,32,Male,Kochi,Aster Medcity Kochi,2025-05-12,2025-05-19,J45.909,Asthma,Emergency Care,SecureHealth,104377.24,0.00,Rejected,7
+CLM000211,PAT000077,22,Female,Pune,Ruby Hall Clinic Pune,2025-09-08,2025-09-10,C50.919,Breast cancer,Emergency Care,HealthSure,119200.87,0.00,Rejected,2
+CLM000212,PAT000633,86,Female,Chennai,Apollo Hospitals Chennai,2025-07-31,2025-08-02,I25.10,Coronary artery disease,Medication,NationalCare,11500.27,8977.34,Approved,2
+CLM000213,PAT000282,82,Male,Gurugram,Medanta Gurugram,2025-09-05,2025-09-10,E11.9,Type 2 diabetes,Medication,PrimeCover,126015.97,105260.66,Approved,5
+CLM000214,PAT000635,69,Male,Chennai,Apollo Hospitals Chennai,2025-09-15,2025-09-22,M17.9,Osteoarthritis of knee,Surgery,HealthSure,254240.28,186698.58,Approved,7
+CLM000215,PAT000308,68,Female,Kochi,Aster Medcity Kochi,2025-05-17,2025-05-24,I10,Essential hypertension,ICU Care,SecureHealth,103960.48,92944.07,Approved,7
+CLM000216,PAT000010,88,Male,Bengaluru,Fortis Bengaluru,2025-12-01,2025-12-22,E11.9,Type 2 diabetes,Medication,SecureHealth,86452.56,57892.11,Approved,21
+CLM000217,PAT000236,90,Female,Hyderabad,Care Hospitals Hyderabad,2025-08-11,2025-08-16,K35.80,Acute appendicitis,Physiotherapy,HealthSure,241499.60,0.00,Pending,5
+CLM000218,PAT000323,28,Male,Gurugram,Medanta Gurugram,2025-09-01,2025-09-04,I10,Essential hypertension,Emergency Care,WellLife,243856.12,161314.63,Approved,3
+CLM000219,PAT000399,3,Male,Gurugram,Medanta Gurugram,2025-03-15,2025-03-22,M17.9,Osteoarthritis of knee,Medication,WellLife,43866.65,41327.99,Approved,7
+CLM000220,PAT000055,87,Male,Kochi,Aster Medcity Kochi,2025-07-16,2025-07-23,J18.9,Pneumonia,Emergency Care,HealthSure,113655.37,0.00,Pending,7
+CLM000221,PAT000462,13,Female,Bengaluru,Fortis Bengaluru,2025-06-24,2025-06-29,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,291028.50,253760.27,Approved,5
+CLM000222,PAT000076,63,Female,Pune,Ruby Hall Clinic Pune,2025-07-12,2025-07-15,S82.90XA,Lower leg fracture,Emergency Care,SecureHealth,30146.51,28015.73,Approved,3
+CLM000223,PAT000316,11,Female,Bengaluru,Narayana Health Bengaluru,2025-12-31,2026-01-07,J18.9,Pneumonia,Emergency Care,SecureHealth,73485.46,47899.17,Approved,7
+CLM000224,PAT000092,57,Female,Mumbai,Kokilaben Hospital Mumbai,2025-02-22,2025-02-24,J18.9,Pneumonia,Diagnostic Procedure,SecureHealth,127354.18,87384.39,Approved,2
+CLM000225,PAT000573,46,Male,Gurugram,Medanta Gurugram,2025-11-03,2025-11-10,M17.9,Osteoarthritis of knee,Medication,WellLife,93891.19,0.00,Rejected,7
+CLM000226,PAT000283,32,Male,Pune,Manipal Hospital Pune,2025-12-17,2025-12-20,J18.9,Pneumonia,ICU Care,WellLife,63885.30,45264.18,Approved,3
+CLM000227,PAT000312,54,Female,Bengaluru,Fortis Bengaluru,2025-07-04,2025-07-06,I25.10,Coronary artery disease,Emergency Care,SecureHealth,136807.52,94047.01,Approved,2
+CLM000228,PAT000609,1,Male,Kochi,Aster Medcity Kochi,2025-11-14,2025-11-17,K35.80,Acute appendicitis,Diagnostic Procedure,WellLife,97589.23,0.00,Rejected,3
+CLM000229,PAT000503,18,Female,Gurugram,Medanta Gurugram,2025-12-22,2025-12-24,K35.80,Acute appendicitis,Surgery,SecureHealth,290843.50,259791.66,Approved,2
+CLM000230,PAT000185,74,Male,Kochi,Aster Medcity Kochi,2025-07-12,2025-07-15,M17.9,Osteoarthritis of knee,ICU Care,HealthSure,262814.30,262562.71,Approved,3
+CLM000231,PAT000419,88,Male,Chennai,Apollo Hospitals Chennai,2025-08-25,2025-09-08,I25.10,Coronary artery disease,Diagnostic Procedure,WellLife,212600.14,201274.03,Approved,14
+CLM000232,PAT000491,87,Male,Mumbai,Kokilaben Hospital Mumbai,2025-05-04,2025-05-06,J18.9,Pneumonia,Emergency Care,SecureHealth,196373.00,195733.85,Approved,2
+CLM000233,PAT000112,75,Female,Pune,Ruby Hall Clinic Pune,2025-12-21,2025-12-24,E11.9,Type 2 diabetes,ICU Care,PrimeCover,136811.08,0.00,Pending,3
+CLM000234,PAT000109,32,Male,Kochi,Aster Medcity Kochi,2025-03-27,2025-04-01,E11.9,Type 2 diabetes,Physiotherapy,SecureHealth,289060.13,268444.61,Approved,5
+CLM000235,PAT000603,2,Female,Delhi,Max Healthcare Delhi,2025-09-19,2025-09-26,C50.919,Breast cancer,Physiotherapy,PrimeCover,54766.78,44474.58,Approved,7
+CLM000236,PAT000146,89,Male,Kochi,Aster Medcity Kochi,2025-01-13,2025-01-17,N18.9,Chronic kidney disease,Diagnostic Procedure,HealthSure,35504.50,0.00,Pending,4
+CLM000237,PAT000308,45,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-16,2025-04-20,K35.80,Acute appendicitis,Diagnostic Procedure,HealthSure,99268.23,75604.50,Approved,4
+CLM000238,PAT000529,6,Male,Bengaluru,Fortis Bengaluru,2025-01-12,2025-01-22,I10,Essential hypertension,Emergency Care,NationalCare,261448.73,0.00,Rejected,10
+CLM000239,PAT000406,23,Male,Kochi,Aster Medcity Kochi,2025-10-14,2025-10-17,J45.909,Asthma,Surgery,SecureHealth,146461.38,128894.48,Approved,3
+CLM000240,PAT000065,4,Male,Delhi,Max Healthcare Delhi,2025-08-19,2025-08-23,M17.9,Osteoarthritis of knee,Medication,NationalCare,51891.39,0.00,Rejected,4
+CLM000241,PAT000541,74,Female,Pune,Ruby Hall Clinic Pune,2025-04-06,2025-04-09,I25.10,Coronary artery disease,Diagnostic Procedure,HealthSure,62704.04,0.00,Pending,3
+CLM000242,PAT000305,82,Female,Bengaluru,Narayana Health Bengaluru,2025-11-09,2025-11-12,I10,Essential hypertension,ICU Care,WellLife,218524.58,204278.61,Approved,3
+CLM000243,PAT000611,79,Male,Pune,Manipal Hospital Pune,2025-06-10,2025-06-11,N18.9,Chronic kidney disease,Medication,NationalCare,85190.79,66956.74,Approved,1
+CLM000244,PAT000323,18,Male,Bengaluru,Narayana Health Bengaluru,2025-04-06,2025-04-10,C50.919,Breast cancer,Emergency Care,NationalCare,126834.01,88670.14,Approved,4
+CLM000245,PAT000426,58,Male,Kochi,Aster Medcity Kochi,2025-01-05,2025-01-09,I25.10,Coronary artery disease,Diagnostic Procedure,PrimeCover,114757.54,102093.34,Approved,4
+CLM000246,PAT000469,91,Male,Hyderabad,Care Hospitals Hyderabad,2025-03-27,2025-03-28,E11.9,Type 2 diabetes,Surgery,WellLife,19521.14,14661.05,Approved,1
+CLM000247,PAT000376,73,Male,Hyderabad,Care Hospitals Hyderabad,2025-10-09,2025-10-13,S82.90XA,Lower leg fracture,Medication,WellLife,191369.21,0.00,Rejected,4
+CLM000248,PAT000461,70,Male,Chennai,Apollo Hospitals Chennai,2025-08-14,2025-08-18,M17.9,Osteoarthritis of knee,Medication,NationalCare,69673.66,0.00,Pending,4
+CLM000249,PAT000625,34,Female,Bengaluru,Fortis Bengaluru,2025-08-13,2025-08-23,I10,Essential hypertension,Surgery,NationalCare,204461.62,157991.75,Approved,10
+CLM000250,PAT000332,81,Female,Gurugram,Medanta Gurugram,2025-03-13,2025-03-20,I25.10,Coronary artery disease,Medication,PrimeCover,80480.98,67488.85,Approved,7
+CLM000251,PAT000422,91,Female,Gurugram,Medanta Gurugram,2025-05-17,2025-05-31,C50.919,Breast cancer,Emergency Care,HealthSure,38996.34,0.00,Rejected,14
+CLM000252,PAT000403,8,Other,Pune,Manipal Hospital Pune,2025-12-26,2026-01-05,I25.10,Coronary artery disease,Surgery,WellLife,211464.70,0.00,Rejected,10
+CLM000253,PAT000378,63,Female,Mumbai,Kokilaben Hospital Mumbai,2025-11-18,2025-11-21,J45.909,Asthma,Medication,HealthSure,91508.20,0.00,Rejected,3
+CLM000254,PAT000548,59,Male,Kochi,Aster Medcity Kochi,2025-10-25,2025-10-26,I10,Essential hypertension,Emergency Care,SecureHealth,147862.63,140105.34,Approved,1
+CLM000255,PAT000352,51,Female,Bengaluru,Narayana Health Bengaluru,2025-04-19,2025-04-23,K35.80,Acute appendicitis,ICU Care,WellLife,124936.26,118483.04,Approved,4
+CLM000256,PAT000439,88,Male,Chennai,Apollo Hospitals Chennai,2025-02-20,2025-02-25,J45.909,Asthma,Medication,HealthSure,261139.95,211466.26,Approved,5
+CLM000257,PAT000170,26,Other,Pune,Manipal Hospital Pune,2025-11-29,2025-12-02,N18.9,Chronic kidney disease,Medication,WellLife,60383.54,58350.43,Approved,3
+CLM000258,PAT000136,7,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-25,2026-01-01,M17.9,Osteoarthritis of knee,Emergency Care,HealthSure,167915.66,137167.34,Approved,7
+CLM000259,PAT000092,76,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-05,2025-01-06,K35.80,Acute appendicitis,Medication,SecureHealth,164969.19,120449.19,Approved,1
+CLM000260,PAT000137,94,Male,Bengaluru,Fortis Bengaluru,2025-06-10,2025-06-13,N18.9,Chronic kidney disease,Surgery,SecureHealth,190787.44,0.00,Rejected,3
+CLM000261,PAT000644,83,Other,Pune,Manipal Hospital Pune,2025-02-05,2025-02-09,E11.9,Type 2 diabetes,Physiotherapy,NationalCare,99700.03,0.00,Rejected,4
+CLM000262,PAT000360,20,Male,Gurugram,Medanta Gurugram,2025-12-18,2025-12-21,I25.10,Coronary artery disease,Medication,HealthSure,39793.25,36032.92,Approved,3
+CLM000263,PAT000292,55,Female,Pune,Manipal Hospital Pune,2025-05-07,2025-05-10,I10,Essential hypertension,Surgery,PrimeCover,138703.50,0.00,Rejected,3
+CLM000264,PAT000246,89,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-16,2025-04-20,C50.919,Breast cancer,Surgery,SecureHealth,69241.52,66767.48,Approved,4
+CLM000265,PAT000136,64,Female,Delhi,Max Healthcare Delhi,2025-09-13,2025-09-18,I10,Essential hypertension,Physiotherapy,HealthSure,311688.40,0.00,Pending,5
+CLM000266,PAT000041,50,Male,Gurugram,Medanta Gurugram,2025-08-04,2025-08-07,J18.9,Pneumonia,Diagnostic Procedure,HealthSure,14660.96,10874.98,Approved,3
+CLM000267,PAT000631,8,Male,Bengaluru,Narayana Health Bengaluru,2025-09-17,2025-09-20,C50.919,Breast cancer,Diagnostic Procedure,SecureHealth,167336.65,140194.26,Approved,3
+CLM000268,PAT000068,20,Female,Mumbai,Kokilaben Hospital Mumbai,2025-02-10,2025-02-14,I25.10,Coronary artery disease,Surgery,PrimeCover,75530.92,69271.56,Approved,4
+CLM000269,PAT000180,40,Male,Delhi,Max Healthcare Delhi,2025-01-30,2025-02-01,M17.9,Osteoarthritis of knee,Medication,SecureHealth,141716.42,125153.72,Approved,2
+CLM000270,PAT000266,16,Female,Pune,Manipal Hospital Pune,2025-12-26,2025-12-27,J45.909,Asthma,ICU Care,PrimeCover,117577.22,0.00,Rejected,1
+CLM000271,PAT000591,22,Female,Mumbai,Kokilaben Hospital Mumbai,2025-03-02,2025-03-09,E11.9,Type 2 diabetes,ICU Care,SecureHealth,64584.98,58082.12,Approved,7
+CLM000272,PAT000588,81,Female,Hyderabad,Care Hospitals Hyderabad,2025-09-19,2025-09-22,J45.909,Asthma,Physiotherapy,NationalCare,84006.44,57629.82,Approved,3
+CLM000273,PAT000037,87,Male,Delhi,Max Healthcare Delhi,2025-09-18,2025-09-19,E11.9,Type 2 diabetes,Surgery,HealthSure,106880.89,75086.99,Approved,1
+CLM000274,PAT000515,71,Male,Bengaluru,Narayana Health Bengaluru,2025-04-25,2025-04-28,M17.9,Osteoarthritis of knee,Emergency Care,WellLife,64443.37,50296.95,Approved,3
+CLM000275,PAT000319,87,Male,Pune,Manipal Hospital Pune,2025-04-25,2025-05-02,E11.9,Type 2 diabetes,Diagnostic Procedure,HealthSure,232679.65,0.00,Pending,7
+CLM000276,PAT000506,42,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-05,2025-01-08,N18.9,Chronic kidney disease,Physiotherapy,WellLife,179295.15,139652.23,Approved,3
+CLM000277,PAT000010,26,Male,Pune,Ruby Hall Clinic Pune,2025-05-06,2025-05-08,M17.9,Osteoarthritis of knee,Medication,NationalCare,123507.62,110256.65,Approved,2
+CLM000278,PAT000287,43,Female,Bengaluru,Narayana Health Bengaluru,2025-06-07,2025-06-08,C50.919,Breast cancer,Surgery,SecureHealth,111589.79,111471.03,Approved,1
+CLM000279,PAT000404,12,Female,Delhi,Max Healthcare Delhi,2025-09-24,2025-09-27,K35.80,Acute appendicitis,Diagnostic Procedure,HealthSure,133413.60,116473.47,Approved,3
+CLM000280,PAT000335,10,Male,Chennai,Apollo Hospitals Chennai,2025-08-11,2025-08-16,J18.9,Pneumonia,Surgery,WellLife,62438.84,58085.97,Approved,5
+CLM000281,PAT000417,41,Female,Delhi,Max Healthcare Delhi,2025-02-08,2025-02-22,J18.9,Pneumonia,Physiotherapy,HealthSure,42582.80,34624.90,Approved,14
+CLM000282,PAT000618,16,Male,Delhi,Max Healthcare Delhi,2025-08-20,2025-08-23,N18.9,Chronic kidney disease,Medication,HealthSure,42984.32,40372.39,Approved,3
+CLM000283,PAT000179,6,Female,Kochi,Aster Medcity Kochi,2025-03-17,2025-03-18,I25.10,Coronary artery disease,ICU Care,SecureHealth,116673.13,86461.60,Approved,1
+CLM000284,PAT000125,4,Male,Hyderabad,Care Hospitals Hyderabad,2025-10-12,2025-10-19,I25.10,Coronary artery disease,Medication,SecureHealth,32995.15,0.00,Rejected,7
+CLM000285,PAT000023,2,Female,Delhi,Max Healthcare Delhi,2025-03-08,2025-03-10,M17.9,Osteoarthritis of knee,ICU Care,HealthSure,133815.18,125045.13,Approved,2
+CLM000286,PAT000444,9,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-07,2025-03-08,K35.80,Acute appendicitis,Medication,HealthSure,269635.17,262475.31,Approved,1
+CLM000287,PAT000153,93,Female,Chennai,Apollo Hospitals Chennai,2025-07-15,2025-07-20,J18.9,Pneumonia,ICU Care,NationalCare,248706.86,200483.59,Approved,5
+CLM000288,PAT000430,5,Male,Gurugram,Medanta Gurugram,2025-05-06,2025-05-11,J45.909,Asthma,Diagnostic Procedure,PrimeCover,108558.84,85116.14,Approved,5
+CLM000289,PAT000497,26,Male,Pune,Ruby Hall Clinic Pune,2025-05-08,2025-05-13,C50.919,Breast cancer,Medication,SecureHealth,193786.89,162893.62,Approved,5
+CLM000290,PAT000288,45,Male,Pune,Ruby Hall Clinic Pune,2025-06-14,2025-06-17,J18.9,Pneumonia,Medication,WellLife,137677.92,128555.56,Approved,3
+CLM000291,PAT000058,8,Male,Hyderabad,Care Hospitals Hyderabad,2025-09-29,2025-10-02,S82.90XA,Lower leg fracture,Surgery,NationalCare,32682.39,24292.31,Approved,3
+CLM000292,PAT000368,29,Male,Bengaluru,Narayana Health Bengaluru,2025-07-01,2025-07-15,J18.9,Pneumonia,Surgery,NationalCare,136470.07,0.00,Rejected,14
+CLM000293,PAT000058,76,Female,Kochi,Aster Medcity Kochi,2025-10-18,2025-10-22,S82.90XA,Lower leg fracture,Surgery,SecureHealth,123650.78,82015.99,Approved,4
+CLM000294,PAT000332,30,Male,Chennai,Apollo Hospitals Chennai,2025-09-27,2025-10-01,K35.80,Acute appendicitis,Physiotherapy,NationalCare,202834.14,144440.41,Approved,4
+CLM000295,PAT000406,8,Female,Gurugram,Medanta Gurugram,2025-12-27,2026-01-10,I10,Essential hypertension,Physiotherapy,WellLife,283567.49,277803.45,Approved,14
+CLM000296,PAT000325,76,Female,Mumbai,Kokilaben Hospital Mumbai,2025-06-15,2025-06-17,J18.9,Pneumonia,Emergency Care,SecureHealth,197383.55,0.00,Pending,2
+CLM000297,PAT000388,23,Male,Pune,Ruby Hall Clinic Pune,2025-12-22,2026-01-01,S82.90XA,Lower leg fracture,ICU Care,NationalCare,156543.72,0.00,Rejected,10
+CLM000298,PAT000582,40,Male,Mumbai,Kokilaben Hospital Mumbai,2025-03-07,2025-03-09,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,89084.77,0.00,Pending,2
+CLM000299,PAT000244,5,Female,Kochi,Aster Medcity Kochi,2025-11-10,2025-11-12,S82.90XA,Lower leg fracture,Medication,SecureHealth,39906.93,0.00,Rejected,2
+CLM000300,PAT000070,45,Other,Pune,Manipal Hospital Pune,2025-11-22,2025-12-02,I10,Essential hypertension,Emergency Care,WellLife,101164.02,74592.21,Approved,10
+CLM000301,PAT000505,45,Female,Bengaluru,Fortis Bengaluru,2025-01-01,2025-01-02,J45.909,Asthma,Emergency Care,SecureHealth,291200.75,0.00,Pending,1
+CLM000302,PAT000302,49,Female,Bengaluru,Narayana Health Bengaluru,2025-02-21,2025-03-03,S82.90XA,Lower leg fracture,Emergency Care,NationalCare,43904.35,41534.26,Approved,10
+CLM000303,PAT000096,3,Female,Bengaluru,Fortis Bengaluru,2025-02-07,2025-02-10,M17.9,Osteoarthritis of knee,Surgery,HealthSure,124870.57,0.00,Pending,3
+CLM000304,PAT000340,44,Male,Gurugram,Medanta Gurugram,2025-09-05,2025-09-10,M17.9,Osteoarthritis of knee,Emergency Care,NationalCare,140383.22,93880.51,Approved,5
+CLM000305,PAT000563,27,Male,Bengaluru,Narayana Health Bengaluru,2025-12-23,2025-12-27,C50.919,Breast cancer,ICU Care,WellLife,69612.14,54820.66,Approved,4
+CLM000306,PAT000299,63,Female,Kochi,Aster Medcity Kochi,2025-01-02,2025-01-05,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,108859.68,78643.88,Approved,3
+CLM000307,PAT000391,11,Female,Bengaluru,Fortis Bengaluru,2025-06-07,2025-06-14,J45.909,Asthma,Diagnostic Procedure,WellLife,31099.95,22227.40,Approved,7
+CLM000308,PAT000100,48,Female,Chennai,Apollo Hospitals Chennai,2025-05-15,2025-05-18,N18.9,Chronic kidney disease,Surgery,WellLife,129186.44,115462.30,Approved,3
+CLM000309,PAT000549,11,Male,Pune,Ruby Hall Clinic Pune,2025-07-31,2025-08-21,S82.90XA,Lower leg fracture,Surgery,PrimeCover,25746.34,21444.22,Approved,21
+CLM000310,PAT000036,88,Male,Hyderabad,Care Hospitals Hyderabad,2025-10-21,2025-10-31,J45.909,Asthma,ICU Care,HealthSure,89772.47,0.00,Pending,10
+CLM000311,PAT000172,65,Male,Pune,Ruby Hall Clinic Pune,2025-10-20,2025-10-25,S82.90XA,Lower leg fracture,Surgery,HealthSure,274646.62,269750.09,Approved,5
+CLM000312,PAT000069,28,Male,Pune,Manipal Hospital Pune,2025-01-22,2025-01-25,M17.9,Osteoarthritis of knee,Surgery,NationalCare,213755.84,207082.72,Approved,3
+CLM000313,PAT000602,12,Female,Bengaluru,Narayana Health Bengaluru,2025-10-10,2025-10-13,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,253723.48,227119.11,Approved,3
+CLM000314,PAT000109,67,Male,Bengaluru,Fortis Bengaluru,2025-08-01,2025-08-03,S82.90XA,Lower leg fracture,Physiotherapy,PrimeCover,185572.62,0.00,Pending,2
+CLM000315,PAT000177,73,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-02,2025-10-12,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,153461.11,125157.71,Approved,10
+CLM000316,PAT000487,36,Female,Gurugram,Medanta Gurugram,2025-11-08,2025-11-13,M17.9,Osteoarthritis of knee,Medication,SecureHealth,238842.03,175107.69,Approved,5
+CLM000317,PAT000101,35,Male,Chennai,Apollo Hospitals Chennai,2025-06-22,2025-06-29,N18.9,Chronic kidney disease,ICU Care,WellLife,217392.75,0.00,Pending,7
+CLM000318,PAT000497,30,Female,Hyderabad,Care Hospitals Hyderabad,2025-06-14,2025-06-16,M17.9,Osteoarthritis of knee,Physiotherapy,HealthSure,48560.23,45568.40,Approved,2
+CLM000319,PAT000537,67,Male,Chennai,Apollo Hospitals Chennai,2025-09-21,2025-09-28,I10,Essential hypertension,ICU Care,PrimeCover,91623.88,0.00,Rejected,7
+CLM000320,PAT000378,73,Female,Delhi,Max Healthcare Delhi,2025-04-13,2025-04-23,I25.10,Coronary artery disease,Medication,SecureHealth,23666.45,17032.47,Approved,10
+CLM000321,PAT000486,60,Male,Bengaluru,Fortis Bengaluru,2025-12-15,2025-12-16,K35.80,Acute appendicitis,Diagnostic Procedure,PrimeCover,101045.67,0.00,Pending,1
+CLM000322,PAT000586,76,Male,Kochi,Aster Medcity Kochi,2025-03-25,2025-04-04,N18.9,Chronic kidney disease,Emergency Care,HealthSure,67162.30,47484.93,Approved,10
+CLM000323,PAT000010,28,Male,Delhi,Max Healthcare Delhi,2025-12-13,2025-12-15,M17.9,Osteoarthritis of knee,Physiotherapy,HealthSure,226925.90,0.00,Pending,2
+CLM000324,PAT000282,61,Male,Pune,Manipal Hospital Pune,2025-11-04,2025-11-11,I25.10,Coronary artery disease,ICU Care,PrimeCover,202318.08,199983.04,Approved,7
+CLM000325,PAT000524,55,Male,Kochi,Aster Medcity Kochi,2025-08-24,2025-08-26,J45.909,Asthma,ICU Care,PrimeCover,209790.37,143876.17,Approved,2
+CLM000326,PAT000284,85,Male,Kochi,Aster Medcity Kochi,2025-10-15,2025-10-20,S82.90XA,Lower leg fracture,ICU Care,WellLife,162083.55,124431.42,Approved,5
+CLM000327,PAT000615,82,Female,Mumbai,Kokilaben Hospital Mumbai,2025-05-14,2025-05-19,N18.9,Chronic kidney disease,Surgery,NationalCare,117594.25,78772.99,Approved,5
+CLM000328,PAT000598,52,Male,Pune,Manipal Hospital Pune,2025-01-14,2025-01-19,N18.9,Chronic kidney disease,ICU Care,SecureHealth,91886.83,0.00,Rejected,5
+CLM000329,PAT000368,91,Other,Delhi,Max Healthcare Delhi,2025-06-25,2025-07-02,I25.10,Coronary artery disease,Emergency Care,PrimeCover,148826.19,145735.63,Approved,7
+CLM000330,PAT000573,65,Female,Pune,Manipal Hospital Pune,2025-12-03,2025-12-13,J18.9,Pneumonia,ICU Care,HealthSure,106654.62,0.00,Rejected,10
+CLM000331,PAT000381,24,Male,Kochi,Aster Medcity Kochi,2025-12-02,2025-12-03,K35.80,Acute appendicitis,Surgery,WellLife,95350.79,0.00,Pending,1
+CLM000332,PAT000513,34,Male,Hyderabad,Care Hospitals Hyderabad,2025-03-02,2025-03-06,S82.90XA,Lower leg fracture,Physiotherapy,PrimeCover,27620.92,0.00,Pending,4
+CLM000333,PAT000469,16,Male,Bengaluru,Narayana Health Bengaluru,2025-09-29,2025-10-02,E11.9,Type 2 diabetes,Surgery,NationalCare,320738.47,319300.62,Approved,3
+CLM000334,PAT000173,19,Female,Pune,Manipal Hospital Pune,2025-02-11,2025-02-15,J18.9,Pneumonia,ICU Care,HealthSure,8962.78,8213.65,Approved,4
+CLM000335,PAT000393,74,Male,Hyderabad,Care Hospitals Hyderabad,2025-02-15,2025-02-17,M17.9,Osteoarthritis of knee,Emergency Care,SecureHealth,91625.69,0.00,Pending,2
+CLM000336,PAT000232,1,Female,Delhi,Max Healthcare Delhi,2025-07-11,2025-07-25,K35.80,Acute appendicitis,Physiotherapy,NationalCare,15099.97,13692.07,Approved,14
+CLM000337,PAT000306,89,Male,Mumbai,Kokilaben Hospital Mumbai,2025-03-08,2025-03-09,C50.919,Breast cancer,Physiotherapy,WellLife,44702.97,0.00,Rejected,1
+CLM000338,PAT000368,38,Female,Pune,Ruby Hall Clinic Pune,2025-11-02,2025-11-06,M17.9,Osteoarthritis of knee,Emergency Care,NationalCare,78808.35,0.00,Pending,4
+CLM000339,PAT000039,25,Female,Bengaluru,Narayana Health Bengaluru,2025-01-10,2025-01-12,J18.9,Pneumonia,Surgery,HealthSure,135730.73,105640.18,Approved,2
+CLM000340,PAT000427,49,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-01,2025-10-06,S82.90XA,Lower leg fracture,Medication,HealthSure,153114.12,136487.83,Approved,5
+CLM000341,PAT000277,57,Female,Pune,Ruby Hall Clinic Pune,2025-05-10,2025-05-14,J18.9,Pneumonia,Surgery,HealthSure,70354.56,62043.51,Approved,4
+CLM000342,PAT000204,80,Male,Pune,Manipal Hospital Pune,2025-08-03,2025-08-13,I10,Essential hypertension,Physiotherapy,PrimeCover,35800.87,24602.08,Approved,10
+CLM000343,PAT000213,78,Female,Mumbai,Kokilaben Hospital Mumbai,2025-09-25,2025-10-16,K35.80,Acute appendicitis,Emergency Care,SecureHealth,69203.49,57004.59,Approved,21
+CLM000344,PAT000524,89,Male,Kochi,Aster Medcity Kochi,2025-05-01,2025-05-02,I10,Essential hypertension,Medication,PrimeCover,157555.75,107378.80,Approved,1
+CLM000345,PAT000041,10,Male,Bengaluru,Fortis Bengaluru,2025-05-12,2025-05-17,J45.909,Asthma,ICU Care,WellLife,105163.96,74786.89,Approved,5
+CLM000346,PAT000367,38,Female,Kochi,Aster Medcity Kochi,2025-08-07,2025-08-14,I10,Essential hypertension,Medication,HealthSure,221311.99,157060.54,Approved,7
+CLM000347,PAT000279,57,Male,Mumbai,Kokilaben Hospital Mumbai,2025-02-17,2025-02-20,K35.80,Acute appendicitis,Surgery,HealthSure,91059.85,0.00,Pending,3
+CLM000348,PAT000164,50,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-04,2025-08-09,J18.9,Pneumonia,Medication,NationalCare,165617.05,162282.09,Approved,5
+CLM000349,PAT000134,14,Female,Gurugram,Medanta Gurugram,2025-09-05,2025-09-12,J45.909,Asthma,Surgery,PrimeCover,86555.91,57134.32,Approved,7
+CLM000350,PAT000538,62,Male,Bengaluru,Fortis Bengaluru,2025-07-30,2025-08-02,I10,Essential hypertension,ICU Care,WellLife,12965.51,0.00,Pending,3
+CLM000351,PAT000355,74,Male,Delhi,Max Healthcare Delhi,2025-12-09,2025-12-19,C50.919,Breast cancer,Physiotherapy,PrimeCover,31820.99,23452.13,Approved,10
+CLM000352,PAT000518,85,Male,Bengaluru,Narayana Health Bengaluru,2025-03-18,2025-03-28,C50.919,Breast cancer,Physiotherapy,HealthSure,12658.15,0.00,Pending,10
+CLM000353,PAT000388,61,Male,Pune,Manipal Hospital Pune,2025-02-08,2025-02-15,K35.80,Acute appendicitis,Surgery,WellLife,292201.91,212707.59,Approved,7
+CLM000354,PAT000510,52,Male,Bengaluru,Fortis Bengaluru,2025-08-24,2025-08-27,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,223323.45,154438.75,Approved,3
+CLM000355,PAT000312,84,Female,Bengaluru,Narayana Health Bengaluru,2025-07-31,2025-08-01,C50.919,Breast cancer,Medication,HealthSure,197361.84,0.00,Pending,1
+CLM000356,PAT000615,66,Male,Hyderabad,Care Hospitals Hyderabad,2025-06-24,2025-06-27,E11.9,Type 2 diabetes,Surgery,SecureHealth,76597.51,0.00,Rejected,3
+CLM000357,PAT000561,61,Male,Kochi,Aster Medcity Kochi,2025-08-20,2025-08-21,I25.10,Coronary artery disease,Medication,WellLife,81379.96,75680.88,Approved,1
+CLM000358,PAT000403,67,Female,Bengaluru,Fortis Bengaluru,2025-01-24,2025-02-03,J45.909,Asthma,Surgery,SecureHealth,33888.40,24251.90,Approved,10
+CLM000359,PAT000469,28,Female,Delhi,Max Healthcare Delhi,2025-06-23,2025-06-24,M17.9,Osteoarthritis of knee,Medication,PrimeCover,36779.01,0.00,Pending,1
+CLM000360,PAT000521,85,Male,Pune,Ruby Hall Clinic Pune,2025-03-10,2025-03-31,E11.9,Type 2 diabetes,Physiotherapy,HealthSure,126411.67,108055.72,Approved,21
+CLM000361,PAT000255,23,Male,Pune,Manipal Hospital Pune,2025-03-07,2025-03-08,S82.90XA,Lower leg fracture,Physiotherapy,WellLife,114441.94,113620.85,Approved,1
+CLM000362,PAT000525,36,Female,Kochi,Aster Medcity Kochi,2025-05-31,2025-06-04,J18.9,Pneumonia,Surgery,SecureHealth,139107.78,0.00,Pending,4
+CLM000363,PAT000354,39,Male,Pune,Ruby Hall Clinic Pune,2025-06-10,2025-06-15,C50.919,Breast cancer,Emergency Care,NationalCare,50974.05,38317.34,Approved,5
+CLM000364,PAT000428,87,Female,Pune,Manipal Hospital Pune,2025-09-15,2025-09-19,K35.80,Acute appendicitis,Emergency Care,HealthSure,186390.47,159174.14,Approved,4
+CLM000365,PAT000058,87,Male,Pune,Ruby Hall Clinic Pune,2025-05-27,2025-06-06,M17.9,Osteoarthritis of knee,Medication,PrimeCover,33801.51,22598.77,Approved,10
+CLM000366,PAT000464,26,Female,Pune,Manipal Hospital Pune,2025-05-27,2025-06-01,J18.9,Pneumonia,Medication,WellLife,51556.84,39984.33,Approved,5
+CLM000367,PAT000295,14,Male,Pune,Ruby Hall Clinic Pune,2025-04-25,2025-05-02,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,116065.50,0.00,Rejected,7
+CLM000368,PAT000454,89,Male,Bengaluru,Narayana Health Bengaluru,2025-07-18,2025-07-21,K35.80,Acute appendicitis,Physiotherapy,HealthSure,13218.59,11463.12,Approved,3
+CLM000369,PAT000192,29,Male,Kochi,Aster Medcity Kochi,2025-10-29,2025-11-02,S82.90XA,Lower leg fracture,Surgery,NationalCare,68969.78,61309.35,Approved,4
+CLM000370,PAT000339,23,Male,Bengaluru,Fortis Bengaluru,2025-07-13,2025-07-14,N18.9,Chronic kidney disease,Physiotherapy,WellLife,38004.48,28095.03,Approved,1
+CLM000371,PAT000309,60,Male,Pune,Manipal Hospital Pune,2025-01-21,2025-01-23,K35.80,Acute appendicitis,Physiotherapy,HealthSure,190857.90,180379.61,Approved,2
+CLM000372,PAT000164,63,Male,Pune,Ruby Hall Clinic Pune,2025-07-03,2025-07-04,K35.80,Acute appendicitis,Physiotherapy,NationalCare,280625.23,259631.76,Approved,1
+CLM000373,PAT000634,54,Male,Bengaluru,Narayana Health Bengaluru,2025-02-17,2025-02-20,I25.10,Coronary artery disease,Emergency Care,WellLife,76412.15,75083.18,Approved,3
+CLM000374,PAT000041,68,Female,Pune,Ruby Hall Clinic Pune,2025-11-29,2025-11-30,K35.80,Acute appendicitis,Diagnostic Procedure,NationalCare,246625.11,213921.66,Approved,1
+CLM000375,PAT000527,88,Male,Bengaluru,Narayana Health Bengaluru,2025-02-28,2025-03-03,C50.919,Breast cancer,Emergency Care,WellLife,17296.07,15906.73,Approved,3
+CLM000376,PAT000551,66,Female,Chennai,Apollo Hospitals Chennai,2025-06-01,2025-06-11,I25.10,Coronary artery disease,ICU Care,PrimeCover,29561.31,29267.77,Approved,10
+CLM000377,PAT000446,69,Female,Bengaluru,Fortis Bengaluru,2025-04-18,2025-04-23,I25.10,Coronary artery disease,Emergency Care,SecureHealth,214396.70,201546.20,Approved,5
+CLM000378,PAT000258,83,Male,Bengaluru,Fortis Bengaluru,2025-12-18,2025-12-20,J45.909,Asthma,Emergency Care,WellLife,20822.67,14831.93,Approved,2
+CLM000379,PAT000548,72,Female,Delhi,Max Healthcare Delhi,2025-05-13,2025-05-16,J45.909,Asthma,Emergency Care,SecureHealth,98123.71,86903.71,Approved,3
+CLM000380,PAT000309,1,Male,Gurugram,Medanta Gurugram,2025-02-02,2025-02-09,S82.90XA,Lower leg fracture,Medication,HealthSure,81913.93,61553.63,Approved,7
+CLM000381,PAT000559,78,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-15,2025-07-18,E11.9,Type 2 diabetes,Diagnostic Procedure,NationalCare,121521.06,95618.53,Approved,3
+CLM000382,PAT000587,38,Male,Pune,Manipal Hospital Pune,2025-06-02,2025-06-07,K35.80,Acute appendicitis,Medication,PrimeCover,231623.67,153941.86,Approved,5
+CLM000383,PAT000146,77,Female,Pune,Ruby Hall Clinic Pune,2025-02-13,2025-02-16,K35.80,Acute appendicitis,Surgery,SecureHealth,247239.35,0.00,Pending,3
+CLM000384,PAT000563,21,Female,Gurugram,Medanta Gurugram,2025-05-10,2025-05-12,J18.9,Pneumonia,Emergency Care,PrimeCover,221421.77,0.00,Pending,2
+CLM000385,PAT000132,60,Male,Bengaluru,Fortis Bengaluru,2025-05-29,2025-06-03,N18.9,Chronic kidney disease,Medication,NationalCare,174771.04,133839.28,Approved,5
+CLM000386,PAT000599,86,Male,Bengaluru,Fortis Bengaluru,2025-05-26,2025-05-31,I25.10,Coronary artery disease,ICU Care,SecureHealth,102068.62,77264.56,Approved,5
+CLM000387,PAT000447,20,Male,Kochi,Aster Medcity Kochi,2025-06-11,2025-06-25,J18.9,Pneumonia,Medication,WellLife,59570.61,54145.85,Approved,14
+CLM000388,PAT000180,36,Male,Pune,Manipal Hospital Pune,2025-12-14,2025-12-21,J45.909,Asthma,Diagnostic Procedure,SecureHealth,82131.36,69243.73,Approved,7
+CLM000389,PAT000520,83,Male,Mumbai,Kokilaben Hospital Mumbai,2025-03-13,2025-03-23,I25.10,Coronary artery disease,ICU Care,HealthSure,175358.26,0.00,Pending,10
+CLM000390,PAT000484,81,Female,Gurugram,Medanta Gurugram,2025-10-24,2025-10-27,S82.90XA,Lower leg fracture,Surgery,HealthSure,126003.59,125947.50,Approved,3
+CLM000391,PAT000373,84,Male,Kochi,Aster Medcity Kochi,2025-07-20,2025-07-22,S82.90XA,Lower leg fracture,Emergency Care,WellLife,38689.29,26374.25,Approved,2
+CLM000392,PAT000150,65,Female,Delhi,Max Healthcare Delhi,2025-11-11,2025-11-16,C50.919,Breast cancer,Surgery,SecureHealth,43277.31,36700.65,Approved,5
+CLM000393,PAT000531,95,Male,Kochi,Aster Medcity Kochi,2025-01-21,2025-01-23,J45.909,Asthma,Surgery,HealthSure,63094.51,55775.86,Approved,2
+CLM000394,PAT000593,47,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-24,2025-01-25,K35.80,Acute appendicitis,Medication,PrimeCover,147510.44,134185.59,Approved,1
+CLM000395,PAT000529,70,Male,Bengaluru,Narayana Health Bengaluru,2025-12-01,2025-12-04,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,117442.47,113629.68,Approved,3
+CLM000396,PAT000527,52,Female,Kochi,Aster Medcity Kochi,2025-09-07,2025-09-14,S82.90XA,Lower leg fracture,Medication,PrimeCover,235109.71,171746.88,Approved,7
+CLM000397,PAT000117,83,Female,Pune,Manipal Hospital Pune,2025-04-06,2025-04-08,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,155269.07,118870.69,Approved,2
+CLM000398,PAT000645,62,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-18,2025-04-22,M17.9,Osteoarthritis of knee,Medication,NationalCare,22052.82,15578.01,Approved,4
+CLM000399,PAT000020,66,Female,Gurugram,Medanta Gurugram,2025-03-17,2025-03-18,N18.9,Chronic kidney disease,Surgery,PrimeCover,281641.23,238623.81,Approved,1
+CLM000400,PAT000616,93,Male,Mumbai,Kokilaben Hospital Mumbai,2025-02-13,2025-02-15,S82.90XA,Lower leg fracture,Diagnostic Procedure,SecureHealth,45353.60,0.00,Rejected,2
+CLM000401,PAT000388,19,Male,Pune,Manipal Hospital Pune,2025-11-16,2025-11-21,N18.9,Chronic kidney disease,Surgery,WellLife,256788.26,173099.69,Approved,5
+CLM000402,PAT000630,50,Female,Chennai,Apollo Hospitals Chennai,2025-04-14,2025-04-18,C50.919,Breast cancer,Emergency Care,SecureHealth,210672.35,150019.31,Approved,4
+CLM000403,PAT000442,77,Female,Pune,Ruby Hall Clinic Pune,2025-09-15,2025-09-22,I10,Essential hypertension,Diagnostic Procedure,NationalCare,245274.57,159531.50,Approved,7
+CLM000404,PAT000590,67,Female,Chennai,Apollo Hospitals Chennai,2025-12-24,2025-12-28,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,80419.20,0.00,Rejected,4
+CLM000405,PAT000008,13,Female,Mumbai,Kokilaben Hospital Mumbai,2025-09-02,2025-09-09,I10,Essential hypertension,ICU Care,PrimeCover,232572.43,166558.46,Approved,7
+CLM000406,PAT000600,74,Male,Pune,Ruby Hall Clinic Pune,2025-01-04,2025-01-07,I25.10,Coronary artery disease,Emergency Care,WellLife,92808.86,74165.89,Approved,3
+CLM000407,PAT000495,33,Female,Pune,Ruby Hall Clinic Pune,2025-08-05,2025-08-09,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,184417.94,170462.29,Approved,4
+CLM000408,PAT000122,23,Female,Pune,Ruby Hall Clinic Pune,2025-09-05,2025-09-07,N18.9,Chronic kidney disease,Physiotherapy,WellLife,191045.58,133411.71,Approved,2
+CLM000409,PAT000399,30,Female,Pune,Manipal Hospital Pune,2025-02-21,2025-02-23,M17.9,Osteoarthritis of knee,ICU Care,PrimeCover,142181.25,95008.14,Approved,2
+CLM000410,PAT000039,82,Female,Bengaluru,Fortis Bengaluru,2025-03-16,2025-03-20,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,26329.25,17851.60,Approved,4
+CLM000411,PAT000180,93,Female,Bengaluru,Narayana Health Bengaluru,2025-11-11,2025-11-16,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,25065.33,0.00,Rejected,5
+CLM000412,PAT000238,82,Male,Chennai,Apollo Hospitals Chennai,2025-04-14,2025-04-24,C50.919,Breast cancer,ICU Care,NationalCare,19757.49,16409.28,Approved,10
+CLM000413,PAT000362,79,Female,Chennai,Apollo Hospitals Chennai,2025-07-04,2025-07-06,E11.9,Type 2 diabetes,Surgery,HealthSure,331128.18,0.00,Rejected,2
+CLM000414,PAT000597,86,Female,Gurugram,Medanta Gurugram,2025-04-13,2025-04-17,I10,Essential hypertension,Medication,PrimeCover,67048.47,0.00,Rejected,4
+CLM000415,PAT000110,45,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-26,2025-05-01,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,131904.12,104533.64,Approved,5
+CLM000416,PAT000387,72,Female,Mumbai,Kokilaben Hospital Mumbai,2025-06-24,2025-07-08,C50.919,Breast cancer,ICU Care,PrimeCover,205404.44,183419.42,Approved,14
+CLM000417,PAT000494,73,Female,Delhi,Max Healthcare Delhi,2025-06-23,2025-07-14,J45.909,Asthma,Emergency Care,SecureHealth,242396.72,0.00,Pending,21
+CLM000418,PAT000549,15,Female,Bengaluru,Narayana Health Bengaluru,2025-11-21,2025-11-28,I25.10,Coronary artery disease,Emergency Care,NationalCare,200464.25,155075.87,Approved,7
+CLM000419,PAT000488,2,Male,Mumbai,Kokilaben Hospital Mumbai,2025-05-08,2025-05-11,M17.9,Osteoarthritis of knee,Emergency Care,WellLife,28460.34,0.00,Pending,3
+CLM000420,PAT000235,41,Female,Gurugram,Medanta Gurugram,2025-05-18,2025-05-20,I25.10,Coronary artery disease,Diagnostic Procedure,NationalCare,57399.27,42641.45,Approved,2
+CLM000421,PAT000555,26,Male,Gurugram,Medanta Gurugram,2025-07-02,2025-07-04,I10,Essential hypertension,Medication,HealthSure,159540.02,137976.50,Approved,2
+CLM000422,PAT000524,6,Male,Kochi,Aster Medcity Kochi,2025-11-14,2025-11-17,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,47621.84,0.00,Rejected,3
+CLM000423,PAT000179,36,Female,Gurugram,Medanta Gurugram,2025-03-07,2025-03-08,M17.9,Osteoarthritis of knee,Diagnostic Procedure,PrimeCover,19486.63,18534.51,Approved,1
+CLM000424,PAT000266,59,Male,Pune,Ruby Hall Clinic Pune,2025-08-24,2025-08-27,E11.9,Type 2 diabetes,Medication,NationalCare,86487.37,67162.70,Approved,3
+CLM000425,PAT000382,24,Male,Delhi,Max Healthcare Delhi,2025-05-18,2025-05-22,S82.90XA,Lower leg fracture,ICU Care,WellLife,47814.66,38093.10,Approved,4
+CLM000426,PAT000242,47,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-19,2025-08-21,J18.9,Pneumonia,Physiotherapy,NationalCare,205808.68,0.00,Rejected,2
+CLM000427,PAT000646,72,Female,Bengaluru,Narayana Health Bengaluru,2025-04-11,2025-04-13,J18.9,Pneumonia,Diagnostic Procedure,HealthSure,46464.95,46392.77,Approved,2
+CLM000428,PAT000261,67,Male,Kochi,Aster Medcity Kochi,2025-09-07,2025-09-10,C50.919,Breast cancer,Physiotherapy,HealthSure,90547.08,60758.24,Approved,3
+CLM000429,PAT000264,61,Male,Bengaluru,Fortis Bengaluru,2025-08-19,2025-08-26,N18.9,Chronic kidney disease,ICU Care,WellLife,128201.37,0.00,Pending,7
+CLM000430,PAT000292,45,Female,Bengaluru,Fortis Bengaluru,2025-06-29,2025-07-09,S82.90XA,Lower leg fracture,Surgery,PrimeCover,132157.65,93975.80,Approved,10
+CLM000431,PAT000172,46,Female,Pune,Ruby Hall Clinic Pune,2025-09-07,2025-09-14,J45.909,Asthma,Medication,SecureHealth,142083.93,139925.40,Approved,7
+CLM000432,PAT000299,82,Male,Kochi,Aster Medcity Kochi,2025-08-04,2025-08-09,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,28997.24,22029.75,Approved,5
+CLM000433,PAT000024,91,Female,Bengaluru,Narayana Health Bengaluru,2025-05-19,2025-05-29,K35.80,Acute appendicitis,Emergency Care,PrimeCover,118472.68,83945.16,Approved,10
+CLM000434,PAT000562,17,Male,Mumbai,Kokilaben Hospital Mumbai,2025-12-25,2026-01-01,I25.10,Coronary artery disease,Surgery,SecureHealth,33189.69,31780.52,Approved,7
+CLM000435,PAT000400,7,Female,Bengaluru,Narayana Health Bengaluru,2025-09-26,2025-10-03,I10,Essential hypertension,Medication,WellLife,143281.70,139851.01,Approved,7
+CLM000436,PAT000334,40,Female,Mumbai,Kokilaben Hospital Mumbai,2025-08-15,2025-08-20,J18.9,Pneumonia,Physiotherapy,NationalCare,18411.55,17511.76,Approved,5
+CLM000437,PAT000578,61,Female,Pune,Ruby Hall Clinic Pune,2025-05-20,2025-05-24,J18.9,Pneumonia,Emergency Care,PrimeCover,46544.10,40533.70,Approved,4
+CLM000438,PAT000267,56,Male,Pune,Ruby Hall Clinic Pune,2025-06-08,2025-06-22,J45.909,Asthma,Physiotherapy,NationalCare,202175.02,157297.05,Approved,14
+CLM000439,PAT000489,20,Female,Chennai,Apollo Hospitals Chennai,2025-09-25,2025-10-02,J18.9,Pneumonia,ICU Care,WellLife,106290.96,103392.51,Approved,7
+CLM000440,PAT000448,39,Female,Bengaluru,Narayana Health Bengaluru,2025-05-30,2025-06-03,E11.9,Type 2 diabetes,Physiotherapy,WellLife,48678.16,0.00,Pending,4
+CLM000441,PAT000628,51,Female,Bengaluru,Narayana Health Bengaluru,2025-07-13,2025-07-15,I10,Essential hypertension,Diagnostic Procedure,NationalCare,117429.76,0.00,Rejected,2
+CLM000442,PAT000467,89,Male,Mumbai,Kokilaben Hospital Mumbai,2025-11-29,2025-12-06,N18.9,Chronic kidney disease,Diagnostic Procedure,NationalCare,221958.49,166770.37,Approved,7
+CLM000443,PAT000289,80,Female,Gurugram,Medanta Gurugram,2025-09-09,2025-09-11,E11.9,Type 2 diabetes,Surgery,HealthSure,291788.28,288962.72,Approved,2
+CLM000444,PAT000511,35,Female,Hyderabad,Care Hospitals Hyderabad,2025-01-05,2025-01-07,J18.9,Pneumonia,Medication,SecureHealth,54039.29,49986.55,Approved,2
+CLM000445,PAT000197,48,Female,Chennai,Apollo Hospitals Chennai,2025-06-19,2025-06-20,J18.9,Pneumonia,Medication,WellLife,191559.74,156035.25,Approved,1
+CLM000446,PAT000204,33,Male,Chennai,Apollo Hospitals Chennai,2025-03-04,2025-03-25,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,59760.81,0.00,Pending,21
+CLM000447,PAT000645,59,Male,Bengaluru,Fortis Bengaluru,2025-09-24,2025-09-29,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,161201.13,123008.09,Approved,5
+CLM000448,PAT000224,94,Female,Pune,Ruby Hall Clinic Pune,2025-09-24,2025-09-26,J45.909,Asthma,Emergency Care,WellLife,50569.17,0.00,Pending,2
+CLM000449,PAT000596,15,Female,Bengaluru,Narayana Health Bengaluru,2025-06-16,2025-06-17,N18.9,Chronic kidney disease,Physiotherapy,HealthSure,89988.40,89006.83,Approved,1
+CLM000450,PAT000641,89,Female,Gurugram,Medanta Gurugram,2025-03-21,2025-03-24,I10,Essential hypertension,Surgery,NationalCare,113448.65,87179.36,Approved,3
+CLM000451,PAT000356,8,Female,Pune,Manipal Hospital Pune,2025-12-26,2025-12-30,I10,Essential hypertension,Surgery,SecureHealth,56981.45,0.00,Pending,4
+CLM000452,PAT000502,57,Male,Chennai,Apollo Hospitals Chennai,2025-12-19,2025-12-22,J18.9,Pneumonia,ICU Care,HealthSure,110016.42,82858.88,Approved,3
+CLM000453,PAT000159,25,Male,Pune,Ruby Hall Clinic Pune,2025-06-28,2025-07-01,J45.909,Asthma,ICU Care,PrimeCover,252173.97,169992.19,Approved,3
+CLM000454,PAT000373,58,Female,Mumbai,Kokilaben Hospital Mumbai,2025-10-05,2025-10-08,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,86405.77,56729.88,Approved,3
+CLM000455,PAT000158,80,Female,Bengaluru,Fortis Bengaluru,2025-12-04,2025-12-25,M17.9,Osteoarthritis of knee,Surgery,PrimeCover,161729.90,0.00,Rejected,21
+CLM000456,PAT000183,79,Female,Bengaluru,Narayana Health Bengaluru,2025-11-25,2025-11-28,I10,Essential hypertension,Physiotherapy,HealthSure,22195.72,0.00,Pending,3
+CLM000457,PAT000263,5,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-09,2025-04-10,S82.90XA,Lower leg fracture,Emergency Care,SecureHealth,154355.17,138218.87,Approved,1
+CLM000458,PAT000480,7,Female,Gurugram,Medanta Gurugram,2025-02-06,2025-02-07,I25.10,Coronary artery disease,Emergency Care,SecureHealth,260494.33,0.00,Rejected,1
+CLM000459,PAT000312,82,Female,Pune,Ruby Hall Clinic Pune,2025-08-01,2025-08-11,E11.9,Type 2 diabetes,Physiotherapy,WellLife,120434.73,0.00,Rejected,10
+CLM000460,PAT000641,10,Male,Pune,Ruby Hall Clinic Pune,2025-02-19,2025-02-20,I25.10,Coronary artery disease,Physiotherapy,SecureHealth,48843.35,36000.82,Approved,1
+CLM000461,PAT000185,23,Male,Pune,Ruby Hall Clinic Pune,2025-08-01,2025-08-08,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,167563.38,115021.51,Approved,7
+CLM000462,PAT000381,71,Female,Kochi,Aster Medcity Kochi,2025-12-03,2025-12-05,S82.90XA,Lower leg fracture,Diagnostic Procedure,WellLife,245542.14,245271.46,Approved,2
+CLM000463,PAT000369,53,Male,Bengaluru,Narayana Health Bengaluru,2025-06-15,2025-06-20,S82.90XA,Lower leg fracture,Physiotherapy,NationalCare,85562.26,77913.20,Approved,5
+CLM000464,PAT000310,58,Female,Bengaluru,Narayana Health Bengaluru,2025-01-01,2025-01-08,N18.9,Chronic kidney disease,Physiotherapy,HealthSure,117670.28,0.00,Pending,7
+CLM000465,PAT000586,1,Female,Delhi,Max Healthcare Delhi,2025-04-20,2025-04-30,E11.9,Type 2 diabetes,Emergency Care,WellLife,254863.50,216566.15,Approved,10
+CLM000466,PAT000585,20,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-02,2025-07-04,N18.9,Chronic kidney disease,ICU Care,PrimeCover,60280.72,45518.32,Approved,2
+CLM000467,PAT000098,52,Male,Delhi,Max Healthcare Delhi,2025-02-09,2025-02-16,J45.909,Asthma,Surgery,SecureHealth,210347.89,179149.38,Approved,7
+CLM000468,PAT000124,77,Male,Chennai,Apollo Hospitals Chennai,2025-10-23,2025-10-26,E11.9,Type 2 diabetes,ICU Care,WellLife,234023.20,228309.79,Approved,3
+CLM000469,PAT000335,30,Male,Gurugram,Medanta Gurugram,2025-01-06,2025-01-11,M17.9,Osteoarthritis of knee,Medication,WellLife,119307.29,101139.12,Approved,5
+CLM000470,PAT000404,65,Male,Pune,Manipal Hospital Pune,2025-01-26,2025-01-31,M17.9,Osteoarthritis of knee,Diagnostic Procedure,PrimeCover,131993.44,105750.17,Approved,5
+CLM000471,PAT000134,19,Female,Bengaluru,Fortis Bengaluru,2025-09-01,2025-09-05,E11.9,Type 2 diabetes,Physiotherapy,SecureHealth,62743.89,50325.11,Approved,4
+CLM000472,PAT000253,18,Female,Delhi,Max Healthcare Delhi,2025-09-07,2025-09-10,S82.90XA,Lower leg fracture,Surgery,PrimeCover,142712.68,0.00,Rejected,3
+CLM000473,PAT000329,32,Female,Bengaluru,Narayana Health Bengaluru,2025-06-15,2025-06-20,S82.90XA,Lower leg fracture,Medication,HealthSure,158349.78,122231.42,Approved,5
+CLM000474,PAT000240,45,Male,Chennai,Apollo Hospitals Chennai,2025-06-06,2025-06-08,K35.80,Acute appendicitis,Physiotherapy,SecureHealth,144661.18,140823.99,Approved,2
+CLM000475,PAT000295,26,Male,Pune,Manipal Hospital Pune,2025-02-13,2025-02-14,E11.9,Type 2 diabetes,Surgery,PrimeCover,259453.99,0.00,Pending,1
+CLM000476,PAT000265,2,Female,Bengaluru,Fortis Bengaluru,2025-06-06,2025-06-10,E11.9,Type 2 diabetes,ICU Care,NationalCare,179438.44,150952.31,Approved,4
+CLM000477,PAT000062,71,Female,Pune,Manipal Hospital Pune,2025-12-22,2025-12-27,E11.9,Type 2 diabetes,Diagnostic Procedure,PrimeCover,247464.04,182977.32,Approved,5
+CLM000478,PAT000369,37,Female,Gurugram,Medanta Gurugram,2025-05-19,2025-05-20,E11.9,Type 2 diabetes,Medication,SecureHealth,155057.49,150328.87,Approved,1
+CLM000479,PAT000091,14,Female,Bengaluru,Narayana Health Bengaluru,2025-04-29,2025-05-20,C50.919,Breast cancer,Emergency Care,HealthSure,246287.73,211558.02,Approved,21
+CLM000480,PAT000161,24,Female,Hyderabad,Care Hospitals Hyderabad,2025-10-15,2025-10-29,E11.9,Type 2 diabetes,Medication,NationalCare,256739.15,210905.18,Approved,14
+CLM000481,PAT000031,3,Female,Kochi,Aster Medcity Kochi,2025-07-01,2025-07-06,I25.10,Coronary artery disease,Physiotherapy,WellLife,204919.86,196218.36,Approved,5
+CLM000482,PAT000628,72,Male,Delhi,Max Healthcare Delhi,2025-03-19,2025-03-22,M17.9,Osteoarthritis of knee,Emergency Care,NationalCare,30514.20,30093.47,Approved,3
+CLM000483,PAT000142,81,Male,Bengaluru,Narayana Health Bengaluru,2025-05-04,2025-05-08,M17.9,Osteoarthritis of knee,ICU Care,PrimeCover,76048.03,54934.44,Approved,4
+CLM000484,PAT000149,75,Male,Delhi,Max Healthcare Delhi,2025-03-12,2025-03-15,C50.919,Breast cancer,Surgery,SecureHealth,328028.71,0.00,Pending,3
+CLM000485,PAT000150,84,Male,Pune,Manipal Hospital Pune,2025-06-12,2025-06-13,C50.919,Breast cancer,Emergency Care,HealthSure,47855.68,0.00,Rejected,1
+CLM000486,PAT000027,94,Female,Kochi,Aster Medcity Kochi,2025-07-31,2025-08-21,N18.9,Chronic kidney disease,Diagnostic Procedure,WellLife,41954.93,29202.35,Approved,21
+CLM000487,PAT000489,79,Male,Gurugram,Medanta Gurugram,2025-10-18,2025-10-23,S82.90XA,Lower leg fracture,Surgery,NationalCare,162968.31,145180.23,Approved,5
+CLM000488,PAT000034,18,Male,Gurugram,Medanta Gurugram,2025-08-29,2025-09-03,K35.80,Acute appendicitis,Surgery,SecureHealth,111452.95,79983.20,Approved,5
+CLM000489,PAT000450,53,Male,Chennai,Apollo Hospitals Chennai,2025-05-19,2025-06-02,I25.10,Coronary artery disease,Emergency Care,NationalCare,185368.32,180638.86,Approved,14
+CLM000490,PAT000321,79,Female,Kochi,Aster Medcity Kochi,2025-08-23,2025-09-02,M17.9,Osteoarthritis of knee,Diagnostic Procedure,HealthSure,140546.72,0.00,Rejected,10
+CLM000491,PAT000044,51,Male,Gurugram,Medanta Gurugram,2025-11-01,2025-11-05,E11.9,Type 2 diabetes,Physiotherapy,HealthSure,102286.16,0.00,Rejected,4
+CLM000492,PAT000293,32,Male,Bengaluru,Narayana Health Bengaluru,2025-01-21,2025-01-25,C50.919,Breast cancer,Emergency Care,HealthSure,48915.80,46936.63,Approved,4
+CLM000493,PAT000116,60,Female,Mumbai,Kokilaben Hospital Mumbai,2025-11-10,2025-11-24,C50.919,Breast cancer,Surgery,SecureHealth,212036.00,191452.90,Approved,14
+CLM000494,PAT000207,24,Male,Pune,Ruby Hall Clinic Pune,2025-03-11,2025-03-14,K35.80,Acute appendicitis,Diagnostic Procedure,HealthSure,46883.88,42168.39,Approved,3
+CLM000495,PAT000650,59,Female,Kochi,Aster Medcity Kochi,2025-12-21,2025-12-26,J18.9,Pneumonia,Emergency Care,HealthSure,31109.49,0.00,Rejected,5
+CLM000496,PAT000344,47,Female,Bengaluru,Narayana Health Bengaluru,2025-09-19,2025-09-24,J18.9,Pneumonia,Diagnostic Procedure,PrimeCover,86737.81,0.00,Rejected,5
+CLM000497,PAT000457,73,Male,Pune,Manipal Hospital Pune,2025-03-25,2025-04-04,J18.9,Pneumonia,Emergency Care,HealthSure,95155.13,87449.53,Approved,10
+CLM000498,PAT000006,37,Male,Bengaluru,Fortis Bengaluru,2025-03-09,2025-03-30,E11.9,Type 2 diabetes,Physiotherapy,WellLife,12900.77,10637.00,Approved,21
+CLM000499,PAT000561,78,Male,Delhi,Max Healthcare Delhi,2025-04-22,2025-04-26,J45.909,Asthma,Diagnostic Procedure,SecureHealth,100097.31,65293.53,Approved,4
+CLM000500,PAT000592,36,Male,Pune,Ruby Hall Clinic Pune,2025-04-17,2025-04-18,J18.9,Pneumonia,Medication,WellLife,20538.69,0.00,Pending,1
+CLM000501,PAT000576,78,Female,Bengaluru,Fortis Bengaluru,2025-01-26,2025-01-27,J18.9,Pneumonia,Surgery,WellLife,141392.45,121348.54,Approved,1
+CLM000502,PAT000438,23,Male,Gurugram,Medanta Gurugram,2025-07-04,2025-07-18,I10,Essential hypertension,ICU Care,WellLife,84191.94,56718.71,Approved,14
+CLM000503,PAT000060,71,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-10,2025-03-12,N18.9,Chronic kidney disease,ICU Care,PrimeCover,93879.80,67890.85,Approved,2
+CLM000504,PAT000266,14,Male,Pune,Ruby Hall Clinic Pune,2025-02-14,2025-02-18,S82.90XA,Lower leg fracture,Emergency Care,WellLife,96800.80,0.00,Rejected,4
+CLM000505,PAT000185,68,Male,Gurugram,Medanta Gurugram,2025-07-01,2025-07-15,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,118175.67,97184.90,Approved,14
+CLM000506,PAT000425,79,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-10,2025-04-11,E11.9,Type 2 diabetes,Diagnostic Procedure,HealthSure,178605.79,154557.91,Approved,1
+CLM000507,PAT000308,53,Female,Kochi,Aster Medcity Kochi,2025-10-14,2025-10-21,I25.10,Coronary artery disease,Medication,NationalCare,163759.45,110331.72,Approved,7
+CLM000508,PAT000339,65,Male,Chennai,Apollo Hospitals Chennai,2025-02-28,2025-03-05,K35.80,Acute appendicitis,Diagnostic Procedure,PrimeCover,142711.73,101535.14,Approved,5
+CLM000509,PAT000550,44,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-31,2025-09-07,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,145758.96,0.00,Pending,7
+CLM000510,PAT000340,43,Female,Bengaluru,Narayana Health Bengaluru,2025-01-29,2025-02-08,N18.9,Chronic kidney disease,Physiotherapy,WellLife,126900.37,108130.43,Approved,10
+CLM000511,PAT000610,46,Female,Pune,Manipal Hospital Pune,2025-05-24,2025-06-03,K35.80,Acute appendicitis,Diagnostic Procedure,PrimeCover,217206.91,170800.26,Approved,10
+CLM000512,PAT000381,15,Male,Mumbai,Kokilaben Hospital Mumbai,2025-12-28,2026-01-07,E11.9,Type 2 diabetes,ICU Care,SecureHealth,30339.61,0.00,Pending,10
+CLM000513,PAT000095,58,Male,Mumbai,Kokilaben Hospital Mumbai,2025-04-21,2025-04-25,J18.9,Pneumonia,Medication,WellLife,194875.23,0.00,Rejected,4
+CLM000514,PAT000101,57,Male,Hyderabad,Care Hospitals Hyderabad,2025-09-14,2025-09-16,K35.80,Acute appendicitis,Diagnostic Procedure,PrimeCover,72209.77,66383.78,Approved,2
+CLM000515,PAT000609,67,Male,Pune,Manipal Hospital Pune,2025-04-16,2025-04-23,J45.909,Asthma,Diagnostic Procedure,PrimeCover,35462.99,23597.45,Approved,7
+CLM000516,PAT000206,12,Female,Chennai,Apollo Hospitals Chennai,2025-02-22,2025-02-26,N18.9,Chronic kidney disease,Medication,PrimeCover,185612.25,134280.44,Approved,4
+CLM000517,PAT000574,25,Female,Pune,Ruby Hall Clinic Pune,2025-06-13,2025-06-20,I10,Essential hypertension,ICU Care,NationalCare,42962.57,42335.50,Approved,7
+CLM000518,PAT000347,66,Female,Pune,Ruby Hall Clinic Pune,2025-06-29,2025-07-03,N18.9,Chronic kidney disease,Surgery,WellLife,131692.90,99952.56,Approved,4
+CLM000519,PAT000611,70,Female,Pune,Manipal Hospital Pune,2025-01-15,2025-01-19,E11.9,Type 2 diabetes,Medication,SecureHealth,24334.24,17341.65,Approved,4
+CLM000520,PAT000477,76,Male,Hyderabad,Care Hospitals Hyderabad,2025-11-12,2025-11-15,K35.80,Acute appendicitis,Surgery,PrimeCover,28898.55,0.00,Pending,3
+CLM000521,PAT000265,73,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-19,2025-02-23,J45.909,Asthma,Diagnostic Procedure,NationalCare,273317.04,263339.68,Approved,4
+CLM000522,PAT000290,47,Female,Kochi,Aster Medcity Kochi,2025-06-16,2025-06-20,E11.9,Type 2 diabetes,Medication,SecureHealth,34938.89,33052.83,Approved,4
+CLM000523,PAT000546,45,Male,Pune,Manipal Hospital Pune,2025-09-18,2025-09-19,I10,Essential hypertension,ICU Care,PrimeCover,151947.90,0.00,Rejected,1
+CLM000524,PAT000606,60,Female,Bengaluru,Narayana Health Bengaluru,2025-05-03,2025-05-08,C50.919,Breast cancer,Surgery,SecureHealth,87420.76,81727.09,Approved,5
+CLM000525,PAT000588,56,Male,Bengaluru,Narayana Health Bengaluru,2025-10-18,2025-10-25,C50.919,Breast cancer,Emergency Care,NationalCare,45816.50,41637.05,Approved,7
+CLM000526,PAT000611,63,Female,Gurugram,Medanta Gurugram,2025-08-26,2025-08-29,I10,Essential hypertension,Diagnostic Procedure,NationalCare,71742.31,61654.67,Approved,3
+CLM000527,PAT000299,49,Female,Chennai,Apollo Hospitals Chennai,2025-02-16,2025-02-18,J18.9,Pneumonia,Physiotherapy,HealthSure,185130.99,149686.00,Approved,2
+CLM000528,PAT000446,50,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-11,2025-04-13,K35.80,Acute appendicitis,ICU Care,PrimeCover,198304.32,192647.80,Approved,2
+CLM000529,PAT000064,92,Other,Kochi,Aster Medcity Kochi,2025-02-15,2025-02-19,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,219429.38,0.00,Pending,4
+CLM000530,PAT000404,48,Male,Chennai,Apollo Hospitals Chennai,2025-01-01,2025-01-06,K35.80,Acute appendicitis,Medication,WellLife,227404.01,203703.43,Approved,5
+CLM000531,PAT000369,81,Female,Bengaluru,Narayana Health Bengaluru,2025-07-27,2025-07-30,C50.919,Breast cancer,Surgery,NationalCare,107596.90,84421.42,Approved,3
+CLM000532,PAT000140,54,Female,Pune,Manipal Hospital Pune,2025-03-10,2025-03-11,E11.9,Type 2 diabetes,Surgery,SecureHealth,154356.72,0.00,Pending,1
+CLM000533,PAT000461,11,Female,Bengaluru,Narayana Health Bengaluru,2025-08-22,2025-09-01,S82.90XA,Lower leg fracture,Diagnostic Procedure,PrimeCover,47053.52,39676.35,Approved,10
+CLM000534,PAT000591,50,Female,Pune,Manipal Hospital Pune,2025-08-06,2025-08-11,S82.90XA,Lower leg fracture,Diagnostic Procedure,NationalCare,170525.17,166142.26,Approved,5
+CLM000535,PAT000540,47,Female,Chennai,Apollo Hospitals Chennai,2025-10-18,2025-10-22,K35.80,Acute appendicitis,Medication,PrimeCover,109139.30,76368.11,Approved,4
+CLM000536,PAT000649,36,Female,Bengaluru,Fortis Bengaluru,2025-09-25,2025-10-05,I10,Essential hypertension,Surgery,SecureHealth,146709.62,129698.79,Approved,10
+CLM000537,PAT000340,70,Male,Mumbai,Kokilaben Hospital Mumbai,2025-11-10,2025-11-11,K35.80,Acute appendicitis,Physiotherapy,HealthSure,106215.41,86483.92,Approved,1
+CLM000538,PAT000485,54,Female,Mumbai,Kokilaben Hospital Mumbai,2025-05-29,2025-05-31,S82.90XA,Lower leg fracture,Emergency Care,WellLife,175212.99,117654.86,Approved,2
+CLM000539,PAT000285,75,Female,Chennai,Apollo Hospitals Chennai,2025-12-03,2025-12-24,S82.90XA,Lower leg fracture,Medication,WellLife,109890.11,74384.81,Approved,21
+CLM000540,PAT000155,33,Female,Mumbai,Kokilaben Hospital Mumbai,2025-05-21,2025-05-31,E11.9,Type 2 diabetes,Emergency Care,HealthSure,139452.17,0.00,Pending,10
+CLM000541,PAT000352,85,Female,Pune,Manipal Hospital Pune,2025-05-14,2025-05-21,I25.10,Coronary artery disease,Diagnostic Procedure,NationalCare,200169.20,0.00,Pending,7
+CLM000542,PAT000172,11,Male,Gurugram,Medanta Gurugram,2025-03-20,2025-03-30,M17.9,Osteoarthritis of knee,Diagnostic Procedure,NationalCare,155142.02,0.00,Rejected,10
+CLM000543,PAT000546,27,Male,Kochi,Aster Medcity Kochi,2025-01-28,2025-02-02,I10,Essential hypertension,Medication,NationalCare,105104.00,85837.72,Approved,5
+CLM000544,PAT000392,30,Female,Bengaluru,Narayana Health Bengaluru,2025-08-31,2025-09-02,C50.919,Breast cancer,Diagnostic Procedure,HealthSure,67899.67,0.00,Rejected,2
+CLM000545,PAT000280,87,Female,Pune,Ruby Hall Clinic Pune,2025-12-16,2025-12-30,I10,Essential hypertension,Physiotherapy,WellLife,279979.79,271948.49,Approved,14
+CLM000546,PAT000346,43,Female,Bengaluru,Fortis Bengaluru,2025-05-11,2025-05-16,M17.9,Osteoarthritis of knee,Diagnostic Procedure,NationalCare,177579.02,127541.51,Approved,5
+CLM000547,PAT000360,87,Male,Pune,Manipal Hospital Pune,2025-06-10,2025-06-14,E11.9,Type 2 diabetes,Medication,HealthSure,93332.28,83058.71,Approved,4
+CLM000548,PAT000614,29,Male,Mumbai,Kokilaben Hospital Mumbai,2025-04-09,2025-04-10,S82.90XA,Lower leg fracture,Medication,HealthSure,267048.62,251669.48,Approved,1
+CLM000549,PAT000189,82,Female,Bengaluru,Fortis Bengaluru,2025-02-14,2025-02-24,J18.9,Pneumonia,Diagnostic Procedure,PrimeCover,201605.50,138865.02,Approved,10
+CLM000550,PAT000284,33,Female,Bengaluru,Fortis Bengaluru,2025-11-24,2025-11-28,N18.9,Chronic kidney disease,Diagnostic Procedure,WellLife,61728.74,0.00,Rejected,4
+CLM000551,PAT000206,8,Female,Kochi,Aster Medcity Kochi,2025-01-31,2025-02-02,N18.9,Chronic kidney disease,Surgery,SecureHealth,27298.33,0.00,Pending,2
+CLM000552,PAT000266,79,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-25,2025-02-27,M17.9,Osteoarthritis of knee,Surgery,PrimeCover,150228.44,0.00,Pending,2
+CLM000553,PAT000400,14,Female,Bengaluru,Fortis Bengaluru,2025-10-20,2025-10-27,J45.909,Asthma,Medication,SecureHealth,41391.91,40419.73,Approved,7
+CLM000554,PAT000072,35,Female,Kochi,Aster Medcity Kochi,2025-07-20,2025-07-24,C50.919,Breast cancer,Emergency Care,SecureHealth,108352.35,98028.39,Approved,4
+CLM000555,PAT000342,70,Female,Bengaluru,Narayana Health Bengaluru,2025-12-19,2025-12-26,J45.909,Asthma,Medication,PrimeCover,121971.16,0.00,Pending,7
+CLM000556,PAT000297,88,Female,Chennai,Apollo Hospitals Chennai,2025-11-20,2025-12-11,I10,Essential hypertension,ICU Care,PrimeCover,221897.35,209562.87,Approved,21
+CLM000557,PAT000087,83,Female,Pune,Ruby Hall Clinic Pune,2025-01-21,2025-02-11,I25.10,Coronary artery disease,ICU Care,SecureHealth,242363.90,188011.71,Approved,21
+CLM000558,PAT000316,81,Female,Delhi,Max Healthcare Delhi,2025-03-13,2025-03-14,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,58092.98,53878.84,Approved,1
+CLM000559,PAT000536,64,Male,Hyderabad,Care Hospitals Hyderabad,2025-01-09,2025-01-10,E11.9,Type 2 diabetes,ICU Care,HealthSure,92083.93,80927.73,Approved,1
+CLM000560,PAT000634,59,Male,Pune,Ruby Hall Clinic Pune,2025-03-18,2025-03-25,I25.10,Coronary artery disease,Medication,HealthSure,177951.36,116855.68,Approved,7
+CLM000561,PAT000109,6,Female,Pune,Manipal Hospital Pune,2025-01-08,2025-01-10,E11.9,Type 2 diabetes,ICU Care,HealthSure,103321.62,88532.67,Approved,2
+CLM000562,PAT000412,15,Male,Gurugram,Medanta Gurugram,2025-04-23,2025-04-24,I25.10,Coronary artery disease,Diagnostic Procedure,WellLife,204776.54,0.00,Pending,1
+CLM000563,PAT000426,42,Female,Gurugram,Medanta Gurugram,2025-10-07,2025-10-09,I25.10,Coronary artery disease,Medication,PrimeCover,45883.12,34222.51,Approved,2
+CLM000564,PAT000628,22,Male,Pune,Ruby Hall Clinic Pune,2025-03-26,2025-03-29,S82.90XA,Lower leg fracture,Medication,NationalCare,32653.03,0.00,Rejected,3
+CLM000565,PAT000488,49,Male,Chennai,Apollo Hospitals Chennai,2025-09-07,2025-09-08,E11.9,Type 2 diabetes,Surgery,HealthSure,168853.13,126522.67,Approved,1
+CLM000566,PAT000185,89,Female,Pune,Manipal Hospital Pune,2025-11-24,2025-11-27,J45.909,Asthma,Diagnostic Procedure,NationalCare,266768.62,176912.26,Approved,3
+CLM000567,PAT000543,92,Male,Bengaluru,Fortis Bengaluru,2025-11-18,2025-11-28,N18.9,Chronic kidney disease,ICU Care,SecureHealth,8863.67,6125.93,Approved,10
+CLM000568,PAT000486,13,Male,Pune,Ruby Hall Clinic Pune,2025-09-17,2025-09-19,I25.10,Coronary artery disease,ICU Care,HealthSure,49635.53,0.00,Rejected,2
+CLM000569,PAT000465,64,Female,Chennai,Apollo Hospitals Chennai,2025-01-28,2025-02-02,N18.9,Chronic kidney disease,Surgery,SecureHealth,60575.34,58244.88,Approved,5
+CLM000570,PAT000456,6,Female,Chennai,Apollo Hospitals Chennai,2025-10-03,2025-10-05,E11.9,Type 2 diabetes,Diagnostic Procedure,PrimeCover,35503.74,0.00,Pending,2
+CLM000571,PAT000205,76,Male,Bengaluru,Narayana Health Bengaluru,2025-04-12,2025-04-19,K35.80,Acute appendicitis,Surgery,HealthSure,75404.96,68483.67,Approved,7
+CLM000572,PAT000383,49,Male,Bengaluru,Fortis Bengaluru,2025-08-30,2025-09-03,E11.9,Type 2 diabetes,Diagnostic Procedure,NationalCare,53845.99,38355.64,Approved,4
+CLM000573,PAT000140,18,Female,Delhi,Max Healthcare Delhi,2025-11-20,2025-11-23,N18.9,Chronic kidney disease,Surgery,WellLife,37492.98,25153.22,Approved,3
+CLM000574,PAT000627,15,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-03,2025-08-05,K35.80,Acute appendicitis,Surgery,WellLife,139402.87,0.00,Rejected,2
+CLM000575,PAT000286,22,Male,Pune,Ruby Hall Clinic Pune,2025-04-28,2025-04-29,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,136224.28,0.00,Rejected,1
+CLM000576,PAT000006,2,Male,Delhi,Max Healthcare Delhi,2025-05-07,2025-05-10,S82.90XA,Lower leg fracture,Surgery,PrimeCover,272449.42,0.00,Pending,3
+CLM000577,PAT000101,54,Other,Chennai,Apollo Hospitals Chennai,2025-08-29,2025-09-05,C50.919,Breast cancer,Medication,SecureHealth,120947.31,112397.08,Approved,7
+CLM000578,PAT000017,58,Male,Bengaluru,Fortis Bengaluru,2025-10-13,2025-10-20,M17.9,Osteoarthritis of knee,Surgery,NationalCare,82061.21,82031.10,Approved,7
+CLM000579,PAT000416,62,Male,Pune,Manipal Hospital Pune,2025-12-27,2025-12-31,S82.90XA,Lower leg fracture,Emergency Care,PrimeCover,17208.29,15834.07,Approved,4
+CLM000580,PAT000304,24,Male,Kochi,Aster Medcity Kochi,2025-11-17,2025-11-21,E11.9,Type 2 diabetes,Emergency Care,HealthSure,87647.31,73257.56,Approved,4
+CLM000581,PAT000528,55,Male,Gurugram,Medanta Gurugram,2025-10-05,2025-10-09,I25.10,Coronary artery disease,Emergency Care,HealthSure,143919.52,140506.49,Approved,4
+CLM000582,PAT000069,87,Female,Chennai,Apollo Hospitals Chennai,2025-02-26,2025-03-01,J45.909,Asthma,Physiotherapy,HealthSure,83561.61,70657.75,Approved,3
+CLM000583,PAT000595,72,Male,Delhi,Max Healthcare Delhi,2025-03-12,2025-04-02,I25.10,Coronary artery disease,Physiotherapy,HealthSure,151831.26,0.00,Rejected,21
+CLM000584,PAT000498,90,Female,Delhi,Max Healthcare Delhi,2025-06-14,2025-06-17,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,65599.19,50565.78,Approved,3
+CLM000585,PAT000068,65,Male,Bengaluru,Fortis Bengaluru,2025-08-29,2025-09-03,C50.919,Breast cancer,ICU Care,SecureHealth,144054.24,0.00,Rejected,5
+CLM000586,PAT000509,25,Male,Hyderabad,Care Hospitals Hyderabad,2025-02-14,2025-02-15,J18.9,Pneumonia,ICU Care,HealthSure,34314.06,30676.04,Approved,1
+CLM000587,PAT000022,20,Male,Pune,Ruby Hall Clinic Pune,2025-11-18,2025-11-19,M17.9,Osteoarthritis of knee,Emergency Care,PrimeCover,262592.76,209298.38,Approved,1
+CLM000588,PAT000335,38,Female,Chennai,Apollo Hospitals Chennai,2025-04-29,2025-05-09,C50.919,Breast cancer,Emergency Care,WellLife,93428.85,81854.69,Approved,10
+CLM000589,PAT000233,63,Male,Pune,Ruby Hall Clinic Pune,2025-10-08,2025-10-11,N18.9,Chronic kidney disease,Physiotherapy,NationalCare,243314.74,225368.74,Approved,3
+CLM000590,PAT000187,62,Female,Mumbai,Kokilaben Hospital Mumbai,2025-01-25,2025-01-27,N18.9,Chronic kidney disease,Diagnostic Procedure,NationalCare,143424.66,120098.19,Approved,2
+CLM000591,PAT000576,23,Male,Pune,Manipal Hospital Pune,2025-03-24,2025-03-26,E11.9,Type 2 diabetes,ICU Care,PrimeCover,37360.84,26697.08,Approved,2
+CLM000592,PAT000512,91,Female,Kochi,Aster Medcity Kochi,2025-06-26,2025-06-28,J45.909,Asthma,Physiotherapy,NationalCare,121563.97,80077.08,Approved,2
+CLM000593,PAT000588,19,Male,Kochi,Aster Medcity Kochi,2025-03-21,2025-03-22,C50.919,Breast cancer,Physiotherapy,WellLife,151325.30,145815.86,Approved,1
+CLM000594,PAT000316,86,Female,Gurugram,Medanta Gurugram,2025-08-15,2025-08-18,I10,Essential hypertension,Emergency Care,SecureHealth,244311.88,205914.85,Approved,3
+CLM000595,PAT000285,4,Female,Delhi,Max Healthcare Delhi,2025-08-17,2025-08-20,K35.80,Acute appendicitis,Medication,PrimeCover,149661.98,108916.56,Approved,3
+CLM000596,PAT000058,26,Female,Pune,Ruby Hall Clinic Pune,2025-08-17,2025-08-22,I10,Essential hypertension,Physiotherapy,SecureHealth,49771.73,42892.14,Approved,5
+CLM000597,PAT000575,86,Female,Pune,Manipal Hospital Pune,2025-08-07,2025-08-10,K35.80,Acute appendicitis,Medication,WellLife,79259.99,63879.72,Approved,3
+CLM000598,PAT000613,12,Female,Hyderabad,Care Hospitals Hyderabad,2025-08-01,2025-08-08,N18.9,Chronic kidney disease,Surgery,SecureHealth,175736.73,165619.40,Approved,7
+CLM000599,PAT000007,12,Female,Mumbai,Kokilaben Hospital Mumbai,2025-09-01,2025-09-22,C50.919,Breast cancer,ICU Care,HealthSure,263513.90,205941.47,Approved,21
+CLM000600,PAT000391,53,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-01,2025-08-03,J45.909,Asthma,Emergency Care,PrimeCover,184509.82,131943.39,Approved,2
+CLM000601,PAT000158,38,Male,Chennai,Apollo Hospitals Chennai,2025-06-04,2025-06-14,N18.9,Chronic kidney disease,Diagnostic Procedure,PrimeCover,179386.96,166278.59,Approved,10
+CLM000602,PAT000123,34,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-05,2025-03-10,N18.9,Chronic kidney disease,Diagnostic Procedure,NationalCare,111556.38,82067.86,Approved,5
+CLM000603,PAT000123,36,Male,Bengaluru,Fortis Bengaluru,2025-11-03,2025-11-10,S82.90XA,Lower leg fracture,Diagnostic Procedure,PrimeCover,98800.65,87939.44,Approved,7
+CLM000604,PAT000366,48,Male,Gurugram,Medanta Gurugram,2025-01-09,2025-01-19,J18.9,Pneumonia,Physiotherapy,HealthSure,40899.71,36509.09,Approved,10
+CLM000605,PAT000199,21,Female,Kochi,Aster Medcity Kochi,2025-08-03,2025-08-08,K35.80,Acute appendicitis,Medication,WellLife,68469.81,46346.48,Approved,5
+CLM000606,PAT000372,81,Female,Bengaluru,Fortis Bengaluru,2025-11-03,2025-11-10,C50.919,Breast cancer,ICU Care,WellLife,210796.00,159230.09,Approved,7
+CLM000607,PAT000167,13,Male,Kochi,Aster Medcity Kochi,2025-03-15,2025-03-16,C50.919,Breast cancer,ICU Care,WellLife,192677.73,187343.94,Approved,1
+CLM000608,PAT000117,14,Female,Pune,Ruby Hall Clinic Pune,2025-04-24,2025-05-04,C50.919,Breast cancer,Physiotherapy,PrimeCover,218759.67,0.00,Rejected,10
+CLM000609,PAT000612,54,Female,Bengaluru,Fortis Bengaluru,2025-03-01,2025-03-08,E11.9,Type 2 diabetes,Diagnostic Procedure,WellLife,72454.53,67814.80,Approved,7
+CLM000610,PAT000146,67,Male,Kochi,Aster Medcity Kochi,2025-03-30,2025-04-04,E11.9,Type 2 diabetes,Emergency Care,HealthSure,55018.19,0.00,Pending,5
+CLM000611,PAT000442,89,Female,Pune,Manipal Hospital Pune,2025-04-18,2025-04-20,I10,Essential hypertension,Diagnostic Procedure,HealthSure,28757.40,0.00,Rejected,2
+CLM000612,PAT000011,6,Female,Chennai,Apollo Hospitals Chennai,2025-12-04,2025-12-08,E11.9,Type 2 diabetes,Diagnostic Procedure,HealthSure,248831.26,188010.94,Approved,4
+CLM000613,PAT000285,13,Male,Gurugram,Medanta Gurugram,2025-04-16,2025-04-20,I25.10,Coronary artery disease,Surgery,WellLife,18601.94,16949.52,Approved,4
+CLM000614,PAT000015,75,Female,Pune,Manipal Hospital Pune,2025-09-14,2025-09-21,S82.90XA,Lower leg fracture,Surgery,PrimeCover,130709.06,111409.45,Approved,7
+CLM000615,PAT000487,68,Female,Delhi,Max Healthcare Delhi,2025-05-25,2025-05-27,C50.919,Breast cancer,Medication,HealthSure,257923.68,0.00,Pending,2
+CLM000616,PAT000418,47,Male,Pune,Manipal Hospital Pune,2025-08-14,2025-08-19,I10,Essential hypertension,Surgery,WellLife,304258.22,252530.63,Approved,5
+CLM000617,PAT000571,15,Male,Kochi,Aster Medcity Kochi,2025-03-05,2025-03-09,C50.919,Breast cancer,Surgery,SecureHealth,186903.75,0.00,Rejected,4
+CLM000618,PAT000232,93,Female,Kochi,Aster Medcity Kochi,2025-09-10,2025-09-11,N18.9,Chronic kidney disease,Diagnostic Procedure,PrimeCover,178183.93,168273.62,Approved,1
+CLM000619,PAT000504,71,Female,Bengaluru,Narayana Health Bengaluru,2025-04-07,2025-04-17,J45.909,Asthma,Emergency Care,WellLife,46961.17,0.00,Pending,10
+CLM000620,PAT000173,87,Female,Hyderabad,Care Hospitals Hyderabad,2025-09-25,2025-09-30,I10,Essential hypertension,Medication,NationalCare,89774.00,89069.26,Approved,5
+CLM000621,PAT000286,9,Female,Delhi,Max Healthcare Delhi,2025-06-23,2025-06-25,M17.9,Osteoarthritis of knee,Medication,NationalCare,215408.85,0.00,Rejected,2
+CLM000622,PAT000497,92,Male,Gurugram,Medanta Gurugram,2025-05-20,2025-05-27,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,156875.23,0.00,Pending,7
+CLM000623,PAT000055,66,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-25,2025-02-27,J45.909,Asthma,Diagnostic Procedure,NationalCare,146079.86,100044.43,Approved,2
+CLM000624,PAT000533,9,Male,Chennai,Apollo Hospitals Chennai,2025-04-02,2025-04-05,K35.80,Acute appendicitis,Surgery,WellLife,144330.29,97680.00,Approved,3
+CLM000625,PAT000554,64,Male,Delhi,Max Healthcare Delhi,2025-05-31,2025-06-05,J45.909,Asthma,Physiotherapy,WellLife,123728.29,0.00,Rejected,5
+CLM000626,PAT000034,70,Female,Chennai,Apollo Hospitals Chennai,2025-08-09,2025-08-19,I10,Essential hypertension,Diagnostic Procedure,SecureHealth,73057.05,59240.48,Approved,10
+CLM000627,PAT000503,23,Male,Mumbai,Kokilaben Hospital Mumbai,2025-12-28,2025-12-30,M17.9,Osteoarthritis of knee,Surgery,WellLife,171648.79,118143.06,Approved,2
+CLM000628,PAT000387,85,Male,Pune,Ruby Hall Clinic Pune,2025-10-20,2025-10-24,C50.919,Breast cancer,Surgery,PrimeCover,24723.87,21185.04,Approved,4
+CLM000629,PAT000028,79,Male,Mumbai,Kokilaben Hospital Mumbai,2025-06-14,2025-06-15,S82.90XA,Lower leg fracture,Medication,NationalCare,214921.31,195518.21,Approved,1
+CLM000630,PAT000320,81,Female,Bengaluru,Fortis Bengaluru,2025-08-08,2025-08-11,K35.80,Acute appendicitis,Diagnostic Procedure,WellLife,24865.39,18204.39,Approved,3
+CLM000631,PAT000582,76,Female,Bengaluru,Fortis Bengaluru,2025-06-06,2025-06-07,J18.9,Pneumonia,Medication,PrimeCover,75401.83,71796.04,Approved,1
+CLM000632,PAT000501,66,Male,Mumbai,Kokilaben Hospital Mumbai,2025-01-11,2025-01-16,S82.90XA,Lower leg fracture,Medication,WellLife,86128.72,73242.88,Approved,5
+CLM000633,PAT000207,13,Male,Delhi,Max Healthcare Delhi,2025-06-22,2025-06-26,K35.80,Acute appendicitis,Surgery,PrimeCover,70035.52,0.00,Pending,4
+CLM000634,PAT000095,64,Male,Bengaluru,Fortis Bengaluru,2025-10-02,2025-10-04,N18.9,Chronic kidney disease,Medication,WellLife,329454.87,240192.40,Approved,2
+CLM000635,PAT000310,92,Male,Bengaluru,Fortis Bengaluru,2025-10-31,2025-11-03,I10,Essential hypertension,Physiotherapy,PrimeCover,107688.54,99986.45,Approved,3
+CLM000636,PAT000561,65,Male,Bengaluru,Narayana Health Bengaluru,2025-12-06,2025-12-10,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,60552.72,53591.95,Approved,4
+CLM000637,PAT000445,24,Male,Pune,Ruby Hall Clinic Pune,2025-04-06,2025-04-10,I25.10,Coronary artery disease,Emergency Care,SecureHealth,63793.25,59527.19,Approved,4
+CLM000638,PAT000446,73,Male,Chennai,Apollo Hospitals Chennai,2025-09-25,2025-09-27,J45.909,Asthma,Surgery,NationalCare,41685.45,31476.54,Approved,2
+CLM000639,PAT000416,53,Female,Bengaluru,Fortis Bengaluru,2025-11-21,2025-11-23,M17.9,Osteoarthritis of knee,ICU Care,WellLife,150987.29,129914.19,Approved,2
+CLM000640,PAT000038,31,Female,Delhi,Max Healthcare Delhi,2025-01-15,2025-01-17,N18.9,Chronic kidney disease,Diagnostic Procedure,SecureHealth,128068.97,112242.55,Approved,2
+CLM000641,PAT000498,26,Female,Pune,Manipal Hospital Pune,2025-01-15,2025-01-17,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,46350.31,0.00,Pending,2
+CLM000642,PAT000407,3,Female,Bengaluru,Fortis Bengaluru,2025-06-10,2025-06-15,I10,Essential hypertension,Diagnostic Procedure,WellLife,158327.74,0.00,Pending,5
+CLM000643,PAT000538,93,Male,Delhi,Max Healthcare Delhi,2025-02-27,2025-03-03,C50.919,Breast cancer,Medication,PrimeCover,156163.93,143872.35,Approved,4
+CLM000644,PAT000242,33,Male,Bengaluru,Fortis Bengaluru,2025-05-02,2025-05-06,K35.80,Acute appendicitis,ICU Care,PrimeCover,178530.07,0.00,Rejected,4
+CLM000645,PAT000384,55,Female,Bengaluru,Fortis Bengaluru,2025-03-31,2025-04-02,N18.9,Chronic kidney disease,Diagnostic Procedure,SecureHealth,61141.14,50235.12,Approved,2
+CLM000646,PAT000316,90,Male,Kochi,Aster Medcity Kochi,2025-10-07,2025-10-10,I25.10,Coronary artery disease,ICU Care,NationalCare,83021.84,0.00,Rejected,3
+CLM000647,PAT000372,3,Male,Gurugram,Medanta Gurugram,2025-01-18,2025-01-28,E11.9,Type 2 diabetes,Emergency Care,NationalCare,60885.01,53191.10,Approved,10
+CLM000648,PAT000242,88,Female,Delhi,Max Healthcare Delhi,2025-08-15,2025-08-18,M17.9,Osteoarthritis of knee,ICU Care,WellLife,30944.46,0.00,Rejected,3
+CLM000649,PAT000504,39,Female,Pune,Manipal Hospital Pune,2025-08-13,2025-08-18,M17.9,Osteoarthritis of knee,Medication,WellLife,227753.60,0.00,Rejected,5
+CLM000650,PAT000561,61,Male,Kochi,Aster Medcity Kochi,2025-08-05,2025-08-15,I10,Essential hypertension,Surgery,WellLife,114970.85,98960.08,Approved,10
+CLM000651,PAT000644,95,Female,Chennai,Apollo Hospitals Chennai,2025-01-27,2025-02-01,J18.9,Pneumonia,Emergency Care,SecureHealth,197082.07,155740.49,Approved,5
+CLM000652,PAT000328,40,Female,Bengaluru,Fortis Bengaluru,2025-02-26,2025-02-28,C50.919,Breast cancer,Emergency Care,NationalCare,219139.91,203235.79,Approved,2
+CLM000653,PAT000387,58,Female,Pune,Manipal Hospital Pune,2025-05-14,2025-05-16,S82.90XA,Lower leg fracture,ICU Care,WellLife,50557.98,36081.27,Approved,2
+CLM000654,PAT000173,74,Female,Chennai,Apollo Hospitals Chennai,2025-10-13,2025-10-18,I25.10,Coronary artery disease,Medication,SecureHealth,50483.72,0.00,Rejected,5
+CLM000655,PAT000446,7,Female,Bengaluru,Narayana Health Bengaluru,2025-11-04,2025-11-06,I10,Essential hypertension,ICU Care,NationalCare,273167.80,246261.92,Approved,2
+CLM000656,PAT000212,59,Male,Hyderabad,Care Hospitals Hyderabad,2025-03-02,2025-03-04,I25.10,Coronary artery disease,Surgery,WellLife,67735.06,47114.46,Approved,2
+CLM000657,PAT000242,77,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-13,2025-12-15,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,18467.65,0.00,Pending,2
+CLM000658,PAT000408,80,Female,Delhi,Max Healthcare Delhi,2025-07-09,2025-07-13,J45.909,Asthma,Medication,HealthSure,106218.35,0.00,Pending,4
+CLM000659,PAT000241,88,Female,Bengaluru,Narayana Health Bengaluru,2025-12-29,2026-01-01,S82.90XA,Lower leg fracture,ICU Care,HealthSure,31827.55,24395.88,Approved,3
+CLM000660,PAT000405,61,Male,Gurugram,Medanta Gurugram,2025-12-10,2025-12-31,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,9392.39,7357.32,Approved,21
+CLM000661,PAT000092,86,Female,Pune,Ruby Hall Clinic Pune,2025-01-22,2025-01-26,N18.9,Chronic kidney disease,Surgery,PrimeCover,111780.17,90970.02,Approved,4
+CLM000662,PAT000288,41,Male,Bengaluru,Narayana Health Bengaluru,2025-03-14,2025-03-16,K35.80,Acute appendicitis,Medication,NationalCare,113281.12,0.00,Pending,2
+CLM000663,PAT000504,47,Male,Mumbai,Kokilaben Hospital Mumbai,2025-05-15,2025-05-20,N18.9,Chronic kidney disease,Physiotherapy,WellLife,98735.37,89642.26,Approved,5
+CLM000664,PAT000447,20,Male,Hyderabad,Care Hospitals Hyderabad,2025-01-28,2025-01-30,E11.9,Type 2 diabetes,Surgery,NationalCare,20326.51,18234.65,Approved,2
+CLM000665,PAT000152,15,Other,Hyderabad,Care Hospitals Hyderabad,2025-01-21,2025-01-24,C50.919,Breast cancer,Diagnostic Procedure,SecureHealth,111815.10,0.00,Rejected,3
+CLM000666,PAT000218,16,Female,Delhi,Max Healthcare Delhi,2025-05-26,2025-05-28,J18.9,Pneumonia,Emergency Care,PrimeCover,209098.14,184445.09,Approved,2
+CLM000667,PAT000337,75,Other,Chennai,Apollo Hospitals Chennai,2025-09-27,2025-10-04,J18.9,Pneumonia,Diagnostic Procedure,HealthSure,59567.20,40684.80,Approved,7
+CLM000668,PAT000492,4,Female,Bengaluru,Fortis Bengaluru,2025-07-21,2025-07-24,I10,Essential hypertension,ICU Care,NationalCare,18495.76,16603.59,Approved,3
+CLM000669,PAT000583,59,Male,Mumbai,Kokilaben Hospital Mumbai,2025-11-01,2025-11-06,K35.80,Acute appendicitis,Medication,PrimeCover,275875.14,249954.14,Approved,5
+CLM000670,PAT000262,17,Female,Chennai,Apollo Hospitals Chennai,2025-11-26,2025-11-29,E11.9,Type 2 diabetes,Emergency Care,HealthSure,124897.90,85229.43,Approved,3
+CLM000671,PAT000158,23,Female,Bengaluru,Narayana Health Bengaluru,2025-02-15,2025-02-16,I25.10,Coronary artery disease,Surgery,SecureHealth,192921.42,176213.56,Approved,1
+CLM000672,PAT000525,16,Female,Bengaluru,Narayana Health Bengaluru,2025-06-08,2025-06-22,S82.90XA,Lower leg fracture,Surgery,WellLife,156540.43,0.00,Rejected,14
+CLM000673,PAT000629,26,Female,Bengaluru,Narayana Health Bengaluru,2025-09-01,2025-09-03,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,184931.89,0.00,Rejected,2
+CLM000674,PAT000508,24,Female,Bengaluru,Narayana Health Bengaluru,2025-02-17,2025-02-18,K35.80,Acute appendicitis,Diagnostic Procedure,NationalCare,151428.58,0.00,Rejected,1
+CLM000675,PAT000308,68,Male,Pune,Ruby Hall Clinic Pune,2025-02-12,2025-02-15,M17.9,Osteoarthritis of knee,Medication,SecureHealth,70209.91,0.00,Pending,3
+CLM000676,PAT000583,32,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-19,2025-10-20,I10,Essential hypertension,Medication,PrimeCover,34007.12,23229.23,Approved,1
+CLM000677,PAT000086,33,Female,Gurugram,Medanta Gurugram,2025-02-11,2025-02-18,E11.9,Type 2 diabetes,Medication,SecureHealth,47008.24,37020.64,Approved,7
+CLM000678,PAT000192,54,Male,Mumbai,Kokilaben Hospital Mumbai,2025-06-10,2025-06-14,J45.909,Asthma,Emergency Care,SecureHealth,144832.42,143145.39,Approved,4
+CLM000679,PAT000489,28,Female,Gurugram,Medanta Gurugram,2025-05-13,2025-05-23,I10,Essential hypertension,Diagnostic Procedure,PrimeCover,15099.65,9885.09,Approved,10
+CLM000680,PAT000196,59,Male,Gurugram,Medanta Gurugram,2025-09-07,2025-09-10,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,202149.65,140956.91,Approved,3
+CLM000681,PAT000196,15,Male,Delhi,Max Healthcare Delhi,2025-01-14,2025-01-16,J18.9,Pneumonia,Emergency Care,NationalCare,98738.29,91481.42,Approved,2
+CLM000682,PAT000456,12,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-17,2025-03-21,E11.9,Type 2 diabetes,Medication,NationalCare,245504.85,0.00,Rejected,4
+CLM000683,PAT000443,63,Female,Hyderabad,Care Hospitals Hyderabad,2025-10-27,2025-10-29,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,23742.27,20671.05,Approved,2
+CLM000684,PAT000500,54,Male,Gurugram,Medanta Gurugram,2025-11-02,2025-11-09,N18.9,Chronic kidney disease,Medication,SecureHealth,90822.91,82068.94,Approved,7
+CLM000685,PAT000120,30,Male,Pune,Ruby Hall Clinic Pune,2025-01-10,2025-01-13,K35.80,Acute appendicitis,Physiotherapy,HealthSure,63776.22,61301.65,Approved,3
+CLM000686,PAT000520,64,Male,Kochi,Aster Medcity Kochi,2025-08-18,2025-08-23,E11.9,Type 2 diabetes,Surgery,WellLife,174969.06,140559.42,Approved,5
+CLM000687,PAT000369,29,Male,Kochi,Aster Medcity Kochi,2025-11-05,2025-11-15,J45.909,Asthma,Surgery,WellLife,173944.68,138442.81,Approved,10
+CLM000688,PAT000104,61,Male,Pune,Manipal Hospital Pune,2025-11-15,2025-11-17,I10,Essential hypertension,Emergency Care,SecureHealth,37830.59,32610.43,Approved,2
+CLM000689,PAT000179,54,Male,Hyderabad,Care Hospitals Hyderabad,2025-06-05,2025-06-07,C50.919,Breast cancer,Medication,HealthSure,82140.79,72852.70,Approved,2
+CLM000690,PAT000364,65,Female,Bengaluru,Fortis Bengaluru,2025-06-22,2025-06-25,S82.90XA,Lower leg fracture,Surgery,HealthSure,128613.27,128328.00,Approved,3
+CLM000691,PAT000449,6,Male,Pune,Ruby Hall Clinic Pune,2025-05-17,2025-05-27,C50.919,Breast cancer,Physiotherapy,HealthSure,168749.28,0.00,Pending,10
+CLM000692,PAT000211,59,Male,Bengaluru,Fortis Bengaluru,2025-02-24,2025-03-03,S82.90XA,Lower leg fracture,Medication,PrimeCover,21784.75,18963.06,Approved,7
+CLM000693,PAT000126,47,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-29,2026-01-01,C50.919,Breast cancer,Diagnostic Procedure,HealthSure,42379.98,39697.59,Approved,3
+CLM000694,PAT000425,26,Female,Bengaluru,Narayana Health Bengaluru,2025-01-04,2025-01-06,J45.909,Asthma,ICU Care,WellLife,114658.80,89474.31,Approved,2
+CLM000695,PAT000470,47,Male,Delhi,Max Healthcare Delhi,2025-03-19,2025-03-26,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,39429.36,38298.01,Approved,7
+CLM000696,PAT000169,67,Male,Kochi,Aster Medcity Kochi,2025-01-16,2025-01-19,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,270589.14,205696.89,Approved,3
+CLM000697,PAT000533,56,Female,Chennai,Apollo Hospitals Chennai,2025-12-05,2025-12-19,J18.9,Pneumonia,Physiotherapy,HealthSure,300084.38,0.00,Pending,14
+CLM000698,PAT000626,38,Female,Pune,Ruby Hall Clinic Pune,2025-06-05,2025-06-12,K35.80,Acute appendicitis,ICU Care,HealthSure,210868.99,0.00,Pending,7
+CLM000699,PAT000415,19,Male,Hyderabad,Care Hospitals Hyderabad,2025-11-26,2025-11-28,C50.919,Breast cancer,Physiotherapy,PrimeCover,152679.68,146677.26,Approved,2
+CLM000700,PAT000524,26,Male,Bengaluru,Fortis Bengaluru,2025-01-19,2025-01-23,M17.9,Osteoarthritis of knee,Emergency Care,NationalCare,118360.10,85788.24,Approved,4
+CLM000701,PAT000312,71,Female,Kochi,Aster Medcity Kochi,2025-11-22,2025-11-24,E11.9,Type 2 diabetes,Physiotherapy,PrimeCover,61991.56,0.00,Rejected,2
+CLM000702,PAT000128,93,Female,Pune,Ruby Hall Clinic Pune,2025-02-26,2025-03-05,K35.80,Acute appendicitis,ICU Care,PrimeCover,81241.36,71316.66,Approved,7
+CLM000703,PAT000643,58,Female,Chennai,Apollo Hospitals Chennai,2025-08-21,2025-08-24,I25.10,Coronary artery disease,Emergency Care,PrimeCover,129528.92,0.00,Pending,3
+CLM000704,PAT000533,86,Male,Gurugram,Medanta Gurugram,2025-04-30,2025-05-03,N18.9,Chronic kidney disease,Emergency Care,PrimeCover,158550.22,0.00,Rejected,3
+CLM000705,PAT000095,95,Female,Kochi,Aster Medcity Kochi,2025-09-22,2025-09-26,K35.80,Acute appendicitis,Diagnostic Procedure,HealthSure,40975.04,32543.14,Approved,4
+CLM000706,PAT000271,8,Female,Pune,Manipal Hospital Pune,2025-09-01,2025-09-03,I10,Essential hypertension,ICU Care,PrimeCover,91487.19,84405.04,Approved,2
+CLM000707,PAT000469,75,Male,Bengaluru,Narayana Health Bengaluru,2025-08-14,2025-08-19,J45.909,Asthma,Emergency Care,SecureHealth,209591.40,145559.84,Approved,5
+CLM000708,PAT000122,17,Male,Pune,Ruby Hall Clinic Pune,2025-09-28,2025-09-29,I25.10,Coronary artery disease,Diagnostic Procedure,SecureHealth,19498.30,16488.92,Approved,1
+CLM000709,PAT000311,78,Male,Bengaluru,Fortis Bengaluru,2025-03-03,2025-03-06,N18.9,Chronic kidney disease,Medication,PrimeCover,42199.75,42067.12,Approved,3
+CLM000710,PAT000501,38,Female,Pune,Manipal Hospital Pune,2025-03-14,2025-03-21,M17.9,Osteoarthritis of knee,Medication,WellLife,238582.12,223478.39,Approved,7
+CLM000711,PAT000387,1,Female,Kochi,Aster Medcity Kochi,2025-02-04,2025-02-14,M17.9,Osteoarthritis of knee,Diagnostic Procedure,PrimeCover,72077.51,55372.69,Approved,10
+CLM000712,PAT000334,61,Male,Gurugram,Medanta Gurugram,2025-03-09,2025-03-16,C50.919,Breast cancer,Emergency Care,SecureHealth,186699.81,131090.13,Approved,7
+CLM000713,PAT000285,12,Male,Gurugram,Medanta Gurugram,2025-07-29,2025-08-01,M17.9,Osteoarthritis of knee,ICU Care,PrimeCover,22649.94,18235.10,Approved,3
+CLM000714,PAT000555,83,Female,Pune,Manipal Hospital Pune,2025-12-29,2025-12-30,N18.9,Chronic kidney disease,Physiotherapy,HealthSure,150389.83,148030.05,Approved,1
+CLM000715,PAT000185,74,Male,Gurugram,Medanta Gurugram,2025-09-25,2025-09-27,J45.909,Asthma,Physiotherapy,HealthSure,36255.02,0.00,Pending,2
+CLM000716,PAT000047,3,Female,Delhi,Max Healthcare Delhi,2025-05-06,2025-05-16,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,203015.06,160509.65,Approved,10
+CLM000717,PAT000102,63,Male,Chennai,Apollo Hospitals Chennai,2025-06-24,2025-06-27,M17.9,Osteoarthritis of knee,Medication,PrimeCover,73627.98,50812.56,Approved,3
+CLM000718,PAT000334,70,Female,Pune,Manipal Hospital Pune,2025-04-04,2025-04-06,I10,Essential hypertension,Surgery,WellLife,276839.03,185653.74,Approved,2
+CLM000719,PAT000124,24,Female,Chennai,Apollo Hospitals Chennai,2025-06-02,2025-06-05,K35.80,Acute appendicitis,Surgery,SecureHealth,240585.50,235666.04,Approved,3
+CLM000720,PAT000567,7,Female,Gurugram,Medanta Gurugram,2025-10-28,2025-10-30,C50.919,Breast cancer,Physiotherapy,SecureHealth,274722.56,209178.64,Approved,2
+CLM000721,PAT000569,53,Female,Chennai,Apollo Hospitals Chennai,2025-07-28,2025-08-02,E11.9,Type 2 diabetes,ICU Care,PrimeCover,286070.35,210608.03,Approved,5
+CLM000722,PAT000383,84,Male,Mumbai,Kokilaben Hospital Mumbai,2025-10-18,2025-10-21,I10,Essential hypertension,Emergency Care,PrimeCover,51454.88,0.00,Pending,3
+CLM000723,PAT000297,70,Other,Delhi,Max Healthcare Delhi,2025-10-03,2025-10-17,C50.919,Breast cancer,Diagnostic Procedure,HealthSure,5478.36,5151.19,Approved,14
+CLM000724,PAT000648,84,Male,Chennai,Apollo Hospitals Chennai,2025-01-31,2025-02-14,J45.909,Asthma,ICU Care,PrimeCover,60480.09,60464.04,Approved,14
+CLM000725,PAT000144,28,Male,Pune,Ruby Hall Clinic Pune,2025-05-25,2025-05-26,C50.919,Breast cancer,Physiotherapy,HealthSure,70258.92,48692.38,Approved,1
+CLM000726,PAT000464,93,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-10,2025-08-12,C50.919,Breast cancer,ICU Care,WellLife,147953.80,0.00,Pending,2
+CLM000727,PAT000624,35,Female,Kochi,Aster Medcity Kochi,2025-06-24,2025-06-26,S82.90XA,Lower leg fracture,ICU Care,HealthSure,251913.67,245059.16,Approved,2
+CLM000728,PAT000080,61,Female,Chennai,Apollo Hospitals Chennai,2025-12-11,2025-12-13,C50.919,Breast cancer,Emergency Care,SecureHealth,186969.48,173050.88,Approved,2
+CLM000729,PAT000009,69,Female,Hyderabad,Care Hospitals Hyderabad,2025-12-11,2025-12-13,M17.9,Osteoarthritis of knee,Physiotherapy,WellLife,88046.77,0.00,Rejected,2
+CLM000730,PAT000641,16,Female,Delhi,Max Healthcare Delhi,2025-08-16,2025-08-17,E11.9,Type 2 diabetes,ICU Care,WellLife,49224.67,0.00,Rejected,1
+CLM000731,PAT000621,39,Male,Delhi,Max Healthcare Delhi,2025-04-30,2025-05-21,K35.80,Acute appendicitis,Medication,WellLife,111779.71,0.00,Rejected,21
+CLM000732,PAT000618,27,Female,Bengaluru,Narayana Health Bengaluru,2025-02-26,2025-03-08,S82.90XA,Lower leg fracture,Physiotherapy,SecureHealth,45337.13,41192.64,Approved,10
+CLM000733,PAT000281,73,Female,Gurugram,Medanta Gurugram,2025-03-07,2025-03-14,J18.9,Pneumonia,ICU Care,PrimeCover,222834.04,0.00,Pending,7
+CLM000734,PAT000054,25,Male,Chennai,Apollo Hospitals Chennai,2025-12-21,2025-12-26,S82.90XA,Lower leg fracture,ICU Care,PrimeCover,235630.82,188384.50,Approved,5
+CLM000735,PAT000230,42,Female,Bengaluru,Narayana Health Bengaluru,2025-05-21,2025-05-23,C50.919,Breast cancer,Diagnostic Procedure,SecureHealth,82702.21,0.00,Rejected,2
+CLM000736,PAT000026,7,Female,Bengaluru,Narayana Health Bengaluru,2025-09-30,2025-10-03,E11.9,Type 2 diabetes,Diagnostic Procedure,NationalCare,77157.38,0.00,Pending,3
+CLM000737,PAT000492,95,Female,Bengaluru,Narayana Health Bengaluru,2025-02-08,2025-02-22,I25.10,Coronary artery disease,Surgery,WellLife,72299.84,49442.54,Approved,14
+CLM000738,PAT000056,56,Male,Gurugram,Medanta Gurugram,2025-11-17,2025-12-01,N18.9,Chronic kidney disease,Surgery,HealthSure,107298.22,0.00,Pending,14
+CLM000739,PAT000063,43,Male,Delhi,Max Healthcare Delhi,2025-02-07,2025-02-14,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,145252.35,98762.47,Approved,7
+CLM000740,PAT000058,5,Female,Bengaluru,Fortis Bengaluru,2025-03-07,2025-03-08,J45.909,Asthma,Medication,WellLife,141298.30,96879.72,Approved,1
+CLM000741,PAT000476,72,Female,Bengaluru,Narayana Health Bengaluru,2025-07-25,2025-07-26,M17.9,Osteoarthritis of knee,Surgery,PrimeCover,195790.71,158334.76,Approved,1
+CLM000742,PAT000610,55,Male,Gurugram,Medanta Gurugram,2025-02-21,2025-02-24,E11.9,Type 2 diabetes,Diagnostic Procedure,PrimeCover,75825.29,52011.70,Approved,3
+CLM000743,PAT000456,92,Female,Delhi,Max Healthcare Delhi,2025-10-21,2025-10-23,C50.919,Breast cancer,ICU Care,WellLife,95468.23,0.00,Rejected,2
+CLM000744,PAT000319,24,Female,Chennai,Apollo Hospitals Chennai,2025-01-31,2025-02-02,S82.90XA,Lower leg fracture,Diagnostic Procedure,PrimeCover,282882.63,0.00,Rejected,2
+CLM000745,PAT000149,75,Male,Pune,Manipal Hospital Pune,2025-03-17,2025-03-21,S82.90XA,Lower leg fracture,ICU Care,WellLife,84246.79,72052.40,Approved,4
+CLM000746,PAT000479,8,Female,Pune,Ruby Hall Clinic Pune,2025-01-28,2025-01-31,I25.10,Coronary artery disease,Surgery,NationalCare,194990.63,172323.17,Approved,3
+CLM000747,PAT000044,77,Male,Gurugram,Medanta Gurugram,2025-10-17,2025-11-07,S82.90XA,Lower leg fracture,ICU Care,SecureHealth,75912.11,72620.33,Approved,21
+CLM000748,PAT000340,64,Female,Chennai,Apollo Hospitals Chennai,2025-11-24,2025-11-26,I25.10,Coronary artery disease,Diagnostic Procedure,PrimeCover,53274.76,48955.35,Approved,2
+CLM000749,PAT000298,95,Female,Bengaluru,Narayana Health Bengaluru,2025-04-05,2025-04-15,E11.9,Type 2 diabetes,ICU Care,HealthSure,28060.79,19370.82,Approved,10
+CLM000750,PAT000179,57,Female,Gurugram,Medanta Gurugram,2025-07-04,2025-07-05,E11.9,Type 2 diabetes,Surgery,NationalCare,66970.79,49672.21,Approved,1
+CLM000751,PAT000114,44,Male,Delhi,Max Healthcare Delhi,2025-04-02,2025-04-04,J18.9,Pneumonia,ICU Care,HealthSure,16139.32,12631.00,Approved,2
+CLM000752,PAT000639,44,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-22,2025-08-24,K35.80,Acute appendicitis,Emergency Care,NationalCare,268859.96,0.00,Pending,2
+CLM000753,PAT000440,56,Male,Bengaluru,Fortis Bengaluru,2025-03-02,2025-03-04,J18.9,Pneumonia,Surgery,NationalCare,121297.59,92341.80,Approved,2
+CLM000754,PAT000130,82,Female,Chennai,Apollo Hospitals Chennai,2025-11-12,2025-11-16,C50.919,Breast cancer,ICU Care,NationalCare,75720.62,70303.88,Approved,4
+CLM000755,PAT000522,66,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-18,2025-04-25,J45.909,Asthma,Emergency Care,PrimeCover,26476.16,24171.62,Approved,7
+CLM000756,PAT000411,48,Male,Hyderabad,Care Hospitals Hyderabad,2025-04-02,2025-04-05,K35.80,Acute appendicitis,Physiotherapy,SecureHealth,171625.79,127675.41,Approved,3
+CLM000757,PAT000387,82,Male,Gurugram,Medanta Gurugram,2025-11-29,2025-11-30,I25.10,Coronary artery disease,Surgery,SecureHealth,226263.23,171303.82,Approved,1
+CLM000758,PAT000477,74,Female,Kochi,Aster Medcity Kochi,2025-05-11,2025-05-15,J18.9,Pneumonia,Medication,WellLife,100686.79,86025.46,Approved,4
+CLM000759,PAT000240,66,Male,Bengaluru,Narayana Health Bengaluru,2025-08-19,2025-08-23,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,73554.71,52433.33,Approved,4
+CLM000760,PAT000234,34,Male,Kochi,Aster Medcity Kochi,2025-02-12,2025-02-15,C50.919,Breast cancer,Physiotherapy,PrimeCover,150317.02,0.00,Rejected,3
+CLM000761,PAT000282,13,Female,Kochi,Aster Medcity Kochi,2025-01-20,2025-01-24,K35.80,Acute appendicitis,Surgery,WellLife,60312.92,0.00,Rejected,4
+CLM000762,PAT000414,25,Male,Pune,Manipal Hospital Pune,2025-10-06,2025-10-20,E11.9,Type 2 diabetes,ICU Care,WellLife,208993.79,0.00,Rejected,14
+CLM000763,PAT000486,52,Male,Chennai,Apollo Hospitals Chennai,2025-08-30,2025-09-04,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,55885.94,0.00,Rejected,5
+CLM000764,PAT000428,30,Male,Pune,Ruby Hall Clinic Pune,2025-08-28,2025-09-04,J45.909,Asthma,ICU Care,HealthSure,72757.34,66903.71,Approved,7
+CLM000765,PAT000364,27,Female,Pune,Ruby Hall Clinic Pune,2025-01-16,2025-01-19,S82.90XA,Lower leg fracture,Surgery,WellLife,270385.91,252443.23,Approved,3
+CLM000766,PAT000143,44,Female,Bengaluru,Narayana Health Bengaluru,2025-12-18,2025-12-25,C50.919,Breast cancer,ICU Care,WellLife,135017.07,89283.16,Approved,7
+CLM000767,PAT000210,20,Male,Kochi,Aster Medcity Kochi,2025-10-18,2025-10-23,S82.90XA,Lower leg fracture,Physiotherapy,PrimeCover,227982.72,0.00,Pending,5
+CLM000768,PAT000567,51,Female,Bengaluru,Narayana Health Bengaluru,2025-04-07,2025-04-11,K35.80,Acute appendicitis,Physiotherapy,SecureHealth,149018.10,105802.59,Approved,4
+CLM000769,PAT000072,23,Female,Gurugram,Medanta Gurugram,2025-09-08,2025-09-09,I25.10,Coronary artery disease,Medication,SecureHealth,66914.81,58941.87,Approved,1
+CLM000770,PAT000071,59,Female,Pune,Ruby Hall Clinic Pune,2025-01-06,2025-01-08,M17.9,Osteoarthritis of knee,Diagnostic Procedure,NationalCare,315878.84,251580.00,Approved,2
+CLM000771,PAT000208,50,Male,Delhi,Max Healthcare Delhi,2025-03-08,2025-03-18,N18.9,Chronic kidney disease,Diagnostic Procedure,SecureHealth,43196.85,32769.55,Approved,10
+CLM000772,PAT000337,65,Male,Hyderabad,Care Hospitals Hyderabad,2025-05-22,2025-05-24,J18.9,Pneumonia,Diagnostic Procedure,HealthSure,209898.87,154568.28,Approved,2
+CLM000773,PAT000305,73,Male,Hyderabad,Care Hospitals Hyderabad,2025-08-25,2025-08-29,I10,Essential hypertension,ICU Care,SecureHealth,79644.96,0.00,Rejected,4
+CLM000774,PAT000188,51,Male,Pune,Manipal Hospital Pune,2025-08-01,2025-08-03,S82.90XA,Lower leg fracture,Emergency Care,SecureHealth,103694.66,0.00,Pending,2
+CLM000775,PAT000069,90,Male,Bengaluru,Narayana Health Bengaluru,2025-12-24,2026-01-07,I25.10,Coronary artery disease,Surgery,WellLife,235363.99,207904.06,Approved,14
+CLM000776,PAT000334,90,Male,Delhi,Max Healthcare Delhi,2025-09-10,2025-09-13,C50.919,Breast cancer,Medication,WellLife,28548.19,26215.48,Approved,3
+CLM000777,PAT000352,53,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-17,2025-04-21,J45.909,Asthma,Medication,HealthSure,148980.05,120922.10,Approved,4
+CLM000778,PAT000497,52,Male,Bengaluru,Narayana Health Bengaluru,2025-01-20,2025-01-21,I10,Essential hypertension,Emergency Care,NationalCare,75604.33,0.00,Rejected,1
+CLM000779,PAT000175,60,Female,Pune,Ruby Hall Clinic Pune,2025-12-03,2025-12-05,J45.909,Asthma,Surgery,SecureHealth,208248.97,0.00,Rejected,2
+CLM000780,PAT000452,3,Male,Pune,Manipal Hospital Pune,2025-05-31,2025-06-02,M17.9,Osteoarthritis of knee,Surgery,HealthSure,158246.06,117994.32,Approved,2
+CLM000781,PAT000106,46,Female,Chennai,Apollo Hospitals Chennai,2025-12-12,2025-12-16,J45.909,Asthma,Emergency Care,HealthSure,214742.08,0.00,Rejected,4
+CLM000782,PAT000094,50,Male,Hyderabad,Care Hospitals Hyderabad,2025-01-27,2025-01-31,E11.9,Type 2 diabetes,Diagnostic Procedure,NationalCare,260755.26,191261.14,Approved,4
+CLM000783,PAT000172,3,Female,Chennai,Apollo Hospitals Chennai,2025-06-22,2025-07-02,I10,Essential hypertension,Surgery,HealthSure,199257.93,0.00,Rejected,10
+CLM000784,PAT000405,93,Female,Bengaluru,Narayana Health Bengaluru,2025-09-20,2025-09-21,K35.80,Acute appendicitis,ICU Care,PrimeCover,145645.57,142297.85,Approved,1
+CLM000785,PAT000226,55,Female,Delhi,Max Healthcare Delhi,2025-02-24,2025-02-27,J18.9,Pneumonia,Medication,SecureHealth,153234.96,111013.94,Approved,3
+CLM000786,PAT000512,9,Male,Mumbai,Kokilaben Hospital Mumbai,2025-11-29,2025-12-04,E11.9,Type 2 diabetes,Medication,NationalCare,93299.16,0.00,Rejected,5
+CLM000787,PAT000137,14,Male,Gurugram,Medanta Gurugram,2025-03-29,2025-03-31,I10,Essential hypertension,Physiotherapy,WellLife,304398.81,270082.47,Approved,2
+CLM000788,PAT000239,43,Female,Kochi,Aster Medcity Kochi,2025-12-08,2025-12-12,K35.80,Acute appendicitis,Medication,PrimeCover,250827.39,207900.58,Approved,4
+CLM000789,PAT000635,65,Male,Chennai,Apollo Hospitals Chennai,2025-04-30,2025-05-01,I10,Essential hypertension,ICU Care,NationalCare,178751.08,0.00,Rejected,1
+CLM000790,PAT000455,11,Female,Kochi,Aster Medcity Kochi,2025-09-13,2025-09-16,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,149864.90,135456.58,Approved,3
+CLM000791,PAT000340,95,Male,Pune,Manipal Hospital Pune,2025-05-23,2025-05-26,E11.9,Type 2 diabetes,Physiotherapy,SecureHealth,151551.40,99765.18,Approved,3
+CLM000792,PAT000453,44,Female,Pune,Ruby Hall Clinic Pune,2025-01-28,2025-02-11,I25.10,Coronary artery disease,Emergency Care,NationalCare,140582.31,107204.27,Approved,14
+CLM000793,PAT000563,81,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-05,2025-02-19,E11.9,Type 2 diabetes,Emergency Care,NationalCare,266893.01,189703.96,Approved,14
+CLM000794,PAT000293,27,Female,Bengaluru,Fortis Bengaluru,2025-08-07,2025-08-14,N18.9,Chronic kidney disease,Surgery,NationalCare,59329.87,43734.38,Approved,7
+CLM000795,PAT000518,74,Female,Delhi,Max Healthcare Delhi,2025-05-20,2025-05-30,J45.909,Asthma,Medication,WellLife,90513.13,72816.15,Approved,10
+CLM000796,PAT000610,79,Male,Pune,Manipal Hospital Pune,2025-09-04,2025-09-05,M17.9,Osteoarthritis of knee,Diagnostic Procedure,HealthSure,185736.35,0.00,Pending,1
+CLM000797,PAT000140,69,Female,Pune,Manipal Hospital Pune,2025-05-12,2025-05-15,N18.9,Chronic kidney disease,Diagnostic Procedure,WellLife,85579.99,57781.80,Approved,3
+CLM000798,PAT000405,92,Female,Pune,Manipal Hospital Pune,2025-04-08,2025-04-09,C50.919,Breast cancer,Emergency Care,WellLife,111454.85,0.00,Pending,1
+CLM000799,PAT000167,48,Female,Mumbai,Kokilaben Hospital Mumbai,2025-11-25,2025-12-16,I10,Essential hypertension,Diagnostic Procedure,HealthSure,320977.71,313353.00,Approved,21
+CLM000800,PAT000253,25,Male,Mumbai,Kokilaben Hospital Mumbai,2025-06-28,2025-07-02,J45.909,Asthma,Emergency Care,WellLife,165703.71,161442.07,Approved,4
+CLM000801,PAT000261,32,Female,Kochi,Aster Medcity Kochi,2025-11-20,2025-11-25,E11.9,Type 2 diabetes,Emergency Care,NationalCare,62504.95,55527.73,Approved,5
+CLM000802,PAT000531,32,Male,Pune,Manipal Hospital Pune,2025-01-07,2025-01-08,I10,Essential hypertension,Emergency Care,SecureHealth,90388.64,87256.54,Approved,1
+CLM000803,PAT000422,25,Male,Pune,Manipal Hospital Pune,2025-08-07,2025-08-09,N18.9,Chronic kidney disease,Physiotherapy,PrimeCover,154516.75,117091.65,Approved,2
+CLM000804,PAT000408,94,Male,Bengaluru,Fortis Bengaluru,2025-11-22,2025-11-26,K35.80,Acute appendicitis,Surgery,WellLife,182322.19,0.00,Pending,4
+CLM000805,PAT000175,90,Female,Pune,Manipal Hospital Pune,2025-09-09,2025-09-10,I10,Essential hypertension,Emergency Care,SecureHealth,119447.67,108287.05,Approved,1
+CLM000806,PAT000188,23,Female,Pune,Manipal Hospital Pune,2025-04-12,2025-04-16,C50.919,Breast cancer,Medication,SecureHealth,129908.60,93576.97,Approved,4
+CLM000807,PAT000066,25,Female,Bengaluru,Narayana Health Bengaluru,2025-08-14,2025-08-19,S82.90XA,Lower leg fracture,Medication,NationalCare,29118.90,20197.99,Approved,5
+CLM000808,PAT000597,44,Female,Delhi,Max Healthcare Delhi,2025-09-02,2025-09-06,I10,Essential hypertension,Medication,HealthSure,63430.82,0.00,Pending,4
+CLM000809,PAT000380,6,Female,Pune,Ruby Hall Clinic Pune,2025-01-04,2025-01-07,C50.919,Breast cancer,ICU Care,SecureHealth,107218.76,85808.11,Approved,3
+CLM000810,PAT000103,88,Male,Kochi,Aster Medcity Kochi,2025-05-03,2025-05-17,M17.9,Osteoarthritis of knee,Diagnostic Procedure,PrimeCover,25021.80,19156.42,Approved,14
+CLM000811,PAT000255,1,Female,Bengaluru,Narayana Health Bengaluru,2025-03-13,2025-03-14,I10,Essential hypertension,Physiotherapy,WellLife,276000.51,0.00,Rejected,1
+CLM000812,PAT000334,48,Female,Hyderabad,Care Hospitals Hyderabad,2025-09-21,2025-09-24,I25.10,Coronary artery disease,Medication,WellLife,14639.41,9750.05,Approved,3
+CLM000813,PAT000488,87,Female,Gurugram,Medanta Gurugram,2025-09-06,2025-09-09,S82.90XA,Lower leg fracture,Medication,WellLife,96991.49,0.00,Pending,3
+CLM000814,PAT000517,85,Male,Bengaluru,Fortis Bengaluru,2025-07-17,2025-07-20,I25.10,Coronary artery disease,Emergency Care,NationalCare,229326.23,0.00,Pending,3
+CLM000815,PAT000494,5,Female,Bengaluru,Fortis Bengaluru,2025-06-04,2025-06-14,C50.919,Breast cancer,Diagnostic Procedure,NationalCare,242336.81,0.00,Pending,10
+CLM000816,PAT000335,85,Male,Delhi,Max Healthcare Delhi,2025-04-19,2025-04-21,I10,Essential hypertension,Medication,SecureHealth,322745.31,314725.48,Approved,2
+CLM000817,PAT000341,50,Male,Delhi,Max Healthcare Delhi,2025-05-12,2025-05-17,I10,Essential hypertension,Emergency Care,NationalCare,257019.17,211317.45,Approved,5
+CLM000818,PAT000448,29,Male,Gurugram,Medanta Gurugram,2025-02-03,2025-02-08,M17.9,Osteoarthritis of knee,Emergency Care,SecureHealth,153214.18,0.00,Rejected,5
+CLM000819,PAT000119,30,Female,Bengaluru,Fortis Bengaluru,2025-05-29,2025-05-30,I10,Essential hypertension,ICU Care,PrimeCover,266179.87,0.00,Rejected,1
+CLM000820,PAT000434,74,Female,Kochi,Aster Medcity Kochi,2025-07-14,2025-07-18,E11.9,Type 2 diabetes,ICU Care,HealthSure,135826.56,106739.43,Approved,4
+CLM000821,PAT000149,41,Male,Pune,Manipal Hospital Pune,2025-09-24,2025-09-29,S82.90XA,Lower leg fracture,Surgery,HealthSure,89881.72,72913.04,Approved,5
+CLM000822,PAT000036,38,Male,Hyderabad,Care Hospitals Hyderabad,2025-12-15,2025-12-19,S82.90XA,Lower leg fracture,ICU Care,NationalCare,181765.85,0.00,Rejected,4
+CLM000823,PAT000386,77,Female,Pune,Ruby Hall Clinic Pune,2025-12-19,2025-12-21,S82.90XA,Lower leg fracture,Diagnostic Procedure,NationalCare,112294.05,0.00,Rejected,2
+CLM000824,PAT000184,8,Other,Kochi,Aster Medcity Kochi,2025-03-20,2025-03-30,I25.10,Coronary artery disease,Emergency Care,NationalCare,166907.37,159046.23,Approved,10
+CLM000825,PAT000357,63,Male,Mumbai,Kokilaben Hospital Mumbai,2025-12-04,2025-12-18,J18.9,Pneumonia,Medication,PrimeCover,89231.51,72785.93,Approved,14
+CLM000826,PAT000595,51,Female,Pune,Ruby Hall Clinic Pune,2025-05-25,2025-05-28,I25.10,Coronary artery disease,Emergency Care,PrimeCover,89550.71,81786.06,Approved,3
+CLM000827,PAT000224,7,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-23,2025-08-28,S82.90XA,Lower leg fracture,Surgery,SecureHealth,165552.02,116000.32,Approved,5
+CLM000828,PAT000173,26,Male,Chennai,Apollo Hospitals Chennai,2025-07-05,2025-07-12,S82.90XA,Lower leg fracture,Medication,NationalCare,85878.27,0.00,Pending,7
+CLM000829,PAT000643,8,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-02,2025-04-16,I10,Essential hypertension,Physiotherapy,WellLife,136698.90,0.00,Pending,14
+CLM000830,PAT000092,93,Female,Chennai,Apollo Hospitals Chennai,2025-03-02,2025-03-04,J45.909,Asthma,ICU Care,PrimeCover,278690.62,217763.30,Approved,2
+CLM000831,PAT000522,60,Male,Bengaluru,Narayana Health Bengaluru,2025-05-21,2025-05-26,J45.909,Asthma,ICU Care,HealthSure,36204.59,29732.17,Approved,5
+CLM000832,PAT000445,29,Female,Gurugram,Medanta Gurugram,2025-10-21,2025-10-25,I10,Essential hypertension,Physiotherapy,NationalCare,87451.32,0.00,Pending,4
+CLM000833,PAT000550,39,Male,Bengaluru,Fortis Bengaluru,2025-06-16,2025-06-17,C50.919,Breast cancer,Surgery,SecureHealth,205296.36,173397.63,Approved,1
+CLM000834,PAT000569,68,Female,Pune,Ruby Hall Clinic Pune,2025-10-27,2025-10-31,I10,Essential hypertension,Surgery,HealthSure,47213.64,33662.29,Approved,4
+CLM000835,PAT000087,58,Male,Bengaluru,Fortis Bengaluru,2025-01-21,2025-01-23,I25.10,Coronary artery disease,Emergency Care,NationalCare,30518.74,27881.13,Approved,2
+CLM000836,PAT000301,16,Male,Kochi,Aster Medcity Kochi,2025-10-06,2025-10-08,E11.9,Type 2 diabetes,Surgery,WellLife,22725.99,0.00,Pending,2
+CLM000837,PAT000046,85,Male,Pune,Manipal Hospital Pune,2025-10-23,2025-10-27,K35.80,Acute appendicitis,Physiotherapy,WellLife,140077.71,124777.81,Approved,4
+CLM000838,PAT000638,31,Female,Pune,Manipal Hospital Pune,2025-06-03,2025-06-13,I25.10,Coronary artery disease,Surgery,PrimeCover,126122.67,94224.80,Approved,10
+CLM000839,PAT000147,55,Female,Mumbai,Kokilaben Hospital Mumbai,2025-05-14,2025-05-17,J18.9,Pneumonia,Diagnostic Procedure,SecureHealth,29719.99,23742.41,Approved,3
+CLM000840,PAT000168,69,Female,Mumbai,Kokilaben Hospital Mumbai,2025-11-21,2025-11-26,I25.10,Coronary artery disease,Emergency Care,WellLife,129033.35,106968.60,Approved,5
+CLM000841,PAT000417,54,Male,Kochi,Aster Medcity Kochi,2025-08-11,2025-08-14,S82.90XA,Lower leg fracture,Surgery,HealthSure,64221.52,57118.15,Approved,3
+CLM000842,PAT000228,9,Female,Bengaluru,Fortis Bengaluru,2025-07-05,2025-07-19,N18.9,Chronic kidney disease,Surgery,NationalCare,64911.78,64445.70,Approved,14
+CLM000843,PAT000289,49,Male,Bengaluru,Fortis Bengaluru,2025-03-31,2025-04-04,N18.9,Chronic kidney disease,Physiotherapy,SecureHealth,31873.47,27100.59,Approved,4
+CLM000844,PAT000565,71,Female,Bengaluru,Fortis Bengaluru,2025-01-25,2025-01-27,M17.9,Osteoarthritis of knee,Surgery,WellLife,202697.18,187710.07,Approved,2
+CLM000845,PAT000582,77,Male,Bengaluru,Narayana Health Bengaluru,2025-09-02,2025-09-06,N18.9,Chronic kidney disease,Medication,PrimeCover,170866.11,119595.09,Approved,4
+CLM000846,PAT000480,95,Female,Kochi,Aster Medcity Kochi,2025-12-29,2026-01-05,S82.90XA,Lower leg fracture,Diagnostic Procedure,SecureHealth,47664.89,0.00,Pending,7
+CLM000847,PAT000093,65,Female,Bengaluru,Narayana Health Bengaluru,2025-09-24,2025-10-08,I25.10,Coronary artery disease,ICU Care,HealthSure,273321.70,207576.33,Approved,14
+CLM000848,PAT000435,82,Female,Delhi,Max Healthcare Delhi,2025-02-17,2025-02-19,E11.9,Type 2 diabetes,Medication,WellLife,126645.37,121075.95,Approved,2
+CLM000849,PAT000008,87,Male,Pune,Manipal Hospital Pune,2025-09-03,2025-09-07,C50.919,Breast cancer,Emergency Care,HealthSure,92076.03,89204.20,Approved,4
+CLM000850,PAT000537,92,Female,Pune,Ruby Hall Clinic Pune,2025-06-26,2025-06-28,C50.919,Breast cancer,Emergency Care,PrimeCover,21873.36,15507.91,Approved,2
+CLM000851,PAT000256,29,Female,Kochi,Aster Medcity Kochi,2025-03-10,2025-03-14,E11.9,Type 2 diabetes,Diagnostic Procedure,SecureHealth,86416.63,59595.65,Approved,4
+CLM000852,PAT000313,70,Male,Bengaluru,Fortis Bengaluru,2025-05-29,2025-06-01,N18.9,Chronic kidney disease,ICU Care,NationalCare,6949.58,5474.65,Approved,3
+CLM000853,PAT000110,83,Male,Chennai,Apollo Hospitals Chennai,2025-08-26,2025-09-05,J45.909,Asthma,Medication,WellLife,9725.13,7336.86,Approved,10
+CLM000854,PAT000421,1,Female,Pune,Manipal Hospital Pune,2025-07-25,2025-07-28,I10,Essential hypertension,Diagnostic Procedure,SecureHealth,50348.93,48560.46,Approved,3
+CLM000855,PAT000187,16,Male,Chennai,Apollo Hospitals Chennai,2025-03-21,2025-03-28,N18.9,Chronic kidney disease,Surgery,SecureHealth,89891.71,71906.13,Approved,7
+CLM000856,PAT000204,69,Male,Bengaluru,Fortis Bengaluru,2025-08-13,2025-08-18,J45.909,Asthma,Surgery,NationalCare,81088.28,62902.84,Approved,5
+CLM000857,PAT000273,15,Female,Chennai,Apollo Hospitals Chennai,2025-03-10,2025-03-13,K35.80,Acute appendicitis,Medication,NationalCare,156738.49,0.00,Pending,3
+CLM000858,PAT000399,16,Female,Pune,Ruby Hall Clinic Pune,2025-09-11,2025-09-18,J18.9,Pneumonia,ICU Care,SecureHealth,113907.79,0.00,Pending,7
+CLM000859,PAT000351,17,Female,Bengaluru,Fortis Bengaluru,2025-01-11,2025-01-13,K35.80,Acute appendicitis,Physiotherapy,HealthSure,188666.62,167424.38,Approved,2
+CLM000860,PAT000524,55,Male,Chennai,Apollo Hospitals Chennai,2025-08-11,2025-08-15,N18.9,Chronic kidney disease,Diagnostic Procedure,HealthSure,186433.18,131132.16,Approved,4
+CLM000861,PAT000106,24,Female,Bengaluru,Fortis Bengaluru,2025-05-15,2025-06-05,I25.10,Coronary artery disease,Emergency Care,SecureHealth,50511.04,0.00,Rejected,21
+CLM000862,PAT000197,90,Male,Gurugram,Medanta Gurugram,2025-04-03,2025-04-05,S82.90XA,Lower leg fracture,Emergency Care,NationalCare,56353.86,37386.74,Approved,2
+CLM000863,PAT000237,19,Female,Gurugram,Medanta Gurugram,2025-04-13,2025-04-14,E11.9,Type 2 diabetes,Diagnostic Procedure,SecureHealth,119449.90,0.00,Rejected,1
+CLM000864,PAT000429,29,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-01,2025-02-05,E11.9,Type 2 diabetes,ICU Care,HealthSure,64049.46,49501.17,Approved,4
+CLM000865,PAT000104,32,Female,Chennai,Apollo Hospitals Chennai,2025-04-04,2025-04-05,E11.9,Type 2 diabetes,Emergency Care,WellLife,53055.94,51356.49,Approved,1
+CLM000866,PAT000134,56,Female,Hyderabad,Care Hospitals Hyderabad,2025-07-06,2025-07-09,I10,Essential hypertension,Medication,HealthSure,161651.86,0.00,Rejected,3
+CLM000867,PAT000134,43,Female,Kochi,Aster Medcity Kochi,2025-10-29,2025-11-02,K35.80,Acute appendicitis,Surgery,WellLife,52689.85,50609.54,Approved,4
+CLM000868,PAT000352,81,Male,Bengaluru,Fortis Bengaluru,2025-01-22,2025-01-26,I25.10,Coronary artery disease,Surgery,SecureHealth,258697.72,217643.08,Approved,4
+CLM000869,PAT000574,39,Male,Delhi,Max Healthcare Delhi,2025-10-01,2025-10-08,E11.9,Type 2 diabetes,Surgery,NationalCare,94854.74,0.00,Rejected,7
+CLM000870,PAT000516,45,Male,Hyderabad,Care Hospitals Hyderabad,2025-11-19,2025-11-24,M17.9,Osteoarthritis of knee,Medication,SecureHealth,95028.38,0.00,Pending,5
+CLM000871,PAT000195,3,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-23,2026-01-13,N18.9,Chronic kidney disease,Medication,PrimeCover,25710.03,0.00,Pending,21
+CLM000872,PAT000400,95,Male,Hyderabad,Care Hospitals Hyderabad,2025-12-17,2025-12-21,C50.919,Breast cancer,Medication,NationalCare,99174.30,83988.19,Approved,4
+CLM000873,PAT000526,52,Male,Delhi,Max Healthcare Delhi,2025-04-05,2025-04-06,S82.90XA,Lower leg fracture,Surgery,PrimeCover,165784.58,0.00,Pending,1
+CLM000874,PAT000244,59,Male,Pune,Ruby Hall Clinic Pune,2025-05-13,2025-05-16,I25.10,Coronary artery disease,ICU Care,WellLife,126142.74,84006.57,Approved,3
+CLM000875,PAT000356,38,Female,Pune,Manipal Hospital Pune,2025-05-23,2025-06-06,N18.9,Chronic kidney disease,Medication,NationalCare,315782.47,218099.80,Approved,14
+CLM000876,PAT000059,81,Male,Kochi,Aster Medcity Kochi,2025-06-16,2025-06-17,C50.919,Breast cancer,ICU Care,NationalCare,92699.64,70787.51,Approved,1
+CLM000877,PAT000598,81,Male,Kochi,Aster Medcity Kochi,2025-04-23,2025-04-30,N18.9,Chronic kidney disease,Surgery,WellLife,293632.53,291449.91,Approved,7
+CLM000878,PAT000596,14,Male,Bengaluru,Narayana Health Bengaluru,2025-12-01,2025-12-03,S82.90XA,Lower leg fracture,Physiotherapy,NationalCare,206843.09,153907.34,Approved,2
+CLM000879,PAT000190,81,Male,Bengaluru,Narayana Health Bengaluru,2025-03-21,2025-03-24,M17.9,Osteoarthritis of knee,ICU Care,NationalCare,245372.59,175080.64,Approved,3
+CLM000880,PAT000623,23,Female,Hyderabad,Care Hospitals Hyderabad,2025-04-03,2025-04-08,E11.9,Type 2 diabetes,ICU Care,NationalCare,236687.99,0.00,Rejected,5
+CLM000881,PAT000013,25,Female,Bengaluru,Fortis Bengaluru,2025-08-07,2025-08-09,M17.9,Osteoarthritis of knee,Medication,PrimeCover,39302.73,0.00,Rejected,2
+CLM000882,PAT000275,78,Female,Bengaluru,Narayana Health Bengaluru,2025-01-11,2025-01-12,E11.9,Type 2 diabetes,Emergency Care,HealthSure,38383.53,0.00,Rejected,1
+CLM000883,PAT000208,19,Male,Gurugram,Medanta Gurugram,2025-01-07,2025-01-14,E11.9,Type 2 diabetes,Medication,PrimeCover,178169.95,159927.04,Approved,7
+CLM000884,PAT000643,18,Female,Gurugram,Medanta Gurugram,2025-08-16,2025-08-23,N18.9,Chronic kidney disease,ICU Care,SecureHealth,42419.55,37847.33,Approved,7
+CLM000885,PAT000025,70,Female,Chennai,Apollo Hospitals Chennai,2025-02-22,2025-02-26,I10,Essential hypertension,Physiotherapy,SecureHealth,40122.01,0.00,Pending,4
+CLM000886,PAT000116,30,Female,Pune,Manipal Hospital Pune,2025-06-30,2025-07-05,I25.10,Coronary artery disease,Emergency Care,SecureHealth,162785.45,0.00,Rejected,5
+CLM000887,PAT000087,63,Female,Bengaluru,Fortis Bengaluru,2025-04-25,2025-04-26,N18.9,Chronic kidney disease,ICU Care,HealthSure,142631.70,138803.73,Approved,1
+CLM000888,PAT000294,6,Male,Pune,Manipal Hospital Pune,2025-08-08,2025-08-12,S82.90XA,Lower leg fracture,Surgery,SecureHealth,41639.61,31460.70,Approved,4
+CLM000889,PAT000153,45,Male,Mumbai,Kokilaben Hospital Mumbai,2025-09-13,2025-09-18,N18.9,Chronic kidney disease,Emergency Care,HealthSure,196292.67,0.00,Pending,5
+CLM000890,PAT000286,84,Female,Pune,Manipal Hospital Pune,2025-07-19,2025-07-22,J45.909,Asthma,Medication,HealthSure,132658.63,0.00,Pending,3
+CLM000891,PAT000342,19,Female,Pune,Manipal Hospital Pune,2025-04-04,2025-04-11,K35.80,Acute appendicitis,ICU Care,SecureHealth,96089.96,76380.04,Approved,7
+CLM000892,PAT000086,18,Male,Delhi,Max Healthcare Delhi,2025-07-16,2025-07-19,J45.909,Asthma,Physiotherapy,PrimeCover,111724.18,81618.99,Approved,3
+CLM000893,PAT000018,75,Male,Pune,Ruby Hall Clinic Pune,2025-10-23,2025-10-30,I25.10,Coronary artery disease,Emergency Care,HealthSure,57462.70,57340.12,Approved,7
+CLM000894,PAT000432,47,Male,Pune,Manipal Hospital Pune,2025-02-26,2025-02-27,K35.80,Acute appendicitis,ICU Care,NationalCare,69073.24,65526.97,Approved,1
+CLM000895,PAT000381,32,Female,Delhi,Max Healthcare Delhi,2025-01-29,2025-02-05,I10,Essential hypertension,Emergency Care,NationalCare,86070.04,85013.07,Approved,7
+CLM000896,PAT000013,7,Male,Gurugram,Medanta Gurugram,2025-02-07,2025-02-11,S82.90XA,Lower leg fracture,Surgery,HealthSure,41035.41,30192.46,Approved,4
+CLM000897,PAT000422,73,Male,Bengaluru,Narayana Health Bengaluru,2025-03-18,2025-03-25,J45.909,Asthma,Emergency Care,NationalCare,182114.46,137465.04,Approved,7
+CLM000898,PAT000406,93,Female,Chennai,Apollo Hospitals Chennai,2025-05-27,2025-05-28,E11.9,Type 2 diabetes,Emergency Care,HealthSure,139545.74,98536.33,Approved,1
+CLM000899,PAT000279,55,Male,Hyderabad,Care Hospitals Hyderabad,2025-10-11,2025-10-16,N18.9,Chronic kidney disease,Physiotherapy,PrimeCover,71340.12,69628.50,Approved,5
+CLM000900,PAT000573,12,Male,Pune,Manipal Hospital Pune,2025-04-19,2025-04-22,E11.9,Type 2 diabetes,Surgery,SecureHealth,47773.95,0.00,Rejected,3
+CLM000901,PAT000277,78,Male,Hyderabad,Care Hospitals Hyderabad,2025-09-02,2025-09-05,M17.9,Osteoarthritis of knee,Diagnostic Procedure,NationalCare,24510.43,19571.03,Approved,3
+CLM000902,PAT000612,14,Female,Kochi,Aster Medcity Kochi,2025-11-05,2025-11-12,K35.80,Acute appendicitis,Medication,NationalCare,66596.66,44810.34,Approved,7
+CLM000903,PAT000496,2,Male,Mumbai,Kokilaben Hospital Mumbai,2025-04-07,2025-04-11,E11.9,Type 2 diabetes,Surgery,WellLife,30032.00,19992.49,Approved,4
+CLM000904,PAT000365,6,Female,Bengaluru,Fortis Bengaluru,2025-06-08,2025-06-09,K35.80,Acute appendicitis,ICU Care,SecureHealth,113518.88,89308.08,Approved,1
+CLM000905,PAT000392,17,Male,Bengaluru,Fortis Bengaluru,2025-06-19,2025-06-22,C50.919,Breast cancer,Medication,PrimeCover,203233.45,173868.54,Approved,3
+CLM000906,PAT000145,62,Male,Chennai,Apollo Hospitals Chennai,2025-05-29,2025-05-31,J45.909,Asthma,Medication,HealthSure,277340.54,201204.05,Approved,2
+CLM000907,PAT000348,92,Female,Pune,Ruby Hall Clinic Pune,2025-09-22,2025-10-13,S82.90XA,Lower leg fracture,Emergency Care,PrimeCover,261641.49,241985.19,Approved,21
+CLM000908,PAT000581,38,Female,Bengaluru,Narayana Health Bengaluru,2025-01-21,2025-01-31,M17.9,Osteoarthritis of knee,Surgery,NationalCare,331707.32,326833.04,Approved,10
+CLM000909,PAT000303,81,Other,Bengaluru,Fortis Bengaluru,2025-01-08,2025-01-10,N18.9,Chronic kidney disease,Physiotherapy,HealthSure,113210.62,80311.75,Approved,2
+CLM000910,PAT000453,21,Female,Gurugram,Medanta Gurugram,2025-07-06,2025-07-09,I10,Essential hypertension,Surgery,SecureHealth,61846.66,45742.36,Approved,3
+CLM000911,PAT000452,84,Male,Bengaluru,Fortis Bengaluru,2025-10-19,2025-10-23,K35.80,Acute appendicitis,ICU Care,SecureHealth,92849.80,82469.63,Approved,4
+CLM000912,PAT000044,47,Male,Gurugram,Medanta Gurugram,2025-06-10,2025-06-13,M17.9,Osteoarthritis of knee,Physiotherapy,SecureHealth,62796.37,0.00,Pending,3
+CLM000913,PAT000409,80,Male,Chennai,Apollo Hospitals Chennai,2025-05-06,2025-05-11,C50.919,Breast cancer,Medication,NationalCare,221774.12,156433.26,Approved,5
+CLM000914,PAT000111,10,Female,Hyderabad,Care Hospitals Hyderabad,2025-12-09,2025-12-10,J45.909,Asthma,Diagnostic Procedure,PrimeCover,244286.50,166124.08,Approved,1
+CLM000915,PAT000488,51,Male,Delhi,Max Healthcare Delhi,2025-07-25,2025-07-28,K35.80,Acute appendicitis,ICU Care,PrimeCover,110248.00,0.00,Rejected,3
+CLM000916,PAT000390,15,Female,Chennai,Apollo Hospitals Chennai,2025-10-07,2025-10-09,J45.909,Asthma,Surgery,NationalCare,74196.23,63836.74,Approved,2
+CLM000917,PAT000434,8,Male,Kochi,Aster Medcity Kochi,2025-08-09,2025-08-30,I25.10,Coronary artery disease,Medication,NationalCare,228477.02,0.00,Pending,21
+CLM000918,PAT000430,35,Female,Pune,Manipal Hospital Pune,2025-02-12,2025-02-14,N18.9,Chronic kidney disease,Diagnostic Procedure,HealthSure,69798.99,0.00,Rejected,2
+CLM000919,PAT000430,68,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-05,2025-04-15,I10,Essential hypertension,Diagnostic Procedure,WellLife,285975.10,205762.48,Approved,10
+CLM000920,PAT000204,62,Female,Pune,Manipal Hospital Pune,2025-12-23,2025-12-26,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,128342.27,0.00,Pending,3
+CLM000921,PAT000512,10,Male,Gurugram,Medanta Gurugram,2025-11-12,2025-11-14,K35.80,Acute appendicitis,Medication,NationalCare,242384.91,0.00,Pending,2
+CLM000922,PAT000038,41,Female,Bengaluru,Narayana Health Bengaluru,2025-05-15,2025-05-19,E11.9,Type 2 diabetes,Diagnostic Procedure,NationalCare,147711.15,125913.70,Approved,4
+CLM000923,PAT000591,28,Male,Delhi,Max Healthcare Delhi,2025-08-04,2025-08-09,J18.9,Pneumonia,Physiotherapy,SecureHealth,53840.72,38598.72,Approved,5
+CLM000924,PAT000421,2,Female,Kochi,Aster Medcity Kochi,2025-01-09,2025-01-12,N18.9,Chronic kidney disease,Physiotherapy,HealthSure,166574.52,134858.58,Approved,3
+CLM000925,PAT000167,46,Female,Pune,Ruby Hall Clinic Pune,2025-08-07,2025-08-11,K35.80,Acute appendicitis,Medication,NationalCare,103920.87,87653.49,Approved,4
+CLM000926,PAT000102,70,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-04,2025-12-09,M17.9,Osteoarthritis of knee,Emergency Care,WellLife,167423.04,0.00,Pending,5
+CLM000927,PAT000558,12,Male,Bengaluru,Fortis Bengaluru,2025-02-15,2025-02-20,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,112618.93,0.00,Rejected,5
+CLM000928,PAT000201,13,Male,Pune,Ruby Hall Clinic Pune,2025-10-25,2025-11-01,N18.9,Chronic kidney disease,Diagnostic Procedure,NationalCare,55117.12,43177.54,Approved,7
+CLM000929,PAT000271,61,Male,Kochi,Aster Medcity Kochi,2025-08-26,2025-08-29,M17.9,Osteoarthritis of knee,Medication,WellLife,193887.31,144186.86,Approved,3
+CLM000930,PAT000532,40,Male,Bengaluru,Narayana Health Bengaluru,2025-12-11,2025-12-13,M17.9,Osteoarthritis of knee,Medication,HealthSure,17750.56,0.00,Rejected,2
+CLM000931,PAT000053,95,Male,Kochi,Aster Medcity Kochi,2025-03-29,2025-04-12,M17.9,Osteoarthritis of knee,Surgery,PrimeCover,295536.25,258757.36,Approved,14
+CLM000932,PAT000517,74,Female,Bengaluru,Narayana Health Bengaluru,2025-03-30,2025-04-02,K35.80,Acute appendicitis,Physiotherapy,NationalCare,99097.73,92201.54,Approved,3
+CLM000933,PAT000644,16,Male,Bengaluru,Narayana Health Bengaluru,2025-11-18,2025-12-02,C50.919,Breast cancer,Surgery,WellLife,51512.17,41369.29,Approved,14
+CLM000934,PAT000465,76,Female,Gurugram,Medanta Gurugram,2025-12-29,2026-01-02,I10,Essential hypertension,Physiotherapy,SecureHealth,17469.97,0.00,Rejected,4
+CLM000935,PAT000388,82,Male,Kochi,Aster Medcity Kochi,2025-04-06,2025-04-08,I25.10,Coronary artery disease,ICU Care,NationalCare,121998.93,112606.25,Approved,2
+CLM000936,PAT000126,34,Male,Mumbai,Kokilaben Hospital Mumbai,2025-02-12,2025-02-26,E11.9,Type 2 diabetes,Emergency Care,PrimeCover,227980.10,222171.09,Approved,14
+CLM000937,PAT000076,14,Female,Mumbai,Kokilaben Hospital Mumbai,2025-04-03,2025-04-04,J45.909,Asthma,ICU Care,NationalCare,88913.02,58476.75,Approved,1
+CLM000938,PAT000183,63,Male,Bengaluru,Fortis Bengaluru,2025-04-18,2025-04-23,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,203636.06,133086.16,Approved,5
+CLM000939,PAT000535,85,Male,Gurugram,Medanta Gurugram,2025-01-17,2025-01-18,K35.80,Acute appendicitis,ICU Care,SecureHealth,326149.03,212569.29,Approved,1
+CLM000940,PAT000118,95,Female,Bengaluru,Fortis Bengaluru,2025-04-09,2025-04-14,C50.919,Breast cancer,Medication,PrimeCover,116262.27,110845.14,Approved,5
+CLM000941,PAT000357,28,Female,Pune,Manipal Hospital Pune,2025-04-23,2025-04-24,J18.9,Pneumonia,ICU Care,WellLife,109149.05,0.00,Pending,1
+CLM000942,PAT000257,91,Male,Mumbai,Kokilaben Hospital Mumbai,2025-08-28,2025-09-04,J45.909,Asthma,Diagnostic Procedure,PrimeCover,272516.77,0.00,Pending,7
+CLM000943,PAT000500,23,Female,Mumbai,Kokilaben Hospital Mumbai,2025-07-21,2025-07-22,S82.90XA,Lower leg fracture,ICU Care,NationalCare,198213.20,0.00,Pending,1
+CLM000944,PAT000383,56,Male,Bengaluru,Narayana Health Bengaluru,2025-11-02,2025-11-09,K35.80,Acute appendicitis,Physiotherapy,HealthSure,140377.36,119110.15,Approved,7
+CLM000945,PAT000544,81,Male,Hyderabad,Care Hospitals Hyderabad,2025-03-27,2025-04-06,C50.919,Breast cancer,ICU Care,PrimeCover,93018.48,89022.24,Approved,10
+CLM000946,PAT000149,46,Female,Bengaluru,Fortis Bengaluru,2025-04-03,2025-04-10,M17.9,Osteoarthritis of knee,Surgery,WellLife,59405.56,46341.15,Approved,7
+CLM000947,PAT000068,41,Female,Kochi,Aster Medcity Kochi,2025-12-19,2025-12-20,K35.80,Acute appendicitis,Surgery,SecureHealth,130004.48,95088.79,Approved,1
+CLM000948,PAT000077,50,Female,Delhi,Max Healthcare Delhi,2025-09-27,2025-09-29,C50.919,Breast cancer,ICU Care,PrimeCover,272462.91,0.00,Rejected,2
+CLM000949,PAT000511,74,Male,Bengaluru,Narayana Health Bengaluru,2025-12-16,2025-12-23,K35.80,Acute appendicitis,ICU Care,NationalCare,50270.30,0.00,Rejected,7
+CLM000950,PAT000019,6,Other,Bengaluru,Narayana Health Bengaluru,2025-03-03,2025-03-05,J18.9,Pneumonia,Physiotherapy,WellLife,136117.06,89489.35,Approved,2
+CLM000951,PAT000346,83,Male,Gurugram,Medanta Gurugram,2025-01-03,2025-01-17,N18.9,Chronic kidney disease,Surgery,SecureHealth,20609.08,17200.95,Approved,14
+CLM000952,PAT000410,83,Female,Hyderabad,Care Hospitals Hyderabad,2025-02-18,2025-02-28,M17.9,Osteoarthritis of knee,Emergency Care,WellLife,65113.35,0.00,Rejected,10
+CLM000953,PAT000383,11,Male,Kochi,Aster Medcity Kochi,2025-09-10,2025-09-15,M17.9,Osteoarthritis of knee,ICU Care,SecureHealth,111896.87,108390.60,Approved,5
+CLM000954,PAT000232,80,Female,Delhi,Max Healthcare Delhi,2025-01-25,2025-02-04,J18.9,Pneumonia,Medication,WellLife,225461.24,0.00,Rejected,10
+CLM000955,PAT000077,22,Female,Kochi,Aster Medcity Kochi,2025-10-03,2025-10-24,E11.9,Type 2 diabetes,ICU Care,HealthSure,34569.13,0.00,Pending,21
+CLM000956,PAT000599,34,Female,Gurugram,Medanta Gurugram,2025-07-14,2025-07-16,J18.9,Pneumonia,Surgery,PrimeCover,104346.44,99302.67,Approved,2
+CLM000957,PAT000232,53,Male,Bengaluru,Fortis Bengaluru,2025-09-25,2025-09-29,S82.90XA,Lower leg fracture,Diagnostic Procedure,SecureHealth,298557.04,270433.74,Approved,4
+CLM000958,PAT000218,12,Female,Mumbai,Kokilaben Hospital Mumbai,2025-12-31,2026-01-01,C50.919,Breast cancer,Surgery,NationalCare,165251.84,136020.77,Approved,1
+CLM000959,PAT000527,2,Male,Hyderabad,Care Hospitals Hyderabad,2025-07-17,2025-07-19,I10,Essential hypertension,ICU Care,NationalCare,205732.95,0.00,Rejected,2
+CLM000960,PAT000464,41,Male,Mumbai,Kokilaben Hospital Mumbai,2025-12-29,2026-01-02,J18.9,Pneumonia,Physiotherapy,HealthSure,251974.73,195853.74,Approved,4
+CLM000961,PAT000473,80,Male,Bengaluru,Narayana Health Bengaluru,2025-04-07,2025-04-08,M17.9,Osteoarthritis of knee,Surgery,WellLife,276328.35,189484.57,Approved,1
+CLM000962,PAT000122,14,Male,Delhi,Max Healthcare Delhi,2025-01-09,2025-01-19,J18.9,Pneumonia,ICU Care,HealthSure,107913.08,83436.76,Approved,10
+CLM000963,PAT000051,71,Female,Bengaluru,Narayana Health Bengaluru,2025-04-19,2025-04-21,C50.919,Breast cancer,Diagnostic Procedure,PrimeCover,76959.31,59983.87,Approved,2
+CLM000964,PAT000112,84,Female,Bengaluru,Narayana Health Bengaluru,2025-04-10,2025-04-13,M17.9,Osteoarthritis of knee,Surgery,PrimeCover,65359.36,54347.38,Approved,3
+CLM000965,PAT000232,88,Female,Delhi,Max Healthcare Delhi,2025-02-26,2025-02-28,E11.9,Type 2 diabetes,Medication,PrimeCover,63449.86,43486.07,Approved,2
+CLM000966,PAT000295,80,Male,Bengaluru,Narayana Health Bengaluru,2025-07-20,2025-07-23,I25.10,Coronary artery disease,Emergency Care,WellLife,112328.45,81017.05,Approved,3
+CLM000967,PAT000072,91,Male,Chennai,Apollo Hospitals Chennai,2025-02-18,2025-02-20,S82.90XA,Lower leg fracture,Diagnostic Procedure,WellLife,221557.96,157213.41,Approved,2
+CLM000968,PAT000079,22,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-14,2025-04-04,J45.909,Asthma,Diagnostic Procedure,WellLife,16084.99,0.00,Pending,21
+CLM000969,PAT000018,22,Male,Chennai,Apollo Hospitals Chennai,2025-11-01,2025-11-04,J45.909,Asthma,Physiotherapy,HealthSure,110718.05,76205.58,Approved,3
+CLM000970,PAT000344,73,Male,Mumbai,Kokilaben Hospital Mumbai,2025-04-27,2025-05-01,J18.9,Pneumonia,Surgery,HealthSure,32657.37,0.00,Rejected,4
+CLM000971,PAT000309,58,Male,Kochi,Aster Medcity Kochi,2025-10-07,2025-10-09,J45.909,Asthma,ICU Care,WellLife,103904.32,0.00,Rejected,2
+CLM000972,PAT000152,91,Female,Pune,Ruby Hall Clinic Pune,2025-12-06,2025-12-16,S82.90XA,Lower leg fracture,Diagnostic Procedure,HealthSure,64184.76,56092.99,Approved,10
+CLM000973,PAT000199,53,Male,Pune,Manipal Hospital Pune,2025-07-02,2025-07-06,I25.10,Coronary artery disease,Physiotherapy,SecureHealth,82273.07,0.00,Rejected,4
+CLM000974,PAT000401,49,Male,Mumbai,Kokilaben Hospital Mumbai,2025-11-17,2025-11-22,J45.909,Asthma,Physiotherapy,NationalCare,63280.26,60799.56,Approved,5
+CLM000975,PAT000581,76,Female,Mumbai,Kokilaben Hospital Mumbai,2025-06-08,2025-06-10,S82.90XA,Lower leg fracture,Physiotherapy,WellLife,213781.89,198467.95,Approved,2
+CLM000976,PAT000167,45,Female,Chennai,Apollo Hospitals Chennai,2025-09-13,2025-09-27,J18.9,Pneumonia,Diagnostic Procedure,NationalCare,119017.14,100611.06,Approved,14
+CLM000977,PAT000006,39,Female,Bengaluru,Fortis Bengaluru,2025-05-31,2025-06-01,E11.9,Type 2 diabetes,Surgery,WellLife,210253.92,172603.38,Approved,1
+CLM000978,PAT000159,56,Female,Chennai,Apollo Hospitals Chennai,2025-01-26,2025-01-28,K35.80,Acute appendicitis,ICU Care,PrimeCover,156484.25,0.00,Rejected,2
+CLM000979,PAT000255,12,Male,Pune,Manipal Hospital Pune,2025-04-11,2025-04-14,I10,Essential hypertension,ICU Care,NationalCare,19375.17,0.00,Pending,3
+CLM000980,PAT000331,87,Male,Bengaluru,Narayana Health Bengaluru,2025-07-24,2025-08-14,I10,Essential hypertension,ICU Care,WellLife,137657.48,110475.04,Approved,21
+CLM000981,PAT000473,75,Female,Delhi,Max Healthcare Delhi,2025-05-09,2025-05-11,C50.919,Breast cancer,Surgery,WellLife,71131.82,69317.36,Approved,2
+CLM000982,PAT000363,70,Female,Bengaluru,Narayana Health Bengaluru,2025-02-19,2025-02-21,J45.909,Asthma,Emergency Care,WellLife,114371.90,88654.88,Approved,2
+CLM000983,PAT000249,55,Female,Bengaluru,Narayana Health Bengaluru,2025-08-25,2025-08-26,C50.919,Breast cancer,Medication,SecureHealth,30625.24,29626.77,Approved,1
+CLM000984,PAT000007,75,Male,Pune,Manipal Hospital Pune,2025-11-14,2025-11-18,S82.90XA,Lower leg fracture,ICU Care,HealthSure,184540.73,145977.21,Approved,4
+CLM000985,PAT000100,60,Male,Pune,Ruby Hall Clinic Pune,2025-08-24,2025-09-03,I10,Essential hypertension,Medication,WellLife,212036.31,162572.31,Approved,10
+CLM000986,PAT000148,38,Male,Kochi,Aster Medcity Kochi,2025-02-01,2025-02-03,S82.90XA,Lower leg fracture,Emergency Care,PrimeCover,179225.50,129360.05,Approved,2
+CLM000987,PAT000497,72,Male,Hyderabad,Care Hospitals Hyderabad,2025-03-11,2025-03-13,J18.9,Pneumonia,ICU Care,WellLife,172724.50,0.00,Pending,2
+CLM000988,PAT000518,80,Male,Bengaluru,Fortis Bengaluru,2025-02-04,2025-02-05,S82.90XA,Lower leg fracture,Medication,PrimeCover,32106.24,26192.59,Approved,1
+CLM000989,PAT000632,57,Female,Bengaluru,Fortis Bengaluru,2025-06-03,2025-06-06,J18.9,Pneumonia,Surgery,PrimeCover,62298.91,50069.35,Approved,3
+CLM000990,PAT000297,16,Female,Chennai,Apollo Hospitals Chennai,2025-04-05,2025-04-07,I25.10,Coronary artery disease,Surgery,PrimeCover,179981.10,146982.54,Approved,2
+CLM000991,PAT000436,38,Male,Gurugram,Medanta Gurugram,2025-09-10,2025-09-13,N18.9,Chronic kidney disease,Diagnostic Procedure,SecureHealth,166067.54,132175.44,Approved,3
+CLM000992,PAT000456,19,Female,Hyderabad,Care Hospitals Hyderabad,2025-03-03,2025-03-07,E11.9,Type 2 diabetes,Physiotherapy,WellLife,19878.80,17493.68,Approved,4
+CLM000993,PAT000516,6,Male,Kochi,Aster Medcity Kochi,2025-03-13,2025-03-17,J45.909,Asthma,ICU Care,HealthSure,304815.14,289435.34,Approved,4
+CLM000994,PAT000348,27,Female,Pune,Ruby Hall Clinic Pune,2025-07-19,2025-07-23,J18.9,Pneumonia,Emergency Care,NationalCare,80699.35,0.00,Rejected,4
+CLM000995,PAT000484,59,Male,Pune,Manipal Hospital Pune,2025-05-23,2025-05-30,N18.9,Chronic kidney disease,Diagnostic Procedure,HealthSure,253143.02,197902.90,Approved,7
+CLM000996,PAT000599,78,Male,Gurugram,Medanta Gurugram,2025-12-29,2026-01-12,C50.919,Breast cancer,ICU Care,NationalCare,166102.83,141727.85,Approved,14
+CLM000997,PAT000332,80,Male,Bengaluru,Fortis Bengaluru,2025-01-24,2025-01-25,J18.9,Pneumonia,Surgery,HealthSure,156465.45,138904.21,Approved,1
+CLM000998,PAT000627,30,Other,Delhi,Max Healthcare Delhi,2025-02-23,2025-03-05,J18.9,Pneumonia,Emergency Care,SecureHealth,184702.67,124217.99,Approved,10
+CLM000999,PAT000387,33,Female,Bengaluru,Fortis Bengaluru,2025-08-15,2025-08-22,S82.90XA,Lower leg fracture,Emergency Care,HealthSure,257510.66,230357.19,Approved,7
+CLM001000,PAT000445,18,Other,Gurugram,Medanta Gurugram,2025-10-12,2025-10-14,N18.9,Chronic kidney disease,Diagnostic Procedure,SecureHealth,160434.21,145955.64,Approved,2
